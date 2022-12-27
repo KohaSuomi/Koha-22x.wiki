@@ -29,19 +29,17 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
 
 ## Uutta versiossa 22.11
 
+* Täysin uusittu vihreä ulkonäkö.
+
 * autoControlNumber  
   * 001:een biblionumber 
   * Toimii myös, kun lisätään tietue hankinnassa uudesta tyhjästä tietueesta 
 
- 
 
-Desimaalierotin näkyy kaikilla näytöillä noudatten CurrencyFormat-asetusta 
-* Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
+* Desimaalierotin näkyy kaikilla näytöillä noudatten CurrencyFormat-asetusta 
+  * Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
 
- 
+* ONLYMESSAGE-toiminto yhteisössä 
 
-ONLYMESSAGE-toiminto yhteisössä 
-
-
-Luettelointi-osioon "aloitussivu" 
-*  Tänne siirretty luettelointiin liittyvät työkalut 
+* Luettelointi-osioon "aloitussivu" 
+  * Tänne siirretty luettelointiin liittyvät työkalut 
