@@ -5,7 +5,7 @@
 
 Käy läpi kaikki uudet järjestelmäasetukset. Voit käyttää apuna xxxx
 
-## Testaa yhteisön ominaisuudet
+## 2. Testaa yhteisön ominaisuudet
 
 ### Luettelointitiedot ja tiedonhaun tulokset  
 
@@ -172,6 +172,6 @@ Tarkista mm., että
 * viestipohjat
  
 
-## Testaa Koha-Suomi-ominaisuudet
+## 3. Testaa Koha-Suomi-ominaisuudet
 
 Koha-Suomen omat ominaisuudet siirretään ominaisuus kerrallaan uuteen versioon ja ne pitää testata aina siirron jälkeen, että ne toimivat kuten pitää. Valmistuvista ominaisuuksista tiedotetaan tässä repositoriossa ja Matrixissa.
