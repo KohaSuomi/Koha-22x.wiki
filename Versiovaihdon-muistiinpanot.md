@@ -2,4 +2,4 @@
 
 # ElasticSearch
 
-Minimiversion 6.8
+Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
