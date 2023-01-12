@@ -12,6 +12,12 @@ Tiputetaan seuraavat taulut:
 * okm_statistics_logs
 * biblio_data_elements
 
+Huomioitavaa:
+
+* Bug 31086: Reserves.branchcode ei voi olla enää NULL. Päivitys ajaa näille varauksille ensimmäisen löytämänsä kirjaston. Tarkistetaan ennen vaihtoa, ettei kimpoista löydy tällaisiä varauksia.
+* Bug 30483: issues.borrowernumber ja issues.itemnumber ei voi olla enää NULL. Jos tällaisiä löytyy, ajo kaatuu. Tarkistetaan/korjataan kimpoista ennen vaihtoa.
+* Bug 30944: Branchtransfers.cancellation_reason muutos. Tässä voi kestää, pyritään pitämään huoli että taulut on siivottu ennen vaihtoa.
+
 # ElasticSearch
 
 Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
