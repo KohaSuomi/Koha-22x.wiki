@@ -137,11 +137,11 @@ Tarkista mm., että
 Tarkista mm., että 
 
 * lainaus- ja palautusautomaatit toimivat
-** lainaa, palauta, uusi
+  * lainaa, palauta, uusi
 * omatoimikirjastolaitteet toimivat
-** kirjaudu sisään
+  * kirjaudu sisään
 * Kohan itsepalvelulainaus toimii
-** lainaa, palauta, uusi
+  * lainaa, palauta, uusi
 
 ### Verkkokirjasto 
     
