@@ -25,11 +25,12 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
 
 ### Autentikointi
 
-* superlibrarian-oikeuksilla voi asettaa asiakkaan salasanalle vanhentumisajan.
+* asiakastyypille voi asettaa salasanan vanhentumisjan päivissä. Käyttäjä saa sisään kirjautuessa ilmoituksen/linkin, jolla pääsee vaihtamaan salasanan. Periaatteessa toimii myös käyttäjätunnuksille, mutta yhteisön manuaalin mukaan salasanan vaihto tapahtuu opacin puolella ja Koha-Suomen kimpoissa ei ole Kohan oma verkkokirjasto käytössä. **Pitää testata**.
 
 ## Uutta versiossa 22.11
 
 * Täysin uusittu vihreä ulkonäkö.
+  * Fonttikoko monessa paikkaa pienempi, kaipaa säätöä.
 
 * autoControlNumber  
   * 001:een biblionumber 
@@ -42,4 +43,7 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
 * ONLYMESSAGE-toiminto yhteisössä 
 
 * Luettelointi-osioon "aloitussivu" 
-  * Tänne siirretty luettelointiin liittyvät työkalut 
+  * Tänne siirretty luettelointiin liittyvät työkalut
+
+* item bundles
+* nideryhmät (ent. volumes)
