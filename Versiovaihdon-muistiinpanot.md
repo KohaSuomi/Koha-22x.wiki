@@ -1,3 +1,12 @@
+# Työjärjestys (alustava)
+* Kopiodaan uuden version repo, Koha-22x
+* Vaihdetaan vanhan version hakemiston nimi -> Koha-old (tms.)
+* Vaihdetaan Koha-22x -> Koha (näin oletettavasti vältytään asetusten polkujen uudelleen nimeämiseltä)
+* Asennetaan ja päivitetään moodulit 
+  * Cryptit eivät asennu cpanmilla, käytä apt-install 
+  * API:n moduulit myös käsin, koska vaativat tietyt, kts. [täältä](https://wiki.koha-community.org/wiki/REST_API_Debug) 
+* Päivitetään tietokanta
+
 # Testikantojen luonti
 
 # Tietokantamuutokset
