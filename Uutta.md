@@ -106,4 +106,10 @@ CPL:itemcallnumber:<:339.6:3 - Will return sort bin 3 for an item with a callnum
 CPL:homebranch:ne:\$holdingbranch:X - Will return sort bin 'X' for an item returned to CPL where the holdingbranch is not equal to the homebranch (i.e. any item belonging to a different branch than CPL).
 
 #### UseLocationAsAQInSIP
-Use homebranch/permanent_location for AQ field in SIP protocol. 
+Use homebranch/permanent_location for AQ field in SIP protocol.
+
+### DisplayClearScreenButton-järjestelmäasetuksessa uusia vaihtoehtoja
+
+DisplayClearScreenButton-järjestelmäasetukseen on tullut uusia vaihtoehtoja. Nyt siellä voi valita näytetäänkö tyhjennysnappi vai ei ja lisäksi valita "Show print slip and clear screen buttons" sekä "Show print quick slip and clear screen buttons". Eli käytännössä voi valita, tulostetaanko printteripainikkeesta asiakkaan lainakuitti (kaikki lainat) vai pikakuitti (tänään lainatut).
+
+![kuva](https://user-images.githubusercontent.com/33121325/215079010-a6dc665a-49a4-439f-80cb-abeb8e7749b6.png)
