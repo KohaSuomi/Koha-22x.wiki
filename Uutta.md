@@ -63,6 +63,13 @@ Varauksen tekeminen nideryhmään
 Nideryhmään tehty varaus
 ![kuva](https://user-images.githubusercontent.com/33121325/215066322-b9cfad9e-a433-483a-b474-9a05daa7466e.png)
 
+#### Tervetuloviestin lähetys asiakkaalle
 
+Asiakkaalle voi lähettää tervetulosähköpostiviestin asiakkaan tiedoista käsin. Muita toimintoja -> Lähetä tervetulosähköposti
+![kuva](https://user-images.githubusercontent.com/33121325/215068813-8221733b-5c9c-420c-b976-505de6566b8c.png)
+
+Sähköpostiviestin ilmoituspohja on nimeltään WELCOME ja se löytyy Työkalut -> Ilmoitukset ja kuitit
+
+Mahdollisia käyttötarkoituksia: uusille asiakkaille lähtetään kortin tekemisen jälkeen sähköpostiin tervetuloviesti, jossa kerrotaan kirjaston/kimpan keskeiset tiedot kuten mistä löytyy verkkokirjasto/käyttösäännöt/aukioloajat yms.
 
 
