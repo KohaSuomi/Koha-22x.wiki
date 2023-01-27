@@ -46,4 +46,22 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
   * Tänne siirretty luettelointiin liittyvät työkalut
 
 * item bundles
+
 * nideryhmät (ent. volumes)
+  * vaatii käyttäjäoikeuden manage_item_groups ja järjestelmäasetukset EnableItemGroups ja EnableItemGroupHolds
+
+Nideryhmän tekeminen tietueelle
+![kuva](https://user-images.githubusercontent.com/33121325/215065990-f4d5531d-bf88-4b54-b6b9-8c10316246e2.png)
+
+Niteen lisääminen nideryhmään
+![kuva](https://user-images.githubusercontent.com/33121325/215066589-3ae4d64d-0198-4b58-879d-08b1cbbf294a.png)
+
+Varauksen tekeminen nideryhmään
+![kuva](https://user-images.githubusercontent.com/33121325/215066175-2d2aff23-8b2f-4f5c-a522-56b5985a0c39.png)
+
+Nideryhmään tehty varaus
+![kuva](https://user-images.githubusercontent.com/33121325/215066322-b9cfad9e-a433-483a-b474-9a05daa7466e.png)
+
+
+
+
