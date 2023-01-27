@@ -27,6 +27,13 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
 
 * asiakastyypille voi asettaa salasanan vanhentumisjan päivissä. Käyttäjä saa sisään kirjautuessa ilmoituksen/linkin, jolla pääsee vaihtamaan salasanan. Periaatteessa toimii myös käyttäjätunnuksille, mutta yhteisön manuaalin mukaan salasanan vaihto tapahtuu opacin puolella ja Koha-Suomen kimpoissa ei ole Kohan oma verkkokirjasto käytössä. **Pitää testata**.
 
+### RealTimeHoldsQueue
+
+https://bywatersolutions.com/education/koha-22-05-new-holds-functionality
+
+[Bug 29346](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29346) Real-time holds queue update - Sponsored by Montgomery County Public Libraries
+This enhancement adds a new system preference called RealTimeHoldsQueue: “[Enable/Disable] updating the holds queue in real time.” Setting to Enable will make the Holds queue update in realtime by using a background job. Updates to the queue are triggered by actions on a bib with holds including including items being checked in or out, items being added, or holds on the bib being canceled, modified, or filled. When one of those triggers occurs, Koha will use background jobs to update the queue for that specific bib only without rebuilding the entire queue. This means that the queue will not update for bibs that aren't triggered until one of those prompts occur, unless libraries are also running the build_holds_queue cron.
+
 ## Uutta versiossa 22.11
 
 * Täysin uusittu vihreä ulkonäkö.
