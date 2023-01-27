@@ -45,10 +45,11 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
 * Luettelointi-osioon "aloitussivu" 
   * Tänne siirretty luettelointiin liittyvät työkalut
 
-* item bundles
+#### Item bundles
 
-* nideryhmät (ent. volumes)
-  * vaatii käyttäjäoikeuden manage_item_groups ja järjestelmäasetukset EnableItemGroups ja EnableItemGroupHolds
+#### Nideryhmät
+
+Nideryhmillä voi nimensä mukaan ryhmittää niteitä yhteen ja ryhmään voi sitten tehdä varauksen, jonka voi täyttää mikä tahansa ryhmään kuuluva nide. Vaatii käyttäjäoikeuden manage_item_groups ja järjestelmäasetukset EnableItemGroups ja EnableItemGroupHolds
 
 Nideryhmän tekeminen tietueelle
 ![kuva](https://user-images.githubusercontent.com/33121325/215065990-f4d5531d-bf88-4b54-b6b9-8c10316246e2.png)
