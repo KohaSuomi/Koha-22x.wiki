@@ -30,3 +30,7 @@ Huomioitavaa:
 # ElasticSearch
 
 Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
+
+# Huomioitavaa
+
+* timestampit eivät saa päivittyä versionvaihdon ajankohdaksi
