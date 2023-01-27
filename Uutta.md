@@ -113,3 +113,7 @@ Use homebranch/permanent_location for AQ field in SIP protocol.
 DisplayClearScreenButton-järjestelmäasetukseen on tullut uusia vaihtoehtoja. Nyt siellä voi valita näytetäänkö tyhjennysnappi vai ei ja lisäksi valita "Show print slip and clear screen buttons" sekä "Show print quick slip and clear screen buttons". Eli käytännössä voi valita, tulostetaanko printteripainikkeesta asiakkaan lainakuitti (kaikki lainat) vai pikakuitti (tänään lainatut).
 
 ![kuva](https://user-images.githubusercontent.com/33121325/215079010-a6dc665a-49a4-439f-80cb-abeb8e7749b6.png)
+
+###  OPACAllowUserToChangeBranch
+
+Järjestelmäasetuksella OPACAllowUserToChangeBranch voidaan määrittää, minkä "ei odottavien" -varausten noutokirjaston asiakas voi muuttaa. Vaihtoehtoja ovat Pending, In transit ja Suspended. Näistä kannattaa valita ainakin suspended, mutta pitää varmistaa asetuksen toimivuus Finnan kanssa.
