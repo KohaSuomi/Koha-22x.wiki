@@ -32,12 +32,13 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
 * Täysin uusittu vihreä ulkonäkö.
   * Fonttikoko monessa paikkaa pienempi, kaipaa säätöä.
 
-* autoControlNumber  
-  * 001:een biblionumber 
-  * Toimii myös, kun lisätään tietue hankinnassa uudesta tyhjästä tietueesta 
+### Tietueelle automaattisesti biblionumber 001:een
 
+Järjestelmäasetukselle autoControlNumber voi määritellä asetetaanko biblionumber automaattisesti kuvailutietueen 001:een tallennuksen yhteydessä. Toimii myös, kun lisätään tietue hankinnassa uudesta tyhjästä tietueesta.
 
-* Desimaalierotin näkyy kaikilla näytöillä noudatten CurrencyFormat-asetusta 
+Tarpeellisuus: Pakollinen
+
+* Desimaalierotin näkyy kaikilla näytöillä noudattaen CurrencyFormat-asetusta 
   * Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
 
 * ONLYMESSAGE-toiminto yhteisössä 
@@ -46,6 +47,8 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
   * Tänne siirretty luettelointiin liittyvät työkalut
 
 #### Item bundles
+
+Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue
 
 #### Nideryhmät
 
@@ -70,6 +73,37 @@ Asiakkaalle voi lähettää tervetulosähköpostiviestin asiakkaan tiedoista kä
 
 Sähköpostiviestin ilmoituspohja on nimeltään WELCOME ja se löytyy Työkalut -> Ilmoitukset ja kuitit
 
+Tähän liittyy myös järjestelmäasetus AutoEmailNewUser Älä lähetä sähköpostitervehdystä|Lähetä sähköpostitervehdys juuri lisättyjen asiakkaiden sähköpostiosoitteisiin.
+
 Mahdollisia käyttötarkoituksia: uusille asiakkaille lähtetään kortin tekemisen jälkeen sähköpostiin tervetuloviesti, jossa kerrotaan kirjaston/kimpan keskeiset tiedot kuten mistä löytyy verkkokirjasto/käyttösäännöt/aukioloajat yms.
 
+### CurbsidePickup
 
+Toiminnolla voi sopia asiakkaiden kanssa "noutoaikoja". Toiminto on todennäköisesti luotu korona-aikaan, jolloin kirjastoihin ei päästetty asiakkaita sisään. Järjestelmäasetuksella CurbsidePickup toiminnon saa päälle. Vaatinee toimiakseen Kohan oman opacin.
+
+[Ollut aiemmin liitännäinen](https://bywatersolutions.com/education/curbside-pickup-plugin)
+
+### SIP2
+
+SIP2-rajapintaan liittyen on kaksi uutta järjestelmäasetusta
+
+#### SIP2SortBinMapping
+
+Use the following mappings to determine the sort_bin of a returned item.
+The mapping should be of the form 'branchcode:item field:comparator:item field value:sort bin number', with one mapping per line.
+- 'branchcode' is the location where the checkin is being performed (i.e. branch assigned to SIP user)
+- 'item field' is a database column in the items table
+- 'comparator' is the type of comparison, possible values are: eq,<,<=,>,>=,ne
+- 'item field value' is the value to compare against the value in the specified 'item field'
+- 'sort bin number' is the expected return value in the CL field of the SIP response for an item matching a rule
+
+NOTE: Specifying 'item_field_value' with a leading '\$' and an item field name will use the value of that field in the item for comparison:
+i.e. \$holdingbranch
+
+Examples:
+CPL:itype:eq:BOOK:1 - Will return sort bin 1 for an item of itemtype 'BOOK' returned to CPL.
+CPL:itemcallnumber:<:339.6:3 - Will return sort bin 3 for an item with a callnumber less than 339.6 returned to CPL .
+CPL:homebranch:ne:\$holdingbranch:X - Will return sort bin 'X' for an item returned to CPL where the holdingbranch is not equal to the homebranch (i.e. any item belonging to a different branch than CPL).
+
+#### UseLocationAsAQInSIP
+Use homebranch/permanent_location for AQ field in SIP protocol. 
