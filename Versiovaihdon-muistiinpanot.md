@@ -38,3 +38,6 @@ Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
 * timestampit eivät saa päivittyä versionvaihdon ajankohdaksi ainakaan seuraavissa tauluissa:
   * deleteditems
   * old_issues
+* testikannoista on käytävä purkamassa kellutus, muuten palautus ei toimi
+  * poistetaan circulation_rules-taulusta rivit, joissa rule_value = "returnbylibrarygroup"
+  * poistetaan library_groups-taulusta sarake ft_local_float_group
