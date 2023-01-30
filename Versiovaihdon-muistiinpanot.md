@@ -6,7 +6,7 @@
   * Cryptit eivät asennu cpanmilla, käytä apt-install 
   * API:n moduulit myös käsin, koska vaativat tietyt, kts. [täältä](https://wiki.koha-community.org/wiki/REST_API_Debug) 
 * Päivitetään tietokanta
-* Varmistetaan, että konfissa on asetus 
+* Varmistetaan, että konfissa on asetus <bcrypt_setting>
   * jos ei, luodaan avain `htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/'` ja lisätään konfiin <bcrypt_setting>
 
 # Testikantojen luonti
