@@ -159,8 +159,13 @@ Jotta näkyvät asiakkaan rajoitukset-sivulla, pitää järjestelmäasetuksessa 
 
 Asetuksilla voi määrittää, mitä tehdään julkisille listoille, kun niiden omistaja poistetaan. Jos listat siirretään toiselle käyttäjälle, voi asetukseen määrittää kenelle ne siirretään. Jos ListOwnerDesignated jätetään tyhjäksi, voi poistaja valita, kenelle lista siirretään.
 
-### SavedSearchFilters 
+### SavedSearchFilters eli Räätälöidyt rajaukset
 
 Hakufilttereillä voi luoda tiedonhaussa linkkejä fasettien yläpuolelle tallennettuihin hakuihin. Tällä voisi toteuttaa esim. Emokohde/osakohde-fasetin.
 
 ![kuva](https://user-images.githubusercontent.com/33121325/215780726-13ab6f40-1445-45eb-a498-67aaca13caa9.png)
+
+Ohje: 
+* Laita päälle SavedSearchFilters-järjestelmäasetus. 
+* Tee haku bib-level:("a") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Osakohde** ja tallenna. 
+* Tee uusi haku bib-level:("m") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Emokohde** ja tallenna.
