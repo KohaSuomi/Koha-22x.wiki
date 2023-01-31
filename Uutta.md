@@ -55,7 +55,13 @@ Tarpeellisuus: Pakollinen
 
 #### Item bundles
 
-Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue
+Itemn bundles -toiminnolla voidaan tehdä tietueita ja siihen niteitä, joihin voi yhdistää muiden tietueiden niteitä "paketeiksi". Esim. kirjakassi, johon kerätään tiettyyn aiheeseen liittyvää aineistoa ja kassi lainataan pakettina, eikä yksittäisiä niteitä tarvitse erikseen lainata asiakkaalle. Tietueella pitää olla nimiössä merkkipaikalla 7 arvo c, jotta nidepaketteja voi lisätä tietueelle. 
+
+Pakettia palauttaessa virkailijan pitää vahvistaa, että kaikki pakettiin kuuluvat niteet ovat läsnä.
+
+Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue.
+
+[Kuvaus yhteisön manuaalissa](https://koha-community.org/manual/22.11/en/html/circulation.html#circulating-bundles).
 
 #### Nideryhmät
 
