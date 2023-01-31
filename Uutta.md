@@ -138,7 +138,13 @@ Versioon 22.11 on lisätty ERM-tuki. Kuvaus [Koha-manuaalissa](https://koha-comm
 #### Patron restrictions
 
 Ylläpito -> Patron restrictions
+![kuva](https://user-images.githubusercontent.com/33121325/215767969-8769f541-7b72-401a-8fa4-ad25de39a7a1.png)
 
-Voi lisätä asiakasrajoitetyyppejä, mutta missä ne näkyy, on vielä arvoitus.
+Toiminnolla voi lisätä asiakasrajoitetyyppejä, jotka näkyvät asiakkaan Rajoitukset-välilehdellä.
+![kuva](https://user-images.githubusercontent.com/33121325/215767707-ee61aadf-593a-40ec-a7c5-8ab432cc91f0.png)
+
+Jotta näkyvät asiakkaan rajoitukset-sivulla, pitää järjestelmäasetuksessa PatronRestrictionTypes olla Allow.
+
+
 
 [Koha-manuaali](https://koha-community.org/manual/22.11/en/html/administration.html#patron-restrictions)
