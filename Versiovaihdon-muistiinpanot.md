@@ -41,3 +41,4 @@ Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
 * testikannoista on käytävä purkamassa kellutus, muuten palautus ei toimi
   * poistetaan circulation_rules-taulusta rivit, joissa rule_value = "returnbylibrarygroup"
   * poistetaan library_groups-taulusta sarake ft_local_float_group
+* Muistetaan vaihtaa _staffClientBaseURL_-asetukseen oikea virkailijaliittymän polku. Muuten kielen vaihtaminen heittää etusivulle.
