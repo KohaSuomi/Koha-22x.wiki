@@ -127,15 +127,15 @@ DisplayClearScreenButton-järjestelmäasetukseen on tullut uusia vaihtoehtoja. N
 
 ![kuva](https://user-images.githubusercontent.com/33121325/215079010-a6dc665a-49a4-439f-80cb-abeb8e7749b6.png)
 
-####  OPACAllowUserToChangeBranch
+###  OPACAllowUserToChangeBranch
 
 Järjestelmäasetuksella OPACAllowUserToChangeBranch voidaan määrittää, minkä "ei odottavien" -varausten noutokirjaston asiakas voi muuttaa. Vaihtoehtoja ovat Pending, In transit ja Suspended. Näistä kannattaa valita ainakin suspended, mutta pitää varmistaa asetuksen toimivuus Finnan kanssa.
 
-#### e-Resource management (ERM)
+### e-Resource management (ERM)
 
 Versioon 22.11 on lisätty ERM-tuki. Kuvaus [Koha-manuaalissa](https://koha-community.org/manual/22.11/en/html/erm.html).
 
-#### Patron restrictions
+### Patron restrictions
 
 Ylläpito -> Patron restrictions
 ![kuva](https://user-images.githubusercontent.com/33121325/215767969-8769f541-7b72-401a-8fa4-ad25de39a7a1.png)
@@ -145,6 +145,8 @@ Toiminnolla voi lisätä asiakasrajoitetyyppejä, jotka näkyvät asiakkaan Rajo
 
 Jotta näkyvät asiakkaan rajoitukset-sivulla, pitää järjestelmäasetuksessa PatronRestrictionTypes olla Allow.
 
-
-
 [Koha-manuaali](https://koha-community.org/manual/22.11/en/html/administration.html#patron-restrictions)
+
+###  ListOwnershipUponPatronDeletion ja ListOwnerDesignated
+
+Asetuksilla voi määrittää, mitä tehdään julkisille listoille, kun niiden omistaja poistetaan. Jos listat siirretään toiselle käyttäjälle, voi asetukseen määrittää kenelle ne siirretään. Jos ListOwnerDesignated jätetään tyhjäksi, voi poistaja valita, kenelle lista siirretään.
