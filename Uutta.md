@@ -127,6 +127,18 @@ DisplayClearScreenButton-järjestelmäasetukseen on tullut uusia vaihtoehtoja. N
 
 ![kuva](https://user-images.githubusercontent.com/33121325/215079010-a6dc665a-49a4-439f-80cb-abeb8e7749b6.png)
 
-###  OPACAllowUserToChangeBranch
+####  OPACAllowUserToChangeBranch
 
 Järjestelmäasetuksella OPACAllowUserToChangeBranch voidaan määrittää, minkä "ei odottavien" -varausten noutokirjaston asiakas voi muuttaa. Vaihtoehtoja ovat Pending, In transit ja Suspended. Näistä kannattaa valita ainakin suspended, mutta pitää varmistaa asetuksen toimivuus Finnan kanssa.
+
+#### e-Resource management (ERM)
+
+Versioon 22.11 on lisätty ERM-tuki. Kuvaus [Koha-manuaalissa](https://koha-community.org/manual/22.11/en/html/erm.html).
+
+#### Patron restrictions
+
+Ylläpito -> Patron restrictions
+
+Voi lisätä asiakasrajoitetyyppejä, mutta missä ne näkyy, on vielä arvoitus.
+
+[Koha-manuaali](https://koha-community.org/manual/22.11/en/html/administration.html#patron-restrictions)
