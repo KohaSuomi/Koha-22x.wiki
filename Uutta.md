@@ -161,7 +161,7 @@ Asetuksilla voi määrittää, mitä tehdään julkisille listoille, kun niiden 
 
 ### SavedSearchFilters eli Räätälöidyt rajaukset
 
-Hakufilttereillä voi luoda tiedonhaussa linkkejä fasettien yläpuolelle tallennettuihin hakuihin. Tällä voisi toteuttaa esim. Emokohde/osakohde-fasetin.
+Hakufilttereillä voi luoda tiedonhaussa linkkejä fasettien yläpuolelle tallennettuihin hakuihin. Tällä voisi toteuttaa esim. Emokohde/osakohde-fasetin. Vaatii käyttäjäoikeuden _manage_search_filters_.
 
 ![kuva](https://user-images.githubusercontent.com/33121325/215780726-13ab6f40-1445-45eb-a498-67aaca13caa9.png)
 
