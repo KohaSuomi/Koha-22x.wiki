@@ -158,3 +158,7 @@ Jotta näkyvät asiakkaan rajoitukset-sivulla, pitää järjestelmäasetuksessa 
 ###  ListOwnershipUponPatronDeletion ja ListOwnerDesignated
 
 Asetuksilla voi määrittää, mitä tehdään julkisille listoille, kun niiden omistaja poistetaan. Jos listat siirretään toiselle käyttäjälle, voi asetukseen määrittää kenelle ne siirretään. Jos ListOwnerDesignated jätetään tyhjäksi, voi poistaja valita, kenelle lista siirretään.
+
+### SavedSearchFilters 
+
+Hakufilttereillä voi luoda tiedonhaussa linkkejä fasettien yläpuolelle tallennettuihin hakuihin. Tällä voisi toteuttaa esim. Emokohde/osakohde-fasetin.
