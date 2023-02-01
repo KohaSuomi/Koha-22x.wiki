@@ -1,8 +1,10 @@
 Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut versioihin 22.05 ja 22.11, eli niihin, jotka toukokuun 2023 versionvaihdossa tulevat mukaan.
 
-## Uutta versiossa 22.05
+## Uutta versiossa 22.05-22.11
 
 [Yhteisön tiedote versiosta 22.05](https://koha-community.org/koha-22-05-released/)
+
+[Yhteisön tiedote versiosta 22.11](https://koha-community.org/koha-22-11-released/)
 
 ### Yleistä
 
@@ -34,9 +36,8 @@ https://bywatersolutions.com/education/koha-22-05-new-holds-functionality
 [Bug 29346](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29346) Real-time holds queue update - Sponsored by Montgomery County Public Libraries
 This enhancement adds a new system preference called RealTimeHoldsQueue: “[Enable/Disable] updating the holds queue in real time.” Setting to Enable will make the Holds queue update in realtime by using a background job. Updates to the queue are triggered by actions on a bib with holds including including items being checked in or out, items being added, or holds on the bib being canceled, modified, or filled. When one of those triggers occurs, Koha will use background jobs to update the queue for that specific bib only without rebuilding the entire queue. This means that the queue will not update for bibs that aren't triggered until one of those prompts occur, unless libraries are also running the build_holds_queue cron.
 
-## Uutta versiossa 22.11
+### Täysin uusittu vihreä ulkonäkö
 
-* Täysin uusittu vihreä ulkonäkö.
   * Fonttikoko monessa paikkaa pienempi, kaipaa säätöä.
 
 ### Tietueelle automaattisesti biblionumber 001:een
@@ -45,15 +46,17 @@ Järjestelmäasetukselle autoControlNumber voi määritellä asetetaanko biblio
 
 Tarpeellisuus: Pakollinen
 
-* Desimaalierotin näkyy kaikilla näytöillä noudattaen CurrencyFormat-asetusta 
-  * Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
+### Desimaalierotin näkyy kaikilla näytöillä noudattaen CurrencyFormat-asetusta 
+  
+* Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
 
-* ONLYMESSAGE-toiminto yhteisössä 
+### ONLYMESSAGE-toiminto yhteisössä 
 
-* Luettelointi-osioon "aloitussivu" 
-  * Tänne siirretty luettelointiin liittyvät työkalut
+### Luettelointi-osioon "aloitussivu" 
+  
+* Tänne siirretty luettelointiin liittyvät työkalut
 
-#### Item bundles
+### Item bundles
 
 Itemn bundles -toiminnolla voidaan tehdä tietueita ja siihen niteitä, joihin voi yhdistää muiden tietueiden niteitä "paketeiksi". Esim. kirjakassi, johon kerätään tiettyyn aiheeseen liittyvää aineistoa ja kassi lainataan pakettina, eikä yksittäisiä niteitä tarvitse erikseen lainata asiakkaalle. Tietueella pitää olla nimiössä merkkipaikalla 7 arvo c, jotta nidepaketteja voi lisätä tietueelle. 
 
@@ -63,7 +66,7 @@ Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue.
 
 [Kuvaus yhteisön manuaalissa](https://koha-community.org/manual/22.11/en/html/circulation.html#circulating-bundles).
 
-#### Nideryhmät
+### Nideryhmät
 
 Nideryhmillä voi nimensä mukaan ryhmittää niteitä yhteen ja ryhmään voi sitten tehdä varauksen, jonka voi täyttää mikä tahansa ryhmään kuuluva nide. Vaatii käyttäjäoikeuden manage_item_groups ja järjestelmäasetukset EnableItemGroups ja EnableItemGroupHolds
 
