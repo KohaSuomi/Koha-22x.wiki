@@ -169,3 +169,23 @@ Ohje:
 * Laita päälle SavedSearchFilters-järjestelmäasetus. 
 * Tee haku bib-level:("a") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Osakohde** ja tallenna. 
 * Tee uusi haku bib-level:("m") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Emokohde** ja tallenna.
+
+### NotifyPasswordChange
+
+NotifyPasswordChange-asetuksella määritetään, lähetetäänkö asiakkaalle sähköpostiviesti, kun hänen salasanansa vaihtuu. Viestissä käytetään viestipohjaa PASSCHANGE.
+
+###  StaffHighlightedWords
+
+StaffHighlightedWords-järjestelmäasetuksella määritetään korostetaanko virkailijaliittymässä haun tuloksissa haettu/haetut termit.
+![kuva](https://user-images.githubusercontent.com/33121325/216061306-0ea3d726-a85a-455f-978a-46ddc98c6018.png)
+
+### Kaksivaiheinen kirjautuminen
+
+Kohaan on lisätty virkailijaliittymään tuki [kaksivaiheiselle kirjautumiselle](https://koha-community.org/manual/22.11/en/html/patrons.html#two-factor-authentication-staff-label).
+
+### IntranetAddMastheadLibraryPulldown
+
+Järjestelmäasetuksella IntranetAddMastheadLibraryPulldown voi määritellä näytetäänkö ns. pikahaussa alasvetovalikko kirjastoista.
+![kuva](https://user-images.githubusercontent.com/33121325/216064725-906712b6-a69b-4179-af9e-76a713a3d6d0.png)
+
+
