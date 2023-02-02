@@ -1,23 +1,23 @@
 Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut versioihin 22.05 ja 22.11, eli niihin, jotka toukokuun 2023 versionvaihdossa tulevat mukaan.
 
-## Uutta versiossa 22.05-22.11
+# Uutta versiossa 22.05-22.11
 
 [Yhteisön tiedote versiosta 22.05](https://koha-community.org/koha-22-05-released/)
 
 [Yhteisön tiedote versiosta 22.11](https://koha-community.org/koha-22-11-released/)
 
-### Yleistä
+## Yleistä
 
 * Takaisin ylös -nappula
   * Pitkillä sivuilla näkyy Takaisin ylös -nappula
 
-### Hankinta
+## Hankinta
 
 * Tili-taulun sarakkeiden näkyvyyttä voi säätää.
 
 * Toimittaja-haun tuloksissa pääsee helpommin muokkaamaan toimittajan tietoja. Epäaktiiviset toimittajat näkyvät eri tyylillä kuin aktiiviset toimittajat.
 
-### Taustalla
+## Taustalla
 
 * Taustatöihin mukaan indeksoinnit
 
@@ -25,9 +25,11 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
   * https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30076
   * https://wiki.koha-community.org/wiki/Notices_and_Slips_Library#Hold_Slip_-_Print_patron_messaging_preference
 
-### Autentikointi
+## Autentikointi
 
 * asiakastyypille voi asettaa salasanan vanhentumisjan päivissä. Käyttäjä saa sisään kirjautuessa ilmoituksen/linkin, jolla pääsee vaihtamaan salasanan. Periaatteessa toimii myös käyttäjätunnuksille, mutta yhteisön manuaalin mukaan salasanan vaihto tapahtuu opacin puolella ja Koha-Suomen kimpoissa ei ole Kohan oma verkkokirjasto käytössä. **Pitää testata**.
+
+## Varaukset
 
 ### RealTimeHoldsQueue
 
@@ -35,6 +37,28 @@ https://bywatersolutions.com/education/koha-22-05-new-holds-functionality
 
 [Bug 29346](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29346) Real-time holds queue update - Sponsored by Montgomery County Public Libraries
 This enhancement adds a new system preference called RealTimeHoldsQueue: “[Enable/Disable] updating the holds queue in real time.” Setting to Enable will make the Holds queue update in realtime by using a background job. Updates to the queue are triggered by actions on a bib with holds including including items being checked in or out, items being added, or holds on the bib being canceled, modified, or filled. When one of those triggers occurs, Koha will use background jobs to update the queue for that specific bib only without rebuilding the entire queue. This means that the queue will not update for bibs that aren't triggered until one of those prompts occur, unless libraries are also running the build_holds_queue cron.
+
+### Nideryhmät
+
+Nideryhmillä voi nimensä mukaan ryhmittää niteitä yhteen ja ryhmään voi sitten tehdä varauksen, jonka voi täyttää mikä tahansa ryhmään kuuluva nide. Vaatii käyttäjäoikeuden manage_item_groups ja järjestelmäasetukset EnableItemGroups ja EnableItemGroupHolds
+
+Nideryhmän tekeminen tietueelle
+![kuva](https://user-images.githubusercontent.com/33121325/215065990-f4d5531d-bf88-4b54-b6b9-8c10316246e2.png)
+
+Niteen lisääminen nideryhmään
+![kuva](https://user-images.githubusercontent.com/33121325/215066589-3ae4d64d-0198-4b58-879d-08b1cbbf294a.png)
+
+Varauksen tekeminen nideryhmään
+![kuva](https://user-images.githubusercontent.com/33121325/215066175-2d2aff23-8b2f-4f5c-a522-56b5985a0c39.png)
+
+Nideryhmään tehty varaus
+![kuva](https://user-images.githubusercontent.com/33121325/215066322-b9cfad9e-a433-483a-b474-9a05daa7466e.png)
+
+###  OPACAllowUserToChangeBranch
+
+Järjestelmäasetuksella OPACAllowUserToChangeBranch voidaan määrittää, minkä "ei odottavien" -varausten noutokirjaston asiakas voi muuttaa. Vaihtoehtoja ovat Pending, In transit ja Suspended. Näistä kannattaa valita ainakin suspended, mutta pitää varmistaa asetuksen toimivuus Finnan kanssa.
+
+
 
 ### Täysin uusittu vihreä ulkonäkö
 
@@ -65,22 +89,6 @@ Pakettia palauttaessa virkailijan pitää vahvistaa, että kaikki pakettiin kuul
 Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue.
 
 [Kuvaus yhteisön manuaalissa](https://koha-community.org/manual/22.11/en/html/circulation.html#circulating-bundles).
-
-### Nideryhmät
-
-Nideryhmillä voi nimensä mukaan ryhmittää niteitä yhteen ja ryhmään voi sitten tehdä varauksen, jonka voi täyttää mikä tahansa ryhmään kuuluva nide. Vaatii käyttäjäoikeuden manage_item_groups ja järjestelmäasetukset EnableItemGroups ja EnableItemGroupHolds
-
-Nideryhmän tekeminen tietueelle
-![kuva](https://user-images.githubusercontent.com/33121325/215065990-f4d5531d-bf88-4b54-b6b9-8c10316246e2.png)
-
-Niteen lisääminen nideryhmään
-![kuva](https://user-images.githubusercontent.com/33121325/215066589-3ae4d64d-0198-4b58-879d-08b1cbbf294a.png)
-
-Varauksen tekeminen nideryhmään
-![kuva](https://user-images.githubusercontent.com/33121325/215066175-2d2aff23-8b2f-4f5c-a522-56b5985a0c39.png)
-
-Nideryhmään tehty varaus
-![kuva](https://user-images.githubusercontent.com/33121325/215066322-b9cfad9e-a433-483a-b474-9a05daa7466e.png)
 
 ### Tervetuloviestin lähetys asiakkaalle
 
@@ -138,9 +146,6 @@ DisplayClearScreenButton-järjestelmäasetukseen on tullut uusia vaihtoehtoja. N
 
 ![kuva](https://user-images.githubusercontent.com/33121325/215079010-a6dc665a-49a4-439f-80cb-abeb8e7749b6.png)
 
-###  OPACAllowUserToChangeBranch
-
-Järjestelmäasetuksella OPACAllowUserToChangeBranch voidaan määrittää, minkä "ei odottavien" -varausten noutokirjaston asiakas voi muuttaa. Vaihtoehtoja ovat Pending, In transit ja Suspended. Näistä kannattaa valita ainakin suspended, mutta pitää varmistaa asetuksen toimivuus Finnan kanssa.
 
 ### e-Resource management (ERM)
 
