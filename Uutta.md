@@ -26,7 +26,7 @@ Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
 * Toimittaja-haun tuloksissa pääsee helpommin muokkaamaan toimittajan tietoja. Epäaktiiviset toimittajat näkyvät eri tyylillä kuin aktiiviset toimittajat.
 
 
-## Kuvailu
+## Kuvailu ja niteiden käsittely
 
 ### Tietueelle automaattisesti biblionumber 001:een
 
@@ -38,6 +38,17 @@ Tarpeellisuus: Pakollinen
   
 Tänne siirretty luettelointiin liittyvät työkalut.
 
+### Niteille "nidearvopohjat"
+
+Niteiden lisäykselle voi tehdä "nidearvopohjia". Niteelle valitaan halutut arvot ja valitaan nidemuokkaustaulukon alapuolelta "Tallenna pohjana".
+![kuva](https://user-images.githubusercontent.com/33121325/216349860-bd19779a-e805-4ed2-957a-a2156dd248b8.png)
+
+Pohjalle pitää antaa nimi. Sen voi jakaa myös muiden käyttöön.
+![kuva](https://user-images.githubusercontent.com/33121325/216349940-c330e811-683f-4daf-a4b2-ac7b6457536a.png)
+
+Kun luodaan uutta nidettä, nidetietojen yläpuolelle tulee ehdolle mahdollisuus käyttää pohjaa. Valitse haluttu pohja ja klikkaa _Käytä pohjaa_. Uuden niteen kentät täyttyvät tallennetuilla arvoilla.
+
+![kuva](https://user-images.githubusercontent.com/33121325/216350507-64b94c5d-a12c-4660-908f-710e42f92bf3.png)
 
 ## Taustalla
 
