@@ -11,23 +11,60 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
 * Takaisin ylös -nappula
   * Pitkillä sivuilla näkyy Takaisin ylös -nappula
 
+### Täysin uusittu vihreä ulkonäkö
+
+Fonttikoko on monessa paikkaa pienempi. "Pikakorjauksena" kannattaa käyttää selaimen zoomaustoimintoja eli ctrl+ ja ctrl-. Zoomaus ei ole optimaalinen kaikissa tapauksissa, esim. päivämääräkentät eivät suurene samassa suhteessa kuin niiden sisällä olevat numerot.
+
+### Desimaalierotin näkyy kaikilla näytöillä noudattaen CurrencyFormat-asetusta 
+  
+Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
+
 ## Hankinta
 
 * Tili-taulun sarakkeiden näkyvyyttä voi säätää.
 
 * Toimittaja-haun tuloksissa pääsee helpommin muokkaamaan toimittajan tietoja. Epäaktiiviset toimittajat näkyvät eri tyylillä kuin aktiiviset toimittajat.
 
+
+## Kuvailu
+
+### Tietueelle automaattisesti biblionumber 001:een
+
+Järjestelmäasetukselle autoControlNumber voi määritellä asetetaanko biblionumber automaattisesti kuvailutietueen 001:een tallennuksen yhteydessä. Toimii myös, kun lisätään tietue hankinnassa uudesta tyhjästä tietueesta.
+
+Tarpeellisuus: Pakollinen
+
+### Kuvailu-osioon "aloitussivu" 
+  
+Tänne siirretty luettelointiin liittyvät työkalut.
+
+
 ## Taustalla
 
-* Taustatöihin mukaan indeksoinnit
+### Taustatöihin mukaan indeksoinnit
 
-* Kuittiin saa tulostettua asiakkaan viestiasetustyypin, eli millä tavalla asiakkaalle on lähtenyt viesti esim. noutoilmoituksesta.
+Indeksoinnit tallentuvat taustatöiden jonoon.
+
+### Kuittiin saa tulostettua asiakkaan viestiasetustyypin 
+
+eli millä tavalla asiakkaalle on lähtenyt viesti esim. noutoilmoituksesta.
   * https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30076
   * https://wiki.koha-community.org/wiki/Notices_and_Slips_Library#Hold_Slip_-_Print_patron_messaging_preference
 
+### ONLYMESSAGE-toiminto yhteisössä 
+
+UpdateNotForLoanStatusInCheckin-järjestelmäasetuksessa ollut Koha-Suomen toiminto ONLYMESSAGE, jolla näytetään ei lainata -tilan kuvaus palautuksessa on päätynyt nyt myös yhteisöversioon.
+
 ## Autentikointi
 
-* asiakastyypille voi asettaa salasanan vanhentumisjan päivissä. Käyttäjä saa sisään kirjautuessa ilmoituksen/linkin, jolla pääsee vaihtamaan salasanan. Periaatteessa toimii myös käyttäjätunnuksille, mutta yhteisön manuaalin mukaan salasanan vaihto tapahtuu opacin puolella ja Koha-Suomen kimpoissa ei ole Kohan oma verkkokirjasto käytössä. **Pitää testata**.
+### Salasanalle vanhentumisaika
+
+Asiakastyypille voi asettaa salasanan vanhentumisjan päivissä. Käyttäjä saa sisään kirjautuessa ilmoituksen/linkin, jolla pääsee vaihtamaan salasanan. Periaatteessa toimii myös käyttäjätunnuksille, mutta yhteisön manuaalin mukaan salasanan vaihto tapahtuu opacin puolella ja Koha-Suomen kimpoissa ei ole Kohan oma verkkokirjasto käytössä. **Pitää testata**.
+
+
+### Kaksivaiheinen kirjautuminen
+
+Kohaan on lisätty virkailijaliittymään tuki [kaksivaiheiselle kirjautumiselle](https://koha-community.org/manual/22.11/en/html/patrons.html#two-factor-authentication-staff-label).
 
 ## Varaukset
 
@@ -59,26 +96,7 @@ Nideryhmään tehty varaus
 Järjestelmäasetuksella OPACAllowUserToChangeBranch voidaan määrittää, minkä "ei odottavien" -varausten noutokirjaston asiakas voi muuttaa. Vaihtoehtoja ovat Pending, In transit ja Suspended. Näistä kannattaa valita ainakin suspended, mutta pitää varmistaa asetuksen toimivuus Finnan kanssa.
 
 
-
-### Täysin uusittu vihreä ulkonäkö
-
-  * Fonttikoko monessa paikkaa pienempi, kaipaa säätöä.
-
-### Tietueelle automaattisesti biblionumber 001:een
-
-Järjestelmäasetukselle autoControlNumber voi määritellä asetetaanko biblionumber automaattisesti kuvailutietueen 001:een tallennuksen yhteydessä. Toimii myös, kun lisätään tietue hankinnassa uudesta tyhjästä tietueesta.
-
-Tarpeellisuus: Pakollinen
-
-### Desimaalierotin näkyy kaikilla näytöillä noudattaen CurrencyFormat-asetusta 
-  
-* Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
-
-### ONLYMESSAGE-toiminto yhteisössä 
-
-### Luettelointi-osioon "aloitussivu" 
-  
-* Tänne siirretty luettelointiin liittyvät työkalut
+## Lainaus
 
 ### Item bundles
 
@@ -89,6 +107,8 @@ Pakettia palauttaessa virkailijan pitää vahvistaa, että kaikki pakettiin kuul
 Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue.
 
 [Kuvaus yhteisön manuaalissa](https://koha-community.org/manual/22.11/en/html/circulation.html#circulating-bundles).
+
+### Asiakkaat
 
 ### Tervetuloviestin lähetys asiakkaalle
 
@@ -109,17 +129,55 @@ Mahdollisia käyttötarkoituksia: uusille asiakkaille lähtetään kortin tekemi
 
 AutoEmailNewUser ja AutoEmailPrimaryAddress asetuksissa määritetään, lähetetäänkö tervetuloviesti automaattisesti ja mihin asiakkaan osoitteeseen se lähetetään.
 
-### CurbsidePickup
+### DisplayClearScreenButton-järjestelmäasetuksessa uusia vaihtoehtoja
 
-Toiminnolla voi sopia asiakkaiden kanssa "noutoaikoja". Toiminto on todennäköisesti luotu korona-aikaan, jolloin kirjastoihin ei päästetty asiakkaita sisään. Järjestelmäasetuksella CurbsidePickup toiminnon saa päälle. Vaatinee toimiakseen Kohan oman opacin.
+DisplayClearScreenButton-järjestelmäasetukseen on tullut uusia vaihtoehtoja. Nyt siellä voi valita näytetäänkö tyhjennysnappi vai ei ja lisäksi valita "Show print slip and clear screen buttons" sekä "Show print quick slip and clear screen buttons". Eli käytännössä voi valita, tulostetaanko printteripainikkeesta asiakkaan lainakuitti (kaikki lainat) vai pikakuitti (tänään lainatut).
 
-[Ollut aiemmin liitännäinen](https://bywatersolutions.com/education/curbside-pickup-plugin)
+![kuva](https://user-images.githubusercontent.com/33121325/215079010-a6dc665a-49a4-439f-80cb-abeb8e7749b6.png)
 
-### SIP2
+### Patron restrictions
+
+Ylläpito -> Patron restrictions
+![kuva](https://user-images.githubusercontent.com/33121325/215767969-8769f541-7b72-401a-8fa4-ad25de39a7a1.png)
+
+Toiminnolla voi lisätä asiakasrajoitetyyppejä, jotka näkyvät asiakkaan Rajoitukset-välilehdellä.
+![kuva](https://user-images.githubusercontent.com/33121325/215767707-ee61aadf-593a-40ec-a7c5-8ab432cc91f0.png)
+
+Jotta näkyvät asiakkaan rajoitukset-sivulla, pitää järjestelmäasetuksessa PatronRestrictionTypes olla Allow.
+
+[Koha-manuaali](https://koha-community.org/manual/22.11/en/html/administration.html#patron-restrictions)
+
+### NotifyPasswordChange
+
+NotifyPasswordChange-asetuksella määritetään, lähetetäänkö asiakkaalle sähköpostiviesti, kun hänen salasanansa vaihtuu. Viestissä käytetään viestipohjaa PASSCHANGE.
+
+## Tiedonhaku
+
+### SavedSearchFilters eli Räätälöidyt rajaukset
+
+Hakufilttereillä voi luoda tiedonhaussa linkkejä fasettien yläpuolelle tallennettuihin hakuihin. Tällä voisi toteuttaa esim. Emokohde/osakohde-fasetin. Vaatii käyttäjäoikeuden _manage_search_filters_.
+
+![kuva](https://user-images.githubusercontent.com/33121325/215780726-13ab6f40-1445-45eb-a498-67aaca13caa9.png)
+
+Ohje: 
+* Laita päälle SavedSearchFilters-järjestelmäasetus. 
+* Tee haku bib-level:("a") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Osakohde** ja tallenna. 
+* Tee uusi haku bib-level:("m") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Emokohde** ja tallenna.
+
+###  StaffHighlightedWords
+
+StaffHighlightedWords-järjestelmäasetuksella määritetään korostetaanko virkailijaliittymässä haun tuloksissa haettu/haetut termit.
+![kuva](https://user-images.githubusercontent.com/33121325/216061306-0ea3d726-a85a-455f-978a-46ddc98c6018.png)
+
+### IntranetAddMastheadLibraryPulldown
+
+Järjestelmäasetuksella IntranetAddMastheadLibraryPulldown voi määritellä näytetäänkö ns. pikahaussa alasvetovalikko kirjastoista.
+![kuva](https://user-images.githubusercontent.com/33121325/216064725-906712b6-a69b-4179-af9e-76a713a3d6d0.png)
+## SIP2
 
 SIP2-rajapintaan liittyen on kaksi uutta järjestelmäasetusta
 
-#### SIP2SortBinMapping
+### SIP2SortBinMapping
 
 Use the following mappings to determine the sort_bin of a returned item.
 The mapping should be of the form 'branchcode:item field:comparator:item field value:sort bin number', with one mapping per line.
@@ -137,63 +195,34 @@ CPL:itype:eq:BOOK:1 - Will return sort bin 1 for an item of itemtype 'BOOK' retu
 CPL:itemcallnumber:<:339.6:3 - Will return sort bin 3 for an item with a callnumber less than 339.6 returned to CPL .
 CPL:homebranch:ne:\$holdingbranch:X - Will return sort bin 'X' for an item returned to CPL where the holdingbranch is not equal to the homebranch (i.e. any item belonging to a different branch than CPL).
 
-#### UseLocationAsAQInSIP
+### UseLocationAsAQInSIP
 Use homebranch/permanent_location for AQ field in SIP protocol.
 
-### DisplayClearScreenButton-järjestelmäasetuksessa uusia vaihtoehtoja
+## Muut toiminnot
 
-DisplayClearScreenButton-järjestelmäasetukseen on tullut uusia vaihtoehtoja. Nyt siellä voi valita näytetäänkö tyhjennysnappi vai ei ja lisäksi valita "Show print slip and clear screen buttons" sekä "Show print quick slip and clear screen buttons". Eli käytännössä voi valita, tulostetaanko printteripainikkeesta asiakkaan lainakuitti (kaikki lainat) vai pikakuitti (tänään lainatut).
+### CurbsidePickup
 
-![kuva](https://user-images.githubusercontent.com/33121325/215079010-a6dc665a-49a4-439f-80cb-abeb8e7749b6.png)
+Toiminnolla voi sopia asiakkaiden kanssa "noutoaikoja". Toiminto on todennäköisesti luotu korona-aikaan, jolloin kirjastoihin ei päästetty asiakkaita sisään. Järjestelmäasetuksella CurbsidePickup toiminnon saa päälle. Vaatinee toimiakseen Kohan oman opacin.
+
+[Ollut aiemmin liitännäinen](https://bywatersolutions.com/education/curbside-pickup-plugin)
 
 
 ### e-Resource management (ERM)
 
 Versioon 22.11 on lisätty ERM-tuki. Kuvaus [Koha-manuaalissa](https://koha-community.org/manual/22.11/en/html/erm.html).
 
-### Patron restrictions
 
-Ylläpito -> Patron restrictions
-![kuva](https://user-images.githubusercontent.com/33121325/215767969-8769f541-7b72-401a-8fa4-ad25de39a7a1.png)
-
-Toiminnolla voi lisätä asiakasrajoitetyyppejä, jotka näkyvät asiakkaan Rajoitukset-välilehdellä.
-![kuva](https://user-images.githubusercontent.com/33121325/215767707-ee61aadf-593a-40ec-a7c5-8ab432cc91f0.png)
-
-Jotta näkyvät asiakkaan rajoitukset-sivulla, pitää järjestelmäasetuksessa PatronRestrictionTypes olla Allow.
-
-[Koha-manuaali](https://koha-community.org/manual/22.11/en/html/administration.html#patron-restrictions)
 
 ###  ListOwnershipUponPatronDeletion ja ListOwnerDesignated
 
 Asetuksilla voi määrittää, mitä tehdään julkisille listoille, kun niiden omistaja poistetaan. Jos listat siirretään toiselle käyttäjälle, voi asetukseen määrittää kenelle ne siirretään. Jos ListOwnerDesignated jätetään tyhjäksi, voi poistaja valita, kenelle lista siirretään.
 
-### SavedSearchFilters eli Räätälöidyt rajaukset
 
-Hakufilttereillä voi luoda tiedonhaussa linkkejä fasettien yläpuolelle tallennettuihin hakuihin. Tällä voisi toteuttaa esim. Emokohde/osakohde-fasetin. Vaatii käyttäjäoikeuden _manage_search_filters_.
 
-![kuva](https://user-images.githubusercontent.com/33121325/215780726-13ab6f40-1445-45eb-a498-67aaca13caa9.png)
 
-Ohje: 
-* Laita päälle SavedSearchFilters-järjestelmäasetus. 
-* Tee haku bib-level:("a") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Osakohde** ja tallenna. 
-* Tee uusi haku bib-level:("m") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Emokohde** ja tallenna.
 
-### NotifyPasswordChange
 
-NotifyPasswordChange-asetuksella määritetään, lähetetäänkö asiakkaalle sähköpostiviesti, kun hänen salasanansa vaihtuu. Viestissä käytetään viestipohjaa PASSCHANGE.
 
-###  StaffHighlightedWords
 
-StaffHighlightedWords-järjestelmäasetuksella määritetään korostetaanko virkailijaliittymässä haun tuloksissa haettu/haetut termit.
-![kuva](https://user-images.githubusercontent.com/33121325/216061306-0ea3d726-a85a-455f-978a-46ddc98c6018.png)
-
-### Kaksivaiheinen kirjautuminen
-
-Kohaan on lisätty virkailijaliittymään tuki [kaksivaiheiselle kirjautumiselle](https://koha-community.org/manual/22.11/en/html/patrons.html#two-factor-authentication-staff-label).
-
-### IntranetAddMastheadLibraryPulldown
-
-Järjestelmäasetuksella IntranetAddMastheadLibraryPulldown voi määritellä näytetäänkö ns. pikahaussa alasvetovalikko kirjastoista.
-![kuva](https://user-images.githubusercontent.com/33121325/216064725-906712b6-a69b-4179-af9e-76a713a3d6d0.png)
 
 
