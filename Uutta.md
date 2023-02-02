@@ -19,6 +19,16 @@ Fonttikoko on monessa paikkaa pienempi. "Pikakorjauksena" kannattaa käyttää s
   
 Desimaalierottimena toimii edelleen piste tietoja syöttäessä. 
 
+### Sivut-toiminto
+
+Työkaluissa on uusi Sivut-toiminto, jolla voi tehdä omia sivuja Kohaan.
+
+Sivujen ylläpito
+![kuva](https://user-images.githubusercontent.com/33121325/216358772-e38e10b2-aab5-4a67-a224-7e062a89e8b2.png)
+
+Testisivu
+![kuva](https://user-images.githubusercontent.com/33121325/216358989-cd17e371-b2db-4bb8-85ba-b1c39e2e3d05.png)
+
 ## Hankinta
 
 * Tili-taulun sarakkeiden näkyvyyttä voi säätää.
