@@ -162,6 +162,13 @@ Jotta näkyvät asiakkaan rajoitukset-sivulla, pitää järjestelmäasetuksessa 
 
 NotifyPasswordChange-asetuksella määritetään, lähetetäänkö asiakkaalle sähköpostiviesti, kun hänen salasanansa vaihtuu. Viestissä käytetään viestipohjaa PASSCHANGE.
 
+### Aikuisasiakastyypin voi määrittää huollettavaksi
+
+Aikuisasiakastyypin voi määrittää huollettavaksi asiakastyyppien ylläpidossa. Aiemmin asiakastyyppi piti määrittää lapsi-tyyppiseksi, jotta asiakkaan lisäys/muokkausnäytölle tuli mahdollisuus lisätä asiakkaalle takaaja. Tätä voi käyttää esim. Huollettava muu kuin lapsi -asiakastyypillä.
+
+![kuva](https://user-images.githubusercontent.com/33121325/216356296-0be5b1db-a643-4026-8db6-d912aaed1e05.png)
+(Kuva englanniksi, koska suomenkielisessä versiossa oli käännösvirhe)
+
 ## Tiedonhaku
 
 ### SavedSearchFilters eli Räätälöidyt rajaukset
