@@ -8,8 +8,6 @@ Alle on kerätty suomalaisten kannalta keskeisiä muutoksia, jotka on tullut ver
 
 ## Yleistä
 
-* Takaisin ylös -nappula
-  * Pitkillä sivuilla näkyy Takaisin ylös -nappula
 
 ### Täysin uusittu vihreä ulkonäkö
 
@@ -128,6 +126,10 @@ Pakettia palauttaessa virkailijan pitää vahvistaa, että kaikki pakettiin kuul
 Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue.
 
 [Kuvaus yhteisön manuaalissa](https://koha-community.org/manual/22.11/en/html/circulation.html#circulating-bundles).
+
+###  AllowSetAutomaticRenewal 
+
+Asetuksella voi määrittää piiloon automaattinen uusinta -täpän lainauksessa. Korvaa aiemman IntranetUserCSS:ään lisätyn piilotuksen.
 
 ### Asiakkaat
 
