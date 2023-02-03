@@ -141,7 +141,7 @@ Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue.
 
 Asetuksella voi määrittää piiloon automaattinen uusinta -täpän lainauksessa. Korvaa aiemman IntranetUserCSS:ään lisätyn piilotuksen.
 
-### Asiakkaat
+## Asiakkaat
 
 ### Tervetuloviestin lähetys asiakkaalle
 
@@ -190,6 +190,14 @@ Aikuisasiakastyypin voi määrittää huollettavaksi asiakastyyppien ylläpidoss
 
 ![kuva](https://user-images.githubusercontent.com/33121325/216356296-0be5b1db-a643-4026-8db6-d912aaed1e05.png)
 (Kuva englanniksi, koska suomenkielisessä versiossa oli käännösvirhe)
+
+### Ilmoitukset-välilehteä selkeytetty
+
+Ilmoitukset-välilehdellä on selkeytetty yksittäisen viestin näyttämistä.
+![kuva](https://user-images.githubusercontent.com/33121325/216629917-ffbad8f1-6db4-4140-ae38-9f36d6b23403.png)
+
+Jos viestin lähetys on epäonnistunut, on esikatselussa myös Lähetä uudelleen -nappula.
+![kuva](https://user-images.githubusercontent.com/33121325/216630137-9e2aeec0-35ed-49c0-b0bb-148717f3e653.png)
 
 ## Tiedonhaku
 
