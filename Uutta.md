@@ -119,6 +119,11 @@ Järjestelmäasetuksella OPACAllowUserToChangeBranch voidaan määrittää, mink
 Noudettavissa olevat varaukset -raportille on lisätty uusi sarake, jossa näytetään varauksen vanhenemispäivä.
 ![kuva](https://user-images.githubusercontent.com/33121325/216627456-ab4878a8-7aa6-4cfb-8a0f-1b6691016228.png)
 
+### Varausjono-raportille asiakastyyppi
+
+Varausjono-raportille on mahdollista saada näkyville omaan sarakkeeseen varaajan asiakastyyppi.
+![kuva](https://user-images.githubusercontent.com/33121325/216628515-28042e14-5a18-46b1-9641-6471bbf0f7ea.png)
+
 
 ## Lainaus
 
