@@ -114,6 +114,11 @@ Nideryhmään tehty varaus
 
 Järjestelmäasetuksella OPACAllowUserToChangeBranch voidaan määrittää, minkä "ei odottavien" -varausten noutokirjaston asiakas voi muuttaa. Vaihtoehtoja ovat Pending, In transit ja Suspended. Näistä kannattaa valita ainakin suspended, mutta pitää varmistaa asetuksen toimivuus Finnan kanssa.
 
+### Noudettavissa olevat varaukset -raportille varauksen vanhenemispäivä
+
+Noudettavissa olevat varaukset -raportille on lisätty uusi sarake, jossa näytetään varauksen vanhenemispäivä.
+![kuva](https://user-images.githubusercontent.com/33121325/216627456-ab4878a8-7aa6-4cfb-8a0f-1b6691016228.png)
+
 
 ## Lainaus
 
