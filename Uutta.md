@@ -248,6 +248,19 @@ CPL:homebranch:ne:\$holdingbranch:X - Will return sort bin 'X' for an item retur
 ### UseLocationAsAQInSIP
 Use homebranch/permanent_location for AQ field in SIP protocol.
 
+## Raportit
+
+### Automaattisesti linkkejä raportin tuloksiin
+
+Jos raportin sarakkeissa on borrowernumber, cardnumber, itemnumber tai biblionumber, tekee Koha automaattisesti linkin asiakkaaseen, niteeseen ja tietueeseen:
+
+![kuva](https://user-images.githubusercontent.com/33121325/216981502-a27cee0e-a5d4-4bcc-8d4d-208b575cf9ba.png)
+
+Tunnisteiden valikot:
+
+![kuva](https://user-images.githubusercontent.com/33121325/216983388-3ba599e9-3911-4f33-bfb6-59899e97ed30.png)
+
+
 ## Muut toiminnot
 
 ### CurbsidePickup
