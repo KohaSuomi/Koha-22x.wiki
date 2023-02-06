@@ -85,6 +85,8 @@ Asiakastyypille voi asettaa salasanan vanhentumisjan päivissä. Käyttäjä saa
 
 Kohaan on lisätty virkailijaliittymään tuki [kaksivaiheiselle kirjautumiselle](https://koha-community.org/manual/22.11/en/html/patrons.html#two-factor-authentication-staff-label).
 
+Ehdotus: käyttöön ainakin superlibrarian-oikeuksilla oleville tunnuksille?
+
 ## Varaukset
 
 ### RealTimeHoldsQueue
