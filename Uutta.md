@@ -292,6 +292,11 @@ Kausijulkaisutilaukselle voi määrittää myös kokoelmakoodin.
 
 ![kuva](https://user-images.githubusercontent.com/33121325/217204571-1f509509-67b1-489a-ad6e-a1ad3b16f3ae.png)
 
+### Vastaanottopäivä täyttyy automaattisesti tallennettaessa
+
+Kausijulkaisujen vastaanottoon on tehty muutos, että vastaanottopäivä (hankintapäivä) täyttyy automaattisesti tallennettaessa. Tähän liittyvässä [bugzilla-tiketissä](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29815) tuodaan esille sellainen ongelma, että toiminto aktivoituu myös esim. tietueen perustiedot-näytöltä niteitä lisätessä. Alkuperäisenä tarkoituksena on ilmeisesti ollut, että ne kentät, joihin on kytketty dateaccessioned.pl-liitännäinen täyttyy automaattisesti. Ilmeisesti joissain kirjastoissa samaa pluginia on käytetty myös muissa päivämääräkentissä ja se on aiheuttanut ongelmia.
+
+Tätä kannattaa testata huolellisesti erilaisissa niteen muokkaus/lisäystoiminnoissa (esim. erämuokkaus).
 
 ## Muut toiminnot
 
