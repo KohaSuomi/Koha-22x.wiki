@@ -359,8 +359,8 @@ Niteen automaattiseen muokkaukseen iän mukaan on lisätty mahdollisuus määrit
 
 ![kuva](https://user-images.githubusercontent.com/33121325/217254083-e18ef80c-682b-4388-835d-7adf42997010.png)
 
+### AllowRenewalIfOtherItemsAvailable -asetuksen toimivuutta parannettu
 
-
-
+Jos AllowRenewalIfOtherItemsAvailable -järjestelmäasetus on päällä, voi asiakas uusia varatun tietueen lainan, jos tietueessa on muita niteitä, jotka voi täyttää varauksen. Tämä asetus on kuitenkin aiheuttanut saatavuuslaskentaan suorituskykyongelmia ja se on jouduttu ottamaan pois päältä. Nyt sen toimivuutta on parannettu, joten tätä ehkä kannattaisi testata uudessa versiossa.
 
 
