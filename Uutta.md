@@ -139,6 +139,9 @@ Kun tekee varausta, näytetään varauksenteko-sivulla nyt nimekkeen lisäksi my
 
 ![kuva](https://user-images.githubusercontent.com/33121325/217240485-566f9e55-6846-4e37-84d9-aa7d57e974d5.png)
 
+### Varausmuistutuksen lähetykseen lähetä vain kerran -vaihtoehto
+
+Tällä hetkellä kun lähetetään varausmuistutuksia, lähetetään viesti joka päivä, jos muistutus halutaan lähettää esim. 3 päivää ennen viimeistä noutopäivää. Jatkossa voidaan määrittää, että ilmoitus lähetetään vain sinä päivänä, mitä on määritetty. Eli viesti lähtee kerran esim. 3 päivää ennen viimeistä noutopäivää.
 
 ## Lainaus
 
