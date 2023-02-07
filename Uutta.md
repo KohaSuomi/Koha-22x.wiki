@@ -127,6 +127,19 @@ Varausjono-raportille on mahdollista saada näkyville omaan sarakkeeseen varaaja
 ![kuva](https://user-images.githubusercontent.com/33121325/216628515-28042e14-5a18-46b1-9641-6471bbf0f7ea.png)
 
 
+### Asiakkaan tiedoissa varaukset-välilehdelle nidetyyppi näkyviin
+
+Asiakkaan tietoihin/lainaukseen varaukset-välilehdelle on lisätty Nidetyyppi-sarake, johon tulee näkyviin nidetyyppi, kun varaus on jäänyt kiinni. Jos varaus on nidevaraus, näkyy nidetyyppi silloin myös ennen kiinnijäämistä.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217239513-03398cf9-9e40-4858-9bd1-fe6e725646ab.png)
+
+### Varauksenteko-sivulle lisätty tekijä-tieto
+
+Kun tekee varausta, näytetään varauksenteko-sivulla nyt nimekkeen lisäksi myös tekijätieto:
+
+![kuva](https://user-images.githubusercontent.com/33121325/217240485-566f9e55-6846-4e37-84d9-aa7d57e974d5.png)
+
+
 ## Lainaus
 
 ### Item bundles
@@ -201,6 +214,10 @@ Ilmoitukset-välilehdellä on selkeytetty yksittäisen viestin näyttämistä.
 Jos viestin lähetys on epäonnistunut, on esikatselussa myös Lähetä uudelleen -nappula.
 ![kuva](https://user-images.githubusercontent.com/33121325/216630137-9e2aeec0-35ed-49c0-b0bb-148717f3e653.png)
 
+### Show fines to guarantor/Näytä maksut huoltajalle -riville oma tunniste
+
+Asiakkaan tiedot-sivulla on lisätty Show fines to guarantor -riville on tunniste, jolloin sen käsittely esim. IntranetUserCSS-asetuksessa on helpompaa. Tämä rivi lienee monessa kimpassa jo nyt piilotettu.
+
 ## Tiedonhaku
 
 ### SavedSearchFilters eli Räätälöidyt rajaukset
@@ -241,6 +258,14 @@ Hakutulos
 Rajattu tulos
 
 ![kuva](https://user-images.githubusercontent.com/33121325/217170765-14446b56-de38-4238-a021-da8888660817.png)
+
+
+### Nidehaun tuloksiin eräpäivä
+
+Nidehaun tuloksiin on lisätty uusi sarake, jossa kerrotaan lainan eräpäivä, mikäli nide on lainassa.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217238677-996445c5-9d7a-48c7-abb7-51ccedbb4b58.png)
+
 
 ## SIP2
 
@@ -322,6 +347,17 @@ Nidehaun räätälöityjen kenttien hallintaa on muutettu niin, että osakenttä
 
 ![kuva](https://user-images.githubusercontent.com/33121325/217169046-a2c3bd9c-b522-466f-a8cf-e5851a3e8827.png)
 
+### Taulujen asetukset -sivulla voi määrittää taulun rivien oletusmäärän ja -järjestyksen
+
+Taulujen asetukset -sivulle ylläpidossa on lisätty osalle tauluista mahdollisuuden määrittää taulun rivien oletusmäärä ja minkä sarakkeen mukaan tiedot oletuksena järjestetään.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217244266-3cbe59b1-1f0c-4b16-bb0c-4de1c3f130aa.png)
+
+### Niteen automaattinen muokkaus iän mukaan noudattamaan muitakin kuin dateaccessioned-kenttää
+
+Niteen automaattiseen muokkaukseen iän mukaan on lisätty mahdollisuus määrittää, että ikä lasketaan muusta päivämääräkentästä kuin hankintapäivästä. Valittavana on niteen muut päivämääräkentät kuten datelastseen, replacementpricedate.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217254083-e18ef80c-682b-4388-835d-7adf42997010.png)
 
 
 
