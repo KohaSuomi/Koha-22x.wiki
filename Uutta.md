@@ -223,6 +223,25 @@ StaffHighlightedWords-järjestelmäasetuksella määritetään korostetaanko vir
 
 Järjestelmäasetuksella IntranetAddMastheadLibraryPulldown voi määritellä näytetäänkö ns. pikahaussa alasvetovalikko kirjastoista.
 ![kuva](https://user-images.githubusercontent.com/33121325/216064725-906712b6-a69b-4179-af9e-76a713a3d6d0.png)
+
+### Tarkassa haussa "Muokkaa hakua" -linkki
+
+Tarkan haun jälkeen hakutuloksissa näytetään tulostaulukon yläpuolella Muokkaa hakua -linkki, jolla voi palata muokkaamaan tekemäänsä tarkkaa hakua.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217170057-380e8603-9c11-4ebd-926d-ddd38b29a1d9.png)
+
+### Hakutuloksista hakeminen
+
+Hakutuloslistalta pystyy hakemaan taulukon yläpuolella olevalla Hae tuloksista -kentällä. Tällöin hakutuloksia rajataan kenttään kirjoitetulla termillä.
+
+Hakutulos
+
+![kuva](https://user-images.githubusercontent.com/33121325/217170542-29b8bd84-0d62-4970-b71f-ab2886604324.png)
+
+Rajattu tulos
+
+![kuva](https://user-images.githubusercontent.com/33121325/217170765-14446b56-de38-4238-a021-da8888660817.png)
+
 ## SIP2
 
 SIP2-rajapintaan liittyen on kaksi uutta järjestelmäasetusta
@@ -247,6 +266,10 @@ CPL:homebranch:ne:\$holdingbranch:X - Will return sort bin 'X' for an item retur
 
 ### UseLocationAsAQInSIP
 Use homebranch/permanent_location for AQ field in SIP protocol.
+
+### SIP-konfiguraatiossa voi määrittää, jääkö varaus kiinni
+
+SIP-tunnusten konfiguraatioon (palvelimella) on lisätty holds_get_captured-asetus, jolla voi jääkö varaukset kiinni palautettaessa SIPin kautta. SIP-laitteelle menee tieto, että niteeseen kohdistuu varaus, mutta nide ei jää kiinni varaukseen, eikä mene kuljetukseen. Varaukset jäävät kiinni vasta henkilökunnan palautettua niteen.
 
 ## Raportit
 
@@ -275,13 +298,15 @@ Toiminnolla voi sopia asiakkaiden kanssa "noutoaikoja". Toiminto on todennäköi
 Versioon 22.11 on lisätty ERM-tuki. Kuvaus [Koha-manuaalissa](https://koha-community.org/manual/22.11/en/html/erm.html).
 
 
-
 ###  ListOwnershipUponPatronDeletion ja ListOwnerDesignated
 
 Asetuksilla voi määrittää, mitä tehdään julkisille listoille, kun niiden omistaja poistetaan. Jos listat siirretään toiselle käyttäjälle, voi asetukseen määrittää kenelle ne siirretään. Jos ListOwnerDesignated jätetään tyhjäksi, voi poistaja valita, kenelle lista siirretään.
 
+### Nidehaun räätälöityjen kenttien hallinta
 
+Nidehaun räätälöityjen kenttien hallintaa on muutettu niin, että osakenttää ei enää tarvitse valita alasvetovalikosta. Siihen voi nyt itse kirjoittaa kirjaimen, mikä sallii myös esim. isojen kirjaimien käytön.
 
+![kuva](https://user-images.githubusercontent.com/33121325/217169046-a2c3bd9c-b522-466f-a8cf-e5851a3e8827.png)
 
 
 
