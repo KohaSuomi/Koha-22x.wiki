@@ -284,6 +284,15 @@ Tunnisteiden valikot:
 ![kuva](https://user-images.githubusercontent.com/33121325/216983388-3ba599e9-3911-4f33-bfb6-59899e97ed30.png)
 
 
+## Kausijulkaisut
+
+### Kausijulkaisutilaukselle voi määrittää kokoelmakoodin
+
+Kausijulkaisutilaukselle voi määrittää myös kokoelmakoodin.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217204571-1f509509-67b1-489a-ad6e-a1ad3b16f3ae.png)
+
+
 ## Muut toiminnot
 
 ### CurbsidePickup
