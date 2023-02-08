@@ -29,9 +29,21 @@ Testisivu
 
 ## Hankinta
 
-* Tili-taulun sarakkeiden näkyvyyttä voi säätää.
+### Tili-taulukon sarakkeiden näkyvyyttä voi säätää.
 
-* Toimittaja-haun tuloksissa pääsee helpommin muokkaamaan toimittajan tietoja. Epäaktiiviset toimittajat näkyvät eri tyylillä kuin aktiiviset toimittajat.
+Hankinnat-osion etusivulla olevan tili-taulukon sarakkeiden näkyvyyttä voi säätää.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217510648-8dd35cf0-9c6a-43d6-902e-8cdeb5f30441.png)
+
+### Toimittaja-haun tuloksissa pääsee helpommin muokkaamaan toimittajan tietoja
+
+Toimittaja-haun tuloksissa pääsee helpommin muokkaamaan toimittajan tietoja.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217511473-5b78a729-3686-4882-b9a8-75680d097a7d.png)
+
+Epäaktiiviset toimittajat näkyvät eri tyylillä kuin aktiiviset toimittajat.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217511868-db9b2da1-bfed-446a-984e-eb922b7cea4c.png)
 
 
 ## Kuvailu ja niteiden käsittely
