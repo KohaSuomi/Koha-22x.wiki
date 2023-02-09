@@ -38,10 +38,15 @@ Lista uusista järjestelmäasetuksista
 * RequirePaymentType
   * Suositus: harkinnan mukaan
 * SIP2SortBinMapping
+  * Selvitettävä, miten toimii.
 * ShowHeadingUse
+  * Suositus: ei liene tarpeen
 * StaffHighlightedWords
+  * Suositus: kimpan mieltymyksen mukaan
 * TwoFactorAuthentication
+  * käsitellään asiantuntijaryhmässä
 * UseRecalls
+  * Suositus: Ei käytetä
 
 ## 22.11
 
