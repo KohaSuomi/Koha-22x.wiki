@@ -233,6 +233,15 @@ Jos viestin lähetys on epäonnistunut, on esikatselussa myös Lähetä uudellee
 
 Asiakkaan tiedot-sivulla on lisätty Show fines to guarantor -riville on tunniste, jolloin sen käsittely esim. IntranetUserCSS-asetuksessa on helpompaa. Tämä rivi lienee monessa kimpassa jo nyt piilotettu.
 
+## Maksut
+
+### RequirePaymentType
+
+Asetuksella voi määrittää maksua vastaanotettaessa Maksutyypin valinnan pakolliseksi.
+
+![kuva](https://user-images.githubusercontent.com/33121325/217827836-481f2af2-14c9-4f9a-b8ad-11a69c7c824e.png)
+
+
 ## Tiedonhaku
 
 ### SavedSearchFilters eli Räätälöidyt rajaukset
