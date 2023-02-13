@@ -70,6 +70,17 @@ Kun luodaan uutta nidettä, nidetietojen yläpuolelle tulee ehdolle mahdollisuus
 
 ![kuva](https://user-images.githubusercontent.com/33121325/216350507-64b94c5d-a12c-4660-908f-710e42f92bf3.png)
 
+### ApplyFrameworkDefaults
+
+Asetuksella määritetään, milloin käytetään luettelointipohjan oletusarvoja. Vaihtoehdot ovat:
+* uutta tietuetta kuvailtaessa
+* kun vaihdetaan kuvailupohja muokatessa olemassa olevaa kuvailutietuetta
+* kun luodaan olemassa olevasta tietueesta kopio
+* kun tuodaan tietue z39.50-rajapinnan kautta
+
+![kuva](https://user-images.githubusercontent.com/33121325/218450845-9e63f9bc-1544-4351-b6e4-9ea800025fb4.png)
+
+
 ## Taustalla
 
 ### Taustatöihin mukaan indeksoinnit
