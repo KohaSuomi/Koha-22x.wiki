@@ -42,3 +42,5 @@ Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
   * poistetaan circulation_rules-taulusta rivit, joissa rule_value = "returnbylibrarygroup"
   * poistetaan library_groups-taulusta sarake ft_local_float_group
 * Muistetaan vaihtaa _staffClientBaseURL_-asetukseen oikea virkailijaliittymän polku. Muuten kielen vaihtaminen heittää etusivulle.
+* Poistetaan koha-httpd.confista ProxyPassit mm. erämuokkaus sivulle
+  * voi tehdä valmiiksi  /var/lib/lxc-shards/etc/*-next/koha alla
