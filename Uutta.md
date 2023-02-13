@@ -166,7 +166,7 @@ Kun tekee varausta, näytetään varauksenteko-sivulla nyt nimekkeen lisäksi my
 
 Tällä hetkellä kun lähetetään varausmuistutuksia, lähetetään viesti joka päivä, jos muistutus halutaan lähettää esim. 3 päivää ennen viimeistä noutopäivää. Jatkossa voidaan määrittää, että ilmoitus lähetetään vain sinä päivänä, mitä on määritetty. Eli viesti lähtee kerran esim. 3 päivää ennen viimeistä noutopäivää.
 
-## Lainaus
+## Lainaus ja palautus
 
 ### Item bundles
 
@@ -181,6 +181,10 @@ Liittyy järjestelmäasetukset BundleLostValue ja BundleNotLoanValue.
 ###  AllowSetAutomaticRenewal 
 
 Asetuksella voi määrittää piiloon automaattinen uusinta -täpän lainauksessa. Korvaa aiemman IntranetUserCSS:ään lisätyn piilotuksen.
+
+### AutomaticConfirmTransfer
+
+Järjestelmäasetus, jossa valitaan, vahvistetaanko niteen kuljetus automaattisesti, jos kuljetuspoppari "ohitetaan".
 
 ## Asiakkaat
 
