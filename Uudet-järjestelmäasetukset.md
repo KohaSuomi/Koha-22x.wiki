@@ -51,9 +51,15 @@ Lista uusista järjestelmäasetuksista
 ## 22.11
 
 * ApplyFrameworkDefaults
+  * Asetuksella määritetään, milloin käytetään luettelointipohjan oletusarvoja.
+  * Suositus: testattava vielä
 * AuthorityXSLTOpacResultsDisplay
+  * Suositus: ei tarpeellinen
 * AutoLinkBiblios
+  * Suositus: testattava
 * AutomaticWrongTransfer
+  * Tällaista ei taida olla olemassa, koska tästä ei löydy mistään muualta mainintaa kuin release noteseista.
+  * Kuuluisikohan olla AutomaticConfirmTransfer, jossa valitaan, vahvistetaanko kuljetus automaattisesti, jos kuljetuspoppari "ohitetaan".
 * BundleLostValue
 * BundleNotLoanValue
 * CircControlReturnsBranch
