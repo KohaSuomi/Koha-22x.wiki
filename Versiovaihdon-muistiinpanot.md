@@ -44,3 +44,8 @@ Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
 * Muistetaan vaihtaa _staffClientBaseURL_-asetukseen oikea virkailijaliittymän polku. Muuten kielen vaihtaminen heittää etusivulle.
 * Poistetaan koha-httpd.confista ProxyPassit mm. erämuokkaus sivulle
   * voi tehdä valmiiksi  /var/lib/lxc-shards/etc/*-next/koha alla
+
+# Nextiltä tuotantoon
+
+Kopioidaan versionvaihdon aikaan nextiltä tuotantoon seuraavat tiedot:
+* järjestelmäasetukset
