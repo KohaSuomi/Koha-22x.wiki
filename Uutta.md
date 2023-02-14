@@ -110,6 +110,16 @@ Kohaan on lisätty virkailijaliittymään tuki [kaksivaiheiselle kirjautumiselle
 
 Ehdotus: käyttöön ainakin superlibrarian-oikeuksilla oleville tunnuksille?
 
+### Tuki laajemmin erilaisille SSO-kirjautumispalveluille
+
+Setting up Single Sign On (SSO) authentication in Koha is now easier than ever.
+
+There are different protocols (agreed set of rules) for implementing SSO. Traditionally, the Koha community has used SAML protocol SSO. However, with this enhancement it is now easier than ever to implement SSO using the OAuth and OIDC (OpenIDConnect) protocols.
+
+Koha is no longer tied to using Google as the Identity Provider (application storing user information), it's now possible to integrate with other identity providers, and not just one at a time.
+
+Lähde: https://www.catalyst.net.nz/blog/release-of-koha-2211
+
 ## Varaukset
 
 ### RealTimeHoldsQueue
