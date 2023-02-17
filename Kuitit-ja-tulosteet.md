@@ -1,0 +1,72 @@
+Koottuna uudet kuittipohjat
+
+## ACCOUNTS_SUMMARY eli asiakkaan maksut
+
+Koha-yhteisössä on toteutettu asiakkaan maksukuitti, joka korvaa aiemman Koha-Suomen oman FINESLIP-kuittipohjan.
+
+```
+[% USE Branches %]
+[% USE Koha %]
+[% USE KohaDates %]
+[% USE Price %]
+[% PROCESS 'accounts.inc' %]
+<table>
+  [% IF ( Koha.Preference('LibraryName') ) %]
+    <tr>
+      <th colspan='4' class='centerednames'>
+        <h1>[% Koha.Preference('LibraryName') | html %]</h1>
+      </th>
+    </tr>
+  [% END %]
+
+  <tr>
+    <th colspan='4' class='centerednames'>
+      <h2>[% Branches.GetName( borrower.branchcode ) | html %]</h2>
+    </th>
+  </tr>
+
+  <tr>
+    <th colspan='4' class='centerednames'>
+      <h3>Voimassa olevat maksut</h3>
+    </th>
+  </tr>
+
+  [% IF borrower.account.outstanding_debits.total_outstanding %]
+  <tr>
+    <th>Päivämäärä</th>
+    <th>Maksu</th>
+    <th>Määrä</th>
+    <th>Maksamatta</th>
+  </tr>
+  [% FOREACH debit IN borrower.account.outstanding_debits %]
+  <tr>
+    <td>[% debit.date | $KohaDates %]</td>
+    <td>
+      [% PROCESS account_type_description account=debit %]
+      [%- IF debit.description %], [% debit.description | html %][% END %]
+    </td>
+    <td class='debit'>[% debit.amount | $Price %]</td>
+    <td class='debit'>[% debit.amountoutstanding | $Price %]</td>
+  </tr>
+  [% END %]
+  [% ELSE %]
+  <tr>
+    <td colspan='4'>Sinulla ei ole maksamattomia maksuja.</td>
+  </tr>
+  [% END %]
+
+    <tfoot>
+    <tr>
+      <td colspan='3'>
+        [% IF borrower.account.balance < 0 %]
+         Creditiä yhteensä [% today | $KohaDates %]:
+        [% ELSE %]
+          Maksamattomia maksuja yhteensä [% today | $KohaDates %]:
+        [% END %]
+      </td>
+      [% IF ( borrower.account.balance <= 0 ) %]<td class='credit'>[% borrower.account.balance * -1 | $Price %]</td>
+      [% ELSE %]<td class='debit'>[% borrower.account.balance | $Price %]</td>[% END %]
+    </tr>
+  </tfoot>
+</table>
+```
