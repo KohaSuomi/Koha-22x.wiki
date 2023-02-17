@@ -95,7 +95,7 @@ eli millä tavalla asiakkaalle on lähtenyt viesti esim. noutoilmoituksesta.
 
 ### ONLYMESSAGE-toiminto yhteisössä 
 
-UpdateNotForLoanStatusInCheckin-järjestelmäasetuksessa ollut Koha-Suomen toiminto ONLYMESSAGE, jolla näytetään ei lainata -tilan kuvaus palautuksessa on päätynyt nyt myös yhteisöversioon.
+UpdateNotForLoanStatusOnCheckin-järjestelmäasetuksessa ollut Koha-Suomen toiminto ONLYMESSAGE, jolla näytetään ei lainata -tilan kuvaus palautuksessa on päätynyt nyt myös yhteisöversioon.
 
 ## Autentikointi
 
