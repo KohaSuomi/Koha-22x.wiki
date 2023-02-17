@@ -3,7 +3,7 @@
 
 ## 1. Käy läpi järjestelmäasetukset
 
-Käy läpi kaikki uudet järjestelmäasetukset. Voit käyttää apuna xxxx
+Käy läpi kaikki uudet järjestelmäasetukset. Voit käyttää apuna [Uudet järjestelmäasetukset](https://github.com/KohaSuomi/Koha-22x/wiki/Uudet-j%C3%A4rjestelm%C3%A4asetukset) -wikiä.
 
 ## 2. Testaa yhteisön ominaisuudet
 
@@ -164,7 +164,6 @@ Tarkista mm., että
 
 Tarkista mm., että
 
-* järjestelmäasetukset ovat oikein 
 * taustajärjestelmät ja cron-ajot kunnossa (maksut muodostuu, tilaukset siirtyy, varaukset raukeaa, noutamattoman varauksen maksu…) 
 * viestien lähetys toimii 
 * toimiiko raportit 
