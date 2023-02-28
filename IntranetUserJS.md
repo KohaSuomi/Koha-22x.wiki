@@ -1,6 +1,6 @@
-## Pakolliset
+## Vahvasti suositeltavat
 
-Näillä JS:llä lisätään joko jokin toiminto tai varmistetaan tallennettavan datan oikeellisuus/eheys ja nämä suositellaan hyvin vahvasti lisättäväksi.
+Näillä JS:llä lisätään joko jokin toiminto tai varmistetaan tallennettavan datan oikeellisuus/eheys. Nämä suositellaan hyvin vahvasti lisättäväksi.
 
 ```
 /// ALKU  ///
@@ -265,4 +265,213 @@ $(document).ready(function () {
 });
 
 /// LOPPU ///
+```
+
+## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
+
+Nämä rimpsut ovat joko vapaaehtoisia tai niille on tarve vain osassa kimpoissa. Esim. Ceepos-kassa on käytössä vain osalla kimpoista, jolloin siihen liittyvää rimpsua ei kannata laittaa muille.
+
+```
+/// ALKU ///
+
+/* Piilota Perheen lainat -välilehti */
+$(document).ready(function() {
+ $("#relatives-issues-tab").parent().hide(); });
+
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
+/// Siirretään asiakkaan lainaus- ja tiedot-sivuille odottavat varaukset valikon alle ///
+
+$( document ).ready(function() {
+    if ( window.location.href.indexOf("members/moremember.pl") > -1 || window.location.href.indexOf("circ/circulation.pl") > -1 ){
+      var emo = $( '#holdswaiting' ).parent();
+      $( '#holdswaiting' ).detach().appendTo( emo );
+      $( '#holdswaiting > h4:nth-of-type(1)' ).attr("data-toggle","collapse");
+      $( '#holdswaiting > h4:nth-of-type(1)' ).attr("data-target","#collapseOmat");
+      $( '#holdswaiting > h4:nth-of-type(1)' ).addClass("collapsed");
+      $( '#holdswaiting > h4:nth-of-type(1)' ).append(' <i class="fa fa-caret-down"></i>');
+      $( '#holdswaiting > ul:nth-of-type(1)' ).attr("id","collapseOmat");
+      $( '#holdswaiting > ul:nth-of-type(1)' ).addClass("collapse");
+      $( '#holdswaiting > h4:nth-of-type(2)' ).attr("data-toggle","collapse");
+      $( '#holdswaiting > h4:nth-of-type(2)' ).attr("data-target","#collapseMuut");
+      $( '#holdswaiting > h4:nth-of-type(2)' ).addClass("collapsed");
+      $( '#holdswaiting > h4:nth-of-type(2)' ).append(' <i class="fa fa-caret-down"></i>');
+      $( '#holdswaiting > ul:nth-of-type(2)' ).attr("id","collapseMuut");
+      $( '#holdswaiting > ul:nth-of-type(2)' ).addClass("collapse");
+      $( '#holdswaiting > h4:nth-child(1)' ).click(function(){
+        if ( $( '#holdswaiting > h4:nth-of-type(1) > i' ).hasClass('fa-caret-down') ){
+          $( '#holdswaiting > h4:nth-of-type(1) > i' ).removeClass('fa-caret-down');
+          $( '#holdswaiting > h4:nth-of-type(1) > i' ).addClass('fa-caret-up');
+        }
+        else if ( $( '#holdswaiting > h4:nth-of-type(1) > i' ).hasClass('fa-caret-up') ){
+          $( '#holdswaiting > h4:nth-of-type(1) > i' ).removeClass('fa-caret-up');
+          $( '#holdswaiting > h4:nth-of-type(1) > i' ).addClass('fa-caret-down');
+        }
+      });
+      $( '#holdswaiting > h4:nth-of-type(2)' ).click(function(){
+        if ( $( '#holdswaiting > h4:nth-of-type(2) > i' ).hasClass('fa-caret-down') ){
+          $( '#holdswaiting > h4:nth-of-type(2) > i' ).removeClass('fa-caret-down');
+          $( '#holdswaiting > h4:nth-of-type(2) > i' ).addClass('fa-caret-up');
+        }
+        else if ( $( '#holdswaiting > h4:nth-of-type(2) > i' ).hasClass('fa-caret-up') ){
+          $( '#holdswaiting > h4:nth-of-type(2) > i' ).removeClass('fa-caret-up');
+          $( '#holdswaiting > h4:nth-of-type(2) > i' ).addClass('fa-caret-down');
+        }
+      });
+    }
+});
+
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
+
+/* Hae tietokannasta -kentän tyhjennys haun jälkeen, jos hakutuloksena on yksi tietue (bugi #5354). Huom! Ei tyhjennä hakukenttää siis aina. */
+$(document).ready(function() {
+      localStorage.removeItem("searchbox_value");
+});
+
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
+
+/// Ceepos-maksu -napin lisäys ///
+/// Napin taustaväriksi ja reunaväriksi vielä keltainen? #ffc32b ///
+
+$(document).ready(function() {
+  let ceeposBranches = ['JOE_JOE'];
+  if (ceeposBranches.includes($("#logged-in-info-full .logged-in-branch-code").text())) {
+    $("#payfine .action, #payindivfine .action").find("input").after('<input type="button" id="CeeposMaksu" style="margin-left:3px;"  value="Ceepos-maksu"  onclick="setCeeposPayment($(this))"/>');
+   if(localStorage.getItem('ceeposOffice')){
+     $('#payment_type').val(localStorage.getItem('ceeposOffice'));
+   }
+  }
+  $('#paycollect').hide();
+  $("#circmessages a[href*='/cgi-bin/koha/members/paycollect.pl'").hide();
+  $("#patron_messages a[href*='/cgi-bin/koha/members/paycollect.pl'").hide();
+});
+function setCeeposPayment(element) {
+  var ceeposOffice = $('#payment_type').find(":selected").val();
+  localStorage.setItem('ceeposOffice', ceeposOffice);
+  	let payments;
+  	let borrowernumber;
+    if($("#payindivfine").find("#pay_individual").val() == 1) {
+      borrowernumber = $("#payindivfine").find("#borrowernumber").val();
+       payments = [{'borrowernumber': $("#payindivfine").find("#borrowernumber").val(), 'accountlines_id': $("#payindivfine").find("#accountlines_id").val(), 'description': $("#payindivfine").find("#description").val(), 'amountoutstanding': $("#payindivfine").find("#amountoutstanding").val(), 'payment_type': $("#payindivfine").find("#debit_type_code").val(), 'office': ceeposOffice}];
+} else {
+  	borrowernumber = $("#payfine").find("#borrowernumber").val();
+  	payments = [{'borrowernumber': $("#payfine").find("#borrowernumber").val(), 'accountlines': $("#payfine").find("#selected_accts").val(), 'amountoutstanding': $("#payfine").find("#collected").val(), 'office': ceeposOffice}];
+}
+    $.ajax({
+     url: "/api/v1/contrib/kohasuomi/payments/ceepos", 
+     type: "POST",
+     dataType: "json",
+     contentType: "application/json; charset=utf-8",
+     data: JSON.stringify(payments),
+     beforeSend: function() {
+        $("#CeeposMaksu").attr("disabled", true);
+        alert("Maksu lähetetty, käsittele kassassa!");
+     },
+     success: function (result) {
+         location.href = '/cgi-bin/koha/members/boraccount.pl?borrowernumber='+borrowernumber;
+      },
+      error: function (xhr, status, error) {
+          $("#CeeposMaksu").attr("disabled", false);
+          alert(JSON.parse(xhr.responseText).error);
+      }
+   });
+}
+
+///LOPPU ///
+```
+
+```
+/// ALKU ///
+
+/* Piilota viestin tekijän nimi asiakkaan Tiedot-näytöllä */
+$("#messages .circ-hlt a").remove();
+$("#messages .circ-hlt").each(function( index ){
+  var str = $(this).text().replace("(  )", "");
+  $(this).text(str);
+});
+
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
+/// Lisää tietueen perustiedot-näytölle valikkoriville alkuun Avaa Finnassa -nappula. ///
+/// Nappula venyy hassusti liian korkeaksi, johtuneeko siitä, että tietueen aktivointi-ketju-kuvake menee jostain syystä toiselle riville automaattisesti? ///
+$( document ).ready(function() {
+if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
+        /*var details_elem = document.getElementById("catalogue_detail_biblio");
+        var span_elem = document.createElement("span");
+        span_elem.className = "results_summary";
+        var link_elem = document.createElement("a");
+        link_elem.href = "https://vaara.finna.fi/Record/vaarakirjastot." + biblionumber;
+        var link_text = document.createTextNode("Open in Finna");
+        link_elem.appendChild(link_text);
+        span_elem.appendChild(link_elem);
+        details_elem.appendChild(span_elem);*/
+  		var linktext = 'Avaa Finnassa';
+        if( $( '#changelanguage .currentlanguage' ).text() == 'English' ) {
+        	linktext = 'Open in Finna';
+        } else if ( $( '#changelanguage .currentlanguage' ).text() == 'Svenska' ) {
+        	linktext = 'Öppna i Finna';
+        }
+        var params = new URLSearchParams(window.location.search);
+        var biblionumber = parseInt(params.get("biblionumber"));
+  		$( '#catalog_detail #toolbar' ).prepend( '<a href="https://vaara.finna.fi/Record/vaarakirjastot.' + biblionumber + '" class="btn" style="float: right;" target="_blank"><i class="fa fa-external-link"></i> ' + linktext + '</a>' );
+}
+});
+
+/// LOPPU ///
+
+/// ALKU ///
+/// Lisää tietueen perustiedot-näytölle Avaa Finnassa -linkin kuvailutietojen alapuolelle. Paikka on hieman outo. ///
+
+ /* This file is part of Koha.
+  /*
+  /* Koha is free software; you can redistribute it and/or modify it
+  /* under the terms of the GNU General Public License as published by
+  /* the Free Software Foundation; either version 3 of the License, or
+  /* (at your option) any later version.
+  /*
+  /* Koha is distributed in the hope that it will be useful, but
+  /* WITHOUT ANY WARRANTY; without even the implied warranty of
+  /* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  /* GNU General Public License for more details.
+  /*
+  /* You should have received a copy of the GNU General Public License
+  /* along with Koha; if not, see <http://www.gnu.org/licenses>. */
+
+
+
+$(document).ready(function() {
+	if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
+		var details_elem = document.getElementById("catalogue_detail_biblio");
+		var span_elem = document.createElement("span");
+		span_elem.className = "results_summary";
+		var link_elem = document.createElement("a");
+		var params = new URLSearchParams(window.location.search);
+		var biblionumber = parseInt(params.get("biblionumber"));
+		link_elem.href = "https://vaara.finna.fi/Record/vaarakirjastot." + biblionumber;
+                link_elem.target = "_blank";
+		var link_text = document.createTextNode("Avaa Finnassa");
+		link_elem.appendChild(link_text);
+		span_elem.appendChild(link_elem);
+		details_elem.appendChild(span_elem);
+	}
+});
+
+/// LOPPU ///
+```
+
+
 
