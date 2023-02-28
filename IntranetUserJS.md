@@ -342,7 +342,7 @@ $(document).ready(function() {
 /// ALKU ///
 
 /// Ceepos-maksu -napin lisäys ///
-/// Napin taustaväriksi ja reunaväriksi vielä keltainen? #ffc32b ///
+/// Napin taustaväriksi ja reunaväriksi vielä keltainen? #ffc32b. document ready -rivin jälkeiseen riviin pitää muuttaa kirjastoyksiköt, joissa Ceepos-kassa on käytössä. ///
 
 $(document).ready(function() {
   let ceeposBranches = ['JOE_JOE'];
@@ -486,6 +486,51 @@ $(document).ready(function() {
   });
 //END
 
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
+
+/* Tarkka-haku ja Sanahaku-oletustermit korvataan Nimeke, Tekijä, Asiasana */
+$(document).ready(function() {
+  var elems = $("body#catalog_advsearch select[name='idx']");
+  elems.eq(0).val('ti');
+  elems.eq(1).val('au');
+  elems.eq(2).val('su');
+});
+
+/// LOPPU ///
+```
+
+```
+/* Lisää huollettava monivalintanappi. Asiakastyyppien tunnisteet pitää tarkistaa ja muuttaa tarvittaessa kimpassa käytettäviin. */
+$(document).ready(function() {
+  if ( !!document.getElementById("addchild") ){
+    var editpatron_url = new URLSearchParams(document.getElementById("editpatron").href);
+    var asiakasnumero = editpatron_url.get('borrowernumber');
+    var kayttokieli = 'Suomi';
+
+    var lapsiLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add&categorycode=LAPSI&guarantor_id=" + asiakasnumero;
+    var omatoimilapsiLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add&categorycode=LAOMATOIMI&guarantor_id=" + asiakasnumero;
+    var muuHuollettavaLinkki = "/cgi-bin/koha/members/memberentry.pl?op=add&categorycode=MUUHUOL&guarantor_id=" + asiakasnumero;
+    var lisaaHuollettavaNappi = "<div class='btn-group'><button class='btn btn-default dropdown-toggle' data-toggle='dropdown'><i class='fa fa-plus'></i><span id='huollettavaKaannos'> Lisää huollettava.</span> <span class='caret'></span></button><ul class='dropdown-menu'><li><a href=" + lapsiLinkki + ">Lapsiasiakas, omatoimi kielletty</a></li><li><a href=" + omatoimilapsiLinkki + ">Lapsiasiakas, omatoimi sallittu</a></li><li><a href=" + muuHuollettavaLinkki + ">Huollettava, muu kuin lapsi</a></li></ul></div>";
+
+    $( "#editpatron" ).after( lisaaHuollettavaNappi );
+    $('#addchild').css('display','none');
+
+    kayttokieli = document.getElementsByClassName('currentlanguage')[0].innerHTML;
+    if (kayttokieli == 'Suomi') {
+      $("#huollettavaKaannos").text(" Lisää huollettava");
+    }
+    else if (kayttokieli == 'Svenska') {
+      $("#huollettavaKaannos").text(" Lägg till barn");
+    }
+    else if (kayttokieli == 'English') {
+      $("#huollettavaKaannos").text(" Add child");
+    }
+  }    
+});
 /// LOPPU ///
 ```
 
