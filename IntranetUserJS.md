@@ -473,5 +473,19 @@ $(document).ready(function() {
 /// LOPPU ///
 ```
 
+```
+/// ALKU ///
 
+/* Muuta Z39.50-hakuikkunan koko suuremmaksi. Ikkunan koko on turhan pieni hakutuloksille. */
+//Cataloging > Z39.50/SRU pop-up
+ //BEGIN Resize Z39.50 window
+  if (document.location.href.indexOf('z3950_search.pl')>-1) window.resizeTo((screen.width * 0.9), (screen.height * 0.9)), window.moveTo(0, 0);
+  $(window).on('load resize', function(){
+   $('#cat_z3950_search .col-xs-6 .rows, #cat_z3950_search #z3950_search_targets').height($(this).height() * 0.75);
+   $('#cat_z3950_search .col-xs-6 .rows').css('overflow-y', 'scroll');
+  });
+//END
+
+/// LOPPU ///
+```
 
