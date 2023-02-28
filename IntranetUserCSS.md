@@ -102,6 +102,9 @@ body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
 
 /* Piilota Palautukset-sivulla palautusasetukset - varmista, ettei piilota muita vastaavia asetussäätöjä*/
 body#circ_returns.circ i.fa.fa-sliders { display: none; }
+body#circ_returns.circ div#forgive-overdue-fines.circ-setting { display: none; }
+body#circ_returns.circ div#book-drop-mode.circ-setting { display: none; }
+body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none; }
 
 /* Säädä Laskutettu-merkintä palautuksessa isommaksi */
 p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
