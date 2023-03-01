@@ -405,6 +405,7 @@ $( document ).ready(function() {
 ```
 /// ALKU ///
 
+/* Huom! Tämän voinee kuitenkin korvata _RetainCatalogSearchTerms_-järjestelmäasetuksella. */
 /* Hae tietokannasta -kentän tyhjennys haun jälkeen, jos hakutuloksena on yksi tietue (bugi #5354). Huom! Ei tyhjennä hakukenttää siis aina. */
 $(document).ready(function() {
       localStorage.removeItem("searchbox_value");
