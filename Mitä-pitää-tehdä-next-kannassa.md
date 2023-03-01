@@ -2,7 +2,7 @@ Tee seuraavat muutokset next-kannassa:
 
 ## IntranetUserCSS ja IntranetUserJS
 
-Käy lisäämässä [IntranetUserCSS:ään](https://github.com/KohaSuomi/Koha-22x/wiki/IntranetUserCSS) ja [IntranetUserJS:ään](https://github.com/KohaSuomi/Koha-22x/wiki/IntranetUserJS) toimivat rimpsut. Poista kaikki vanhat ja lisää tarpeelliset rimpsut linkkien takaa. Vahvasti suostiteltavat ovat sellaisia, joilla lisätään jonkin toiminnallisuuden tarvitsema asia tai niillä varmistetaan tietojen oikeellisuus.
+Käy lisäämässä [IntranetUserCSS:ään](https://github.com/KohaSuomi/Koha-22x/wiki/IntranetUserCSS) ja [IntranetUserJS:ään](https://github.com/KohaSuomi/Koha-22x/wiki/IntranetUserJS) toimivat rimpsut. Poista kaikki vanhat ja lisää tarpeelliset rimpsut edellä olevien linkkien takana olevilta sivuilta. Vahvasti suostiteltavat ovat sellaisia, joilla lisätään jonkin toiminnallisuuden tarvitsema asia tai niillä varmistetaan tietojen oikeellisuus.
 
 Vapaaehtoiset on sellaisia, jotka eivät ole yhdessä sovittujen käytäntöjen mukaisia (tai niistä ei ole sovittu  mitään) tai toiminnallisuus ei ole kaikilla käytössä, esim. Ceepos-kassa.
 
