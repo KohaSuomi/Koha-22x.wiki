@@ -117,9 +117,15 @@ Lista uusista järjestelmäasetuksista
 * RetainCatalogSearchTerms
   * Suositus: Kimpan päätöksen mukaan
 * RetainPatronsSearchTerms
+  * Suositus: Kimpan päätöksen mukaan
 * SavedSearchFilters
+  * Suositus: Salli. Näillä on tarkoitus lisätä rajaus emo/osakohteeseen fasettien yläpuolelle. [Lisäysohje](https://github.com/KohaSuomi/Koha-22x/wiki/Uutta#savedsearchfilters-eli-r%C3%A4%C3%A4t%C3%A4l%C3%B6idyt-rajaukset).
 * SearchWithISSNVariations
+  * Suositus: hae
 * UseLocationAsAQInSIP
+  * Testatava vielä
 * UseOCLCEncodingLevels
 * autoControlNumber
+  * Suositus: generoidaan tietuenumerona. Tällä asetuksella korvataan Koha-Suomen liitännäinen, jolla asetettiin 001:een tietueen biblionumber. Pakollinen.
 * suggestionPatronCategoryExceptions
+  * Suositus: Ei merkitystä, tämä on Kohan OPACiin vaikuttava asetus.
