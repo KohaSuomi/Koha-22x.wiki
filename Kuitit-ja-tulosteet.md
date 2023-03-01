@@ -70,3 +70,13 @@ Koha-yhteisössä on toteutettu asiakkaan maksukuitti, joka korvaa aiemman Koha-
   </tfoot>
 </table>
 ```
+
+## 2FA_OTP_TOKEN
+
+```
+Hei,
+
+Kaksivaiheisen kirjautumisen tunnisteesi on [% otp_token %]. 
+
+Se on voimassa minuutin.
+```
