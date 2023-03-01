@@ -277,8 +277,16 @@ Hakufilttereillä voi luoda tiedonhaussa linkkejä fasettien yläpuolelle tallen
 
 Ohje: 
 * Laita päälle SavedSearchFilters-järjestelmäasetus. 
-* Tee haku bib-level:("a") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Osakohde** ja tallenna. 
-* Tee uusi haku bib-level:("m") -> Klikkaa _Save search as filter_ -> Anna haulle nimi **Emokohde** ja tallenna.
+* Tee haku bib-level:("a") -> Klikkaa hakutuloslistan saatuasi _Tallenna haku rajauksena_ 
+![kuva](https://user-images.githubusercontent.com/33121325/222130824-f0a74f08-b16f-4ddf-9d0d-50fa3598d88c.png)
+  * Laita rasti kohtaan _Näytä virkailijaliittymässä?_
+  * Anna haulle nimi **Osakohde** tai **Rajaa osakohteisiin** ja tallenna. 
+  * Voit myös korvata jonkin aiemman rajauksen, jos olet harjoitellut tekemistä aiemmin.
+* Tee uusi haku bib-level:("m") -> Klikkaa _Tallenna haku rajauksena_ 
+![kuva](https://user-images.githubusercontent.com/33121325/222131310-15e9b6f7-ec88-4872-ac43-815ac7e6be92.png)
+  * Laita rasti kohtaan _Näytä virkailijaliittymässä?_
+  * Anna haulle nimi **Emokohde** tai **Rajaa emokohteisiin** ja tallenna.
+  * Voit myös korvata jonkin aiemman rajauksen, jos olet harjoitellut tekemistä aiemmin.
 
 ###  StaffHighlightedWords
 
