@@ -324,6 +324,9 @@ Nidehaun tuloksiin on lisätty uusi sarake, jossa kerrotaan lainan eräpäivä, 
 
 ![kuva](https://user-images.githubusercontent.com/33121325/217238677-996445c5-9d7a-48c7-abb7-51ccedbb4b58.png)
 
+### RetainCatalogSearchTerms
+
+Asetuksella valitaan, tyhjennetäänkö vai ei pikahakukenttä haun jälkeen.
 
 ## SIP2
 
