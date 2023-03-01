@@ -101,6 +101,8 @@ Koha-käyttäjätunnuksesi kaksivaiheinen kirjautuminen otettiin pois päältä.
 
 ## PASSWORD_CHANGE
 
+Tämän viestin lähettäminen vaatii, että se sallitaan järjestelmäasetuksessa NotifyPasswordChange.
+
 Viestin aihe: Kirjastokorttisi salasana vaihdettiin<br />
 Viestin sisältö:
 ```
@@ -110,4 +112,3 @@ Ystävällisin terveisin
 
 Vaara-kirjastot
 ```
-NotifyPasswordChange
