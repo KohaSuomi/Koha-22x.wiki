@@ -99,3 +99,15 @@ Viestin sisältö:
 Koha-käyttäjätunnuksesi kaksivaiheinen kirjautuminen otettiin pois päältä. Jos et tehnyt sitä itse, ota yhteys ylläpitoon.
 ```
 
+## PASSWORD_CHANGE
+
+Viestin aihe: Kirjastokorttisi salasana vaihdettiin<br />
+Viestin sisältö:
+```
+Kirjastokorttisi salasana vaihdettiin. Jos et tehnyt sitä itse tai et pyytänyt vaihtoa, ole yhteydessä kirjastoosi.
+
+Ystävällisin terveisin
+
+Vaara-kirjastot
+```
+NotifyPasswordChange
