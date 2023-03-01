@@ -2,7 +2,7 @@ Koottuna uudet kuittipohjat
 
 ## ACCOUNTS_SUMMARY eli asiakkaan maksut
 
-Koha-yhteisössä on toteutettu asiakkaan maksukuitti, joka korvaa aiemman Koha-Suomen oman FINESLIP-kuittipohjan.
+Koha-yhteisössä on toteutettu asiakkaan maksukuitti, joka korvaa aiemman Koha-Suomen oman FINESLIP-kuittipohjan. FINESLIP-kuittipohjan saa poistaa.
 
 ```
 [% USE Branches %]
