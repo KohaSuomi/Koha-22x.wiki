@@ -4,7 +4,7 @@
 * Vaihdetaan Koha-22x -> Koha (näin oletettavasti vältytään asetusten polkujen uudelleen nimeämiseltä)
 * Asennetaan ja päivitetään moodulit 
   * Cryptit eivät asennu cpanmilla, käytä apt-install 
-  * API:n moduulit myös käsin, koska vaativat tietyt, kts. [täältä](https://wiki.koha-community.org/wiki/REST_API_Debug) 
+  * API:n moduulit myös käsin, koska vaativat tietyt versiot, kts. [täältä](https://wiki.koha-community.org/wiki/REST_API_Debug) 
 * Päivitetään tietokanta
 * Varmistetaan, että konfissa on asetus <bcrypt_setting>
   * jos ei, luodaan avain `htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/'` ja lisätään konfiin <bcrypt_setting>
@@ -41,7 +41,7 @@ Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
 * testikannoista on käytävä purkamassa kellutus, muuten palautus ei toimi
   * poistetaan circulation_rules-taulusta rivit, joissa rule_value = "returnbylibrarygroup"
   * poistetaan library_groups-taulusta sarake ft_local_float_group
-* Muistetaan vaihtaa _staffClientBaseURL_-asetukseen oikea virkailijaliittymän polku. Muuten kielen vaihtaminen heittää etusivulle.
+* Muistetaan vaihtaa **nexteissä** _staffClientBaseURL_-asetukseen oikea virkailijaliittymän polku. Muuten kielen vaihtaminen heittää etusivulle.
 * Poistetaan koha-httpd.confista ProxyPassit mm. erämuokkaus sivulle
   * voi tehdä valmiiksi  /var/lib/lxc-shards/etc/*-next/koha alla
 
