@@ -14,6 +14,8 @@ Käy lisäämässä räätälöityihin rajauksiin Emokohde ja Osakohde. [Ohje ra
 
 Käy läpi [uudet järjestelmäasetukset](https://github.com/KohaSuomi/Koha-22x/wiki/Uudet-j%C3%A4rjestelm%C3%A4asetukset). Osasta on jo suositus olemassa, mutta työ on vielä kesken.
 
+Käy sallimassa kaksivaiheinen kirjautuminen järjestelmäasetuksessa TwoFactorAuthentication. Kaksivaiheista kirjautumista suositellaan käytettäväksi superlibrarian-tunnuksilla, jos se vain on mahdollista.
+
 ## Kuitit ja tulosteet
 
 Käy läpi uudet [kuitti- ja viestipohjat](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet), jotta sinne ei jää englanninkielisiä Koha-yhteisön oletusteksejä.
