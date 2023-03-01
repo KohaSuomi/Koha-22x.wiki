@@ -44,7 +44,7 @@ Lista uusista järjestelmäasetuksista
 * StaffHighlightedWords
   * Suositus: kimpan mieltymyksen mukaan
 * TwoFactorAuthentication
-  * käsitellään asiantuntijaryhmässä
+  * Asiantuntijaryhmän suositus: superlibrarian-tunnuksilla olisi hyvä ottaa käyttöön kaksivaiheinen tunnistautuminen, jos se on mahdollista. Vaatii henkilökohtaisen älytyöpuhelimen. Asetukseen valinta "Salli".
 * UseRecalls
   * Suositus: Ei käytetä
 
@@ -61,33 +61,61 @@ Lista uusista järjestelmäasetuksista
   * Tällaista ei taida olla olemassa, koska tästä ei löydy mistään muualta mainintaa kuin release noteseista.
   * Kuuluisikohan olla AutomaticConfirmTransfer, jossa valitaan, vahvistetaanko kuljetus automaattisesti, jos kuljetuspoppari "ohitetaan".
 * BundleLostValue
+  * konversioskripti on lisännyt LOST-auktorisoituun arvoon uuden arvon tätä varten ja se on kirjattu tähän järjestelmäasetukseen. Käy muuttamassa arvon kuvaus suomenkieliseksi. Kentän voinee tyhjentää, jos toiminnallisuutta ei oteta käyttöön.
 * BundleNotLoanValue
+  * konversioskripti on lisännyt NOT_LOAN-auktorisoituun arvoon uuden arvon tätä varten ja se on kirjattu tähän järjestelmäasetukseen. Käy muuttamassa arvon kuvaus suomenkieliseksi. Kentän voinee tyhjentää, jos toiminnallisuutta ei oteta käyttöön.
 * CircControlReturnsBranch
+  * Suositus: niteen omistavan kirjaston laina- ja maksusääntöjä
 * ComponentSortField
+  * Suositus: tietuenumeron mukaan
 * ComponentSortOrder
+  * Suositus: Nousevassa järjestyksessä, jolloin osakohteet järjestyvät siihen järjestykseen, missä osakohteet on lisätty.
 * CurbsidePickup
+  * Suositus: kimpan oman päätöksen mukaan
 * DefaultHoldPickupLocation
+  * Suositus: kirjautunut kirjasto
 * ERMModule
+  * Suositus: Älä ota käyttöön
 * ERMProviderEbscoApiKey
+  * Suositus: Jätä tyhjäksi
 * ERMProviderEbscoCustomerID
+  * Suositus: Jätä tyhjäksi
 * ERMProviders
+  * Suositus: Jätä kuten on tai poista kaikki valinnat
 * EmailAddressForPatronRegistrations
+  * Suositus: Jätä tyhjäksi
 * EmailPatronRegistrations
+  * Suositus: Ei mihinkään, koska vaatii Kohan opacin käyttöön
 * EnableItemGroupHolds
+  * Suositus: Ota käyttöön, jotta voidaan tehdä nideryhmiin varauksia.
 * EnableItemGroups
+  * Suositus: Ota käyttöön, jotta aikakauslehdille voidaan tehdä numerokohtaisia nideryhmiä.
 * ExpireReservesAutoFill
+  * Suositus: Älä täytä
 * ExpireReservesAutoFillEmail
+  * Suositus: Jätä tyhjäksi
 * HoldsSplitQueueNumbering
+  * Suositus: Todellinen prioritetti
 * IntranetAddMastheadLibraryPulldown
+  * Suositus: Kimpan päätöksen mukaan 
 * ListOwnerDesignated
+  * Suositus: Kimpan päätöksen mukaan
 * ListOwnershipUponPatronDeletion
+  * Suositus: Kimpan päätöksen mukaan
 * NotifyPasswordChange
+  * Suositus: Kimpan päätöksen mukaan. Huom! Jos laitetaan päälle, tarkista [PASSWORD_CHANGE](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet#password_change)-viestipohjan sisältö.
 * OPACAllowUserToChangeBranch
+  * Suositus: Valitse ainakin keskeytetyt. Tätä pitää testata vielä testi-Finnassa.
 * OPACAuthorIdentifiers
+  * Kohan OPACiin vaikuttava asetus, ei merkitystä.
 * OverdueNoticeFrom
+  * [Selvitetään](https://github.com/KohaSuomi/Koha-22x/issues/108)
 * PatronRestrictionTypes
+  * Suositus: Kimpan päätöksen mukaan. Jos halutaan sallia erilaisten rajotteiden lisääminen, tämä pitää sallia.
 * RequireChoosingExistingAuthority
+  * Suositus: Tämä oli periaatteessa hyvä olla "vaadi", mutta paikalliskantojen auktoriteettitietueet eivät ole kovin hyvässä kunnossa. Eli käytännössä suositus on "älä vaadi".
 * RetainCatalogSearchTerms
+  * Suositus: Kimpan päätöksen mukaan
 * RetainPatronsSearchTerms
 * SavedSearchFilters
 * SearchWithISSNVariations
