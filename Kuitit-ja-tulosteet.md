@@ -90,3 +90,12 @@ Viestin sisältö:
 ```
 Koha-käyttäjätunnuksellesi laitettiin juuri päälle kaksivaiheinen tunnistautuminen. Jos et tehnyt sitä itse, ota yhteys ylläpitoon.
 ```
+
+## 2FA_DISABLE 
+
+Viestin aihe: Kaksivaiheinen kirjautuminen pois päältä<br />
+Viestin sisältö:
+```
+Koha-käyttäjätunnuksesi kaksivaiheinen kirjautuminen otettiin pois päältä. Jos et tehnyt sitä itse, ota yhteys ylläpitoon.
+```
+
