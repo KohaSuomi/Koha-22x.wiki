@@ -287,6 +287,7 @@ Ohje:
   * Laita rasti kohtaan _Näytä virkailijaliittymässä?_
   * Anna haulle nimi **Emokohde** tai **Rajaa emokohteisiin** ja tallenna.
   * Voit myös korvata jonkin aiemman rajauksen, jos olet harjoitellut tekemistä aiemmin.
+* Rajauksia voi muokata jälkikäteen Ylläpito -> Haun rajaukset
 
 ###  StaffHighlightedWords
 
