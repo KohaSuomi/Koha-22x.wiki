@@ -73,7 +73,7 @@ Koha-yhteisössä on toteutettu asiakkaan maksukuitti, joka korvaa aiemman Koha-
 
 ## 2FA_OTP_TOKEN
 
-Viestin aihe: Kaksivaiheisen kirjautumisen tunniste
+Viestin aihe: Kaksivaiheisen kirjautumisen tunniste<br />
 Viestin sisältö:
 ```
 Hei,
@@ -85,7 +85,7 @@ Se on voimassa minuutin.
 
 ## 2FA_ENABLE
 
-Viestin aihe: Kaksivaiheinen kirjautuminen päällä
+Viestin aihe: Kaksivaiheinen kirjautuminen päällä<br />
 Viestin sisältö:
 ```
 Koha-käyttäjätunnuksellesi laitettiin juuri päälle kaksivaiheinen tunnistautuminen. Jos et tehnyt sitä itse, ota yhteys ylläpitoon.
