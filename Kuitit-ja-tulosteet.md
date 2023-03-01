@@ -112,3 +112,6 @@ Ystävällisin terveisin
 
 Vaara-kirjastot
 ```
+## STAFF_PASSWORD_RESET 
+
+Tätä ei voi käyttää, koska vaatii Kohan oman verkkokirjaston käyttöön.
