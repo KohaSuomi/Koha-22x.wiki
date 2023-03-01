@@ -258,6 +258,10 @@ Jos viestin lähetys on epäonnistunut, on esikatselussa myös Lähetä uudellee
 
 Asiakkaan tiedot-sivulla on lisätty Show fines to guarantor -riville on tunniste, jolloin sen käsittely esim. IntranetUserCSS-asetuksessa on helpompaa. Tämä rivi lienee monessa kimpassa jo nyt piilotettu.
 
+### RetainPatronsSearchTerms
+
+Asetuksella voi määrittää, tyhjennetäänkö vai ei asiakashakukenttä lainauksessa ja asiakashaussa.
+
 ## Maksut
 
 ### RequirePaymentType
