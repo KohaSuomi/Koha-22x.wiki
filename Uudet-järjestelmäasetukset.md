@@ -125,6 +125,7 @@ Lista uusista järjestelmäasetuksista
 * UseLocationAsAQInSIP
   * Testatava vielä
 * UseOCLCEncodingLevels
+  * Suositus: Älä näytä. Suomessa ei ole käytössä tuollaisia OCLC-tasoja.
 * autoControlNumber
   * Suositus: generoidaan tietuenumerona. Tällä asetuksella korvataan Koha-Suomen liitännäinen, jolla asetettiin 001:een tietueen biblionumber. Pakollinen.
 * suggestionPatronCategoryExceptions
