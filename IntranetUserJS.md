@@ -342,7 +342,7 @@ $(document).ready(function() {
 /// LOPPU ///
 
 /// ALKU ///
-/// Lisää tietueen perustiedot-näytölle valikkoriville loppuun Avaa Finnassa -nappula. ///
+/// Lisää tietueen perustiedot-näytölle valikkoriville loppuun Avaa Finnassa -nappula. Muista vaihtaa osoitteisiin oman kimpan tunnisteet Vaaran tunnisteiden sijaan. ///
 
 $( document ).ready(function() {
 if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
