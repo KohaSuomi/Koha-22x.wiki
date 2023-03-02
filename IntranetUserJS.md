@@ -340,7 +340,41 @@ $(document).ready(function() {
 });
 
 /// LOPPU ///
+
+/// ALKU ///
+/// Lisää tietueen perustiedot-näytölle valikkoriville loppuun Avaa Finnassa -nappula. ///
+
+$( document ).ready(function() {
+if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
+        /*var details_elem = document.getElementById("catalogue_detail_biblio");
+        var span_elem = document.createElement("span");
+        span_elem.className = "results_summary";
+        var link_elem = document.createElement("a");
+        link_elem.href = "https://vaara.finna.fi/Record/vaarakirjastot." + biblionumber;
+        var link_text = document.createTextNode("Open in Finna");
+        link_elem.appendChild(link_text);
+        span_elem.appendChild(link_elem);
+        details_elem.appendChild(span_elem);*/
+  		var linktext = 'Avaa Finnassa';
+        if( $( '#changelanguage .currentlanguage' ).text() == 'English' ) {
+        	linktext = 'Open in Finna';
+        } else if ( $( '#changelanguage .currentlanguage' ).text() == 'Svenska' ) {
+        	linktext = 'Öppna i Finna';
+        }
+        var params = new URLSearchParams(window.location.search);
+        var biblionumber = parseInt(params.get("biblionumber"));
+  		$( '#catalog_detail #toolbar' ).append( '<div class="btn-group"> <a href="https://vaara.finna.fi/Record/vaarakirjastot.' + biblionumber + '" class="btn btn-default" target="_blank"><i class="fa fa-external-link"></i> ' + linktext + '</a></div>' );
+}
+});
+
+/// LOPPU ///
 ```
+
+### Päivitysloki
+
+Aika | Muutos
+--- | ---
+2.3.2023 klo 12.45 | Finna-nappi tietueen perustiedot-näytölle valikkoriville
 
 ## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
 
