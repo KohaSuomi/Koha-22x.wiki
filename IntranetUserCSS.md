@@ -169,6 +169,12 @@ body#circ_request.catalog div.browse { display: none; }
 tr:hover td { background-color:#f8fcf6 !important; }
 ```
 
+### Päivitysloki
+
+Aika | Muutos
+--- | ---
+2.3.2023 klo 12.15 | Varaukset -osioon lisätty asiakkaiden selauksen piilotus
+
 ## Vapaaehtoiset
 
 ```
