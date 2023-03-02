@@ -160,6 +160,9 @@ body#circ_request.catalog div.top.pager:after {
   color:red;
 }
 
+/* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
+body#circ_request.catalog div.browse { display: none; }
+
 /* Yleisiä */
 
 /* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
