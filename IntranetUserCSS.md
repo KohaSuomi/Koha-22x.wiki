@@ -207,6 +207,12 @@ body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value
 #printsummary,
 #print_overdues {display: none}
 
+/* Piilota Tarkista edelliset lainat -kohta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
+body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
+
+/* Piilota asiakkaan tiedot -sivulta "Tarkista edelliset lainat" -kohta */
+body#pat_moremember.pat li#patron-checkprev { display: none; }
 
 
 /* Asiakashaku */
@@ -239,3 +245,9 @@ body#pat_member #searchfieldstype_filter option[value='address'] { display:none;
 /* OpenDocumentin piilotus raporteista */ /* Toimii 16.5.2022 MLI */
 body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: none;}
 ```
+
+### Päivitysloki
+
+Aika | Muutos
+--- | ---
+3.3.2023 klo 12.18 | Lisätty rimpsut, joilla saa piilon Tarkista edelliset lainat -kohta asiakastietojen muokkauksessa ja tiedot-sivulla.
