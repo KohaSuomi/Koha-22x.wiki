@@ -16,6 +16,8 @@ Käy läpi [uudet järjestelmäasetukset](https://github.com/KohaSuomi/Koha-22x/
 
 Käy sallimassa kaksivaiheinen kirjautuminen järjestelmäasetuksessa TwoFactorAuthentication. Kaksivaiheista kirjautumista suositellaan käytettäväksi superlibrarian-tunnuksilla, jos se vain on mahdollista.
 
+**HUOM!** Jos teet tuotantoon muutoksia järjestelmäastuksiin, tee sama muutos myös next-kantaan samantien. Alustavasti on sovittu, että järjestelmäasetukset kopioidaan nextiltä tuotantoon versionvaihdon aikaan.
+
 ## Kuitit ja tulosteet
 
 Käy läpi uudet [kuitti- ja viestipohjat](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet), jotta sinne ei jää englanninkielisiä Koha-yhteisön oletusteksejä.
