@@ -406,6 +406,9 @@ tai
 ![kuva](https://user-images.githubusercontent.com/33121325/222735941-f580cb90-0773-4928-92c5-7383ae5dad03.png)
 5. Ajasta nouto. Jos asiakkaalla on varauksia noudettavissa, näkyy ne ajastuksessa.
 ![kuva](https://user-images.githubusercontent.com/33121325/222736293-8615270d-181a-40b3-9cd8-eb803a09db65.png)
+6. Ajastetut näkyvät _Valmisteltavat_-välilehdellä.
+![kuva](https://user-images.githubusercontent.com/33121325/222736985-dcb251b7-b65b-4d33-a1c6-744840b4db22.png)
+
 
 
 
