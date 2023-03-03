@@ -46,7 +46,7 @@ Lista uusista järjestelmäasetuksista
 * TwoFactorAuthentication
   * Asiantuntijaryhmän suositus: superlibrarian-tunnuksilla olisi hyvä ottaa käyttöön kaksivaiheinen tunnistautuminen, jos se on mahdollista. Vaatii henkilökohtaisen älytyöpuhelimen. Asetukseen valinta "Salli".
 * UseRecalls
-  * Suositus: Ei käytetä
+  * Suositus: Ei käytetä. [Recalls](https://www.catalyst.net.nz/blog/how-to-do-recalls-with-koha) ovat jonkin sorttisia korkean prioriteetin varauksia lainassa olevaan aineistoon. Niillä voidaan keskeyttää toisen asiakkaan laina-aika ja vaatia nide takaisin ja noudettavaksi recallin tekijälle. Ei sovellu yleisten kirjastojen toimintaan.
 
 ## 22.11
 
