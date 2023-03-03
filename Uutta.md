@@ -390,11 +390,23 @@ Tätä kannattaa testata huolellisesti erilaisissa niteen muokkaus/lisäystoimin
 
 ## Muut toiminnot
 
-### CurbsidePickup
+### CurbsidePickup eli Noutopalvelu
 
 Toiminnolla voi sopia asiakkaiden kanssa "noutoaikoja". Toiminto on todennäköisesti luotu korona-aikaan, jolloin kirjastoihin ei päästetty asiakkaita sisään. Järjestelmäasetuksella CurbsidePickup toiminnon saa päälle. Vaatinee toimiakseen Kohan oman opacin.
 
 [Ollut aiemmin liitännäinen](https://bywatersolutions.com/education/curbside-pickup-plugin)
+
+1. Toiminto laitetaan päälle järjestelmäasetuksella _CurbsidePickup_
+2. Ylläpitoon tulee _Asiakkaat ja lainaus_ -osioon uusi kohta _Noutopalvelu_
+3. Noutopalvelu laitetaan päälle kirjastokohtaisesti. Valitse kirjasto ja tee sille tarvittavat määritykset:
+![kuva](https://user-images.githubusercontent.com/33121325/222735470-024641e4-1833-4254-87ca-c244ef777077.png)
+4. _Noutopalvelu_-toimintoon pääsee joko _Lainaus ja palautus_ -sivulla tai asiakkaan tiedoista _Ajasta nouto_ -napin kautta.
+![kuva](https://user-images.githubusercontent.com/33121325/222735846-dc0d99f4-7df0-4e04-a556-41a02acfc8ad.png)
+tai
+![kuva](https://user-images.githubusercontent.com/33121325/222735941-f580cb90-0773-4928-92c5-7383ae5dad03.png)
+5. Ajasta nouto. Jos asiakkaalla on varauksia noudettavissa, näkyy ne ajastuksessa.
+![kuva](https://user-images.githubusercontent.com/33121325/222736293-8615270d-181a-40b3-9cd8-eb803a09db65.png)
+
 
 
 ### e-Resource management (ERM)
