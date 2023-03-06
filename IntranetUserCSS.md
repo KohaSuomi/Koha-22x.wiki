@@ -110,7 +110,7 @@ body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none
 p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
 
 /* Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi, noudettavana olevan varauksen palautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi */
-/*body#circ_returns.circ.modal-open button.btn.btn-default.deny { display: none; }
+body#circ_returns.circ.modal-open button.btn.btn-default.deny { display: none; }
 
 /* Piilota varauksen popparista asiakkaan yhteystiedot */
 body#circ_returns.circ.modal-open ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
@@ -174,6 +174,7 @@ tr:hover td { background-color:#f8fcf6 !important; }
 Aika | Muutos
 --- | ---
 2.3.2023 klo 12.15 | Varaukset -osioon lisätty asiakkaiden selauksen piilotus
+6.3.2023 klo 13.15 | Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi, noudettavana olevan varauksen palautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi -kohdasta otettu pois "epäaktivointi" rimpsun edestä.
 
 ## Vapaaehtoiset
 
