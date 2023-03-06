@@ -109,7 +109,8 @@ body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none
 /* Säädä Laskutettu-merkintä palautuksessa isommaksi */
 p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
 
-/* Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi, noudettavana olevan varauksen palautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi */
+/* Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi (kun käytössä HoldsAutoFill-järjestelmäasetus) */
+/* ja jo noudettavana olevan varauksen uudelleenpalautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi */
 body#circ_returns.circ.modal-open button.btn.btn-default.deny { display: none; }
 
 /* Piilota varauksen popparista asiakkaan yhteystiedot */
@@ -175,6 +176,7 @@ Aika | Muutos
 --- | ---
 2.3.2023 klo 12.15 | Varaukset -osioon lisätty asiakkaiden selauksen piilotus
 6.3.2023 klo 13.15 | Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi, noudettavana olevan varauksen palautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi -kohdasta otettu pois "epäaktivointi" rimpsun edestä.
+6.3.2023 klo 14.12 | Täsmennetty Piilota varauksen palauttamisen yhteydessä... -kohdan kuvausta.
 
 ## Vapaaehtoiset
 
