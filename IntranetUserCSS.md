@@ -167,6 +167,10 @@ body#circ_request.catalog div.top.pager:after {
 /* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
 body#circ_request.catalog div.browse { display: none; }
 
+/* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
+body#circ_request.catalog label[for="always_show_holds"] { display:none; }
+body#circ_request.catalog input#always_show_holds { display:none; }
+
 /* Yleisiä */
 
 /* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
@@ -181,6 +185,7 @@ Aika | Muutos
 6.3.2023 klo 13.15 | Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi, noudettavana olevan varauksen palautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi -kohdasta otettu pois "epäaktivointi" rimpsun edestä.
 6.3.2023 klo 14.12 | Täsmennetty Piilota varauksen palauttamisen yhteydessä... -kohdan kuvausta.
 7.3.2023 klo 12.26 | Lisätty Piilota Luo hyvitys -välilehti asiakkaan maksuista -kohtaan toinenkin rimpsu, jolla saa [Tiketissä 115](https://github.com/KohaSuomi/Koha-22x/issues/115) mainitut kohdat piiloon.
+7.3.2023 klo 13.11 | Lisätty Varaukset-osioon Piilota "Näytä aina varaukset" -täppä. Liittyy [tikettiin 109](https://github.com/KohaSuomi/Koha-22x/issues/109).
 
 ## Vapaaehtoiset
 
