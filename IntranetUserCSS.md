@@ -17,6 +17,9 @@
 
 /* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
 li.manualcredit { display: none; }
+body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
+  display: none;
+}
 
 /* Piilota asiakkaan muokkauksessa Yhteystiedot-boksista vihjeet näkyvistä */ 
 fieldset#memberentry_contact.rows div.hint { display: none; }
@@ -177,6 +180,7 @@ Aika | Muutos
 2.3.2023 klo 12.15 | Varaukset -osioon lisätty asiakkaiden selauksen piilotus
 6.3.2023 klo 13.15 | Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi, noudettavana olevan varauksen palautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi -kohdasta otettu pois "epäaktivointi" rimpsun edestä.
 6.3.2023 klo 14.12 | Täsmennetty Piilota varauksen palauttamisen yhteydessä... -kohdan kuvausta.
+7.3.2023 klo 12.26 | Lisätty Piilota Luo hyvitys -välilehti asiakkaan maksuista -kohtaan toinenkin rimpsu, jolla saa [Tiketissä 115](https://github.com/KohaSuomi/Koha-22x/issues/115) mainitut kohdat piiloon.
 
 ## Vapaaehtoiset
 
