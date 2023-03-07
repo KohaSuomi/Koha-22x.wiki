@@ -4,6 +4,10 @@ Koottuna uudet kuittipohjat
 
 Koha-yhteisössä on toteutettu asiakkaan maksukuitti, joka korvaa aiemman Koha-Suomen oman FINESLIP-kuittipohjan. FINESLIP-kuittipohjan saa poistaa.
 
+Viestityyppi: Tulosta
+HTML-viesti: kyllä
+Viestin aihe: Maksukuitti
+
 ```
 [% USE Branches %]
 [% USE Koha %]
@@ -73,6 +77,8 @@ Koha-yhteisössä on toteutettu asiakkaan maksukuitti, joka korvaa aiemman Koha-
 
 ## 2FA_OTP_TOKEN
 
+Viestityyppi: Sähköposti
+HTML-viesti: ei
 Viestin aihe: Kaksivaiheisen kirjautumisen tunniste<br />
 Viestin sisältö:
 ```
@@ -85,6 +91,8 @@ Se on voimassa minuutin.
 
 ## 2FA_ENABLE
 
+Viestityyppi: Sähköposti
+HTML-viesti: ei
 Viestin aihe: Kaksivaiheinen kirjautuminen päällä<br />
 Viestin sisältö:
 ```
@@ -93,6 +101,8 @@ Koha-käyttäjätunnuksellesi laitettiin juuri päälle kaksivaiheinen tunnistau
 
 ## 2FA_DISABLE 
 
+Viestityyppi: Sähköposti
+HTML-viesti: ei
 Viestin aihe: Kaksivaiheinen kirjautuminen pois päältä<br />
 Viestin sisältö:
 ```
@@ -103,6 +113,8 @@ Koha-käyttäjätunnuksesi kaksivaiheinen kirjautuminen otettiin pois päältä.
 
 Tämän viestin lähettäminen vaatii, että se sallitaan järjestelmäasetuksessa NotifyPasswordChange.
 
+Viestityyppi: Sähköposti
+HTML-viesti: ei
 Viestin aihe: Kirjastokorttisi salasana vaihdettiin<br />
 Viestin sisältö:
 ```
@@ -115,3 +127,9 @@ Vaara-kirjastot
 ## STAFF_PASSWORD_RESET 
 
 Tätä ei voi käyttää, koska vaatii Kohan oman verkkokirjaston käyttöön.
+
+### Päivitysloki
+
+Pvm | Muutos
+--- | ---
+7.3.2023 klo 14.49 | Kaikkiin pohjiin lisätty tieto, mitä viestityyppiä se koskee.
