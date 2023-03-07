@@ -20,7 +20,7 @@ Käy sallimassa kaksivaiheinen kirjautuminen järjestelmäasetuksessa TwoFactorA
 
 ## Päivitettävät vanhat järjestelmäasetukset
 
-Asiakastietoihin on tullut uusia kenttiä kuten middle name ja pronouns. Piilota uudet kentät tarvittaessa BorrowerUnwantedFields-järjestelmäasetukseen.
+Asiakastietoihin on tullut uusia kenttiä kuten middle name ja pronouns. Piilota uudet kentät tarvittaessa BorrowerUnwantedFields-järjestelmäasetuksessa.
 
 ## Kuitit ja tulosteet
 
