@@ -18,7 +18,16 @@ Käy sallimassa kaksivaiheinen kirjautuminen järjestelmäasetuksessa TwoFactorA
 
 **HUOM!** Jos teet tuotantoon muutoksia järjestelmäastuksiin, tee sama muutos myös next-kantaan samantien. Alustavasti on sovittu, että järjestelmäasetukset kopioidaan nextiltä tuotantoon versionvaihdon aikaan.
 
+## Päivitettävät vanhat järjestelmäasetukset
+
+Asiakastietoihin on tullut uusia kenttiä kuten middle name ja pronouns. Piilota uudet kentät tarvittaessa BorrowerUnwantedFields-järjestelmäasetukseen.
+
 ## Kuitit ja tulosteet
 
 Käy läpi uudet [kuitti- ja viestipohjat](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet), jotta sinne ei jää englanninkielisiä Koha-yhteisön oletusteksejä.
 
+### Päivitysloki
+
+Aika | Muutos
+--- | ---
+7.3.2023 klo 15.39 | Lisätty Päivitettävät vanhat järjestelmäasetukset -otsikko.
