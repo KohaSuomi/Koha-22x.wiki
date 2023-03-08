@@ -283,6 +283,14 @@ Tämä viestipohja liittyy toimintoon, jossa henkilökunta voi lähettää asiak
 
 ![kuva](https://user-images.githubusercontent.com/33121325/223687505-03a1c8f8-0887-46b6-8cf7-6955f346a5ce.png)
 
+### ILL_REQUEST_UPDATE
+
+Liittyy Kaukolaina-moduuliin, joka meillä ei ole käytössä.
+
+### RECEIPT
+
+Liittyy Myyntipiste-moduuliin, joka meillä ei ole käytössä.
+
  
 #### Päivitysloki
 
@@ -291,3 +299,4 @@ Pvm | Muutos
 7.3.2023 klo 14.49 | Kaikkiin pohjiin lisätty tieto, mitä viestityyppiä se koskee.
 8.3.2023 klo 9.51 | Lisätty kaikkiin pohjiin englanninkielinen versio.
 8.3.2023 klo 12.24 | Lisätty HOLD_CHANGED, NEW_CURBSIDE_PICKUP, OVERDUE_FINE_DESC ja STAFF_PASSWORD_RESET
+8.3.2023 klo 15.49 | Lisätty ILL_REQUEST_UPDATE ja RECEIPT
