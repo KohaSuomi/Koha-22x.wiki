@@ -275,7 +275,7 @@ Tähän voisi ainakin alustavasti laittaa nämä tiedot:
 [% item.biblio.title %] [% checkout.date_due | $KohaDates %] [% item.barcode %]
 ```
 
-### STAFF_PASSWORD_RESET
+## STAFF_PASSWORD_RESET
 
 Tämä viestipohja liittyy toimintoon, jossa henkilökunta voi lähettää asiakkaalle sähköpostiviestin, jonka kautta asiakas voi vaihtaa salasanansa. Tämä vaatii Kohan opacin käytön, joten toimintoa ei voida käyttää. Vaatii toimiakseen myös asetuksen OpacResetPassword. Tutkittava, voiko tuon laittaa pois päältä, jota Finnassa toimii salasanan palautus.
 
@@ -283,11 +283,11 @@ Tämä viestipohja liittyy toimintoon, jossa henkilökunta voi lähettää asiak
 
 ![kuva](https://user-images.githubusercontent.com/33121325/223687505-03a1c8f8-0887-46b6-8cf7-6955f346a5ce.png)
 
-### ILL_REQUEST_UPDATE
+## ILL_REQUEST_UPDATE
 
 Liittyy Kaukolaina-moduuliin, joka meillä ei ole käytössä.
 
-### RECEIPT
+## RECEIPT
 
 Liittyy Myyntipiste-moduuliin, joka meillä ei ole käytössä.
 
