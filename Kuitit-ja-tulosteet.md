@@ -245,10 +245,8 @@ The password of your librarycard has been changed. If you did not change it your
 Best regards
 
 Vaara-kirjastot
-
-
-
 ```
+
 ## STAFF_PASSWORD_RESET 
 
 Tätä ei voi käyttää, koska vaatii Kohan oman verkkokirjaston käyttöön.
