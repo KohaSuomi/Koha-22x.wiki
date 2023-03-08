@@ -291,6 +291,17 @@ Liittyy Kaukolaina-moduuliin, joka meillä ei ole käytössä.
 
 Liittyy Myyntipiste-moduuliin, joka meillä ei ole käytössä.
 
+
+
+    2FA_DEREGISTER
+    2FA_DISABLE
+    2FA_ENABLE
+    2FA_REGISTER
+    PICKUP_RECALLED_ITEM
+    RECALL_REQUESTER_DET
+    RETURN_RECALLED_ITEM
+    STAFF_PASSWORD_RESET
+    WELCOME
  
 #### Päivitysloki
 
