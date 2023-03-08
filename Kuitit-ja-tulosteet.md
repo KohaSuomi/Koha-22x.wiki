@@ -191,7 +191,7 @@ HTML-viesti: ei<br />
 Viestin aihe: Confirmation of enabling two factor authentication<br />
 Viestin sisältö:
 ```
-Two way authentication was enabled for your Koha account. If you did not do this yourself please contact your administrator.
+Two factor authentication was enabled for your Koha account. If you did not do this yourself please contact your administrator.
 ```
 ## 2FA_DISABLE 
 
@@ -212,7 +212,7 @@ HTML-viesti: ei<br />
 Viestin aihe: Two factor authentication disabled<br />
 Viestin sisältö:
 ```
-Two way authentication was disabled for your Koha account. If you did not do this yourself please contact your administrator.
+Two factor authentication was disabled for your Koha account. If you did not do this yourself please contact your administrator.
 ```
 
 ## PASSWORD_CHANGE
