@@ -247,10 +247,6 @@ Best regards
 Vaara-kirjastot
 ```
 
-## STAFF_PASSWORD_RESET 
-
-Tätä ei voi käyttää, koska vaatii Kohan oman verkkokirjaston käyttöön.
-
 ## HOLD_CHANGED 
 
 Viestipohja liittyy järjestelmäasetukseen ExpireReservesAutoFill eli viesti lähetetään, jos sallitaan vanhentuneiden varausten jäädä automaattisesti kiinni seuraavaan jonossa olevaan varaukseen. Ei liene tarpeellinen.
