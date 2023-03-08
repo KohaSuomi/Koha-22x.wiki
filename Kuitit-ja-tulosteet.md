@@ -251,9 +251,47 @@ Vaara-kirjastot
 
 Tätä ei voi käyttää, koska vaatii Kohan oman verkkokirjaston käyttöön.
 
+## HOLD_CHANGED 
+
+Viestipohja liittyy järjestelmäasetukseen ExpireReservesAutoFill eli viesti lähetetään, jos sallitaan vanhentuneiden varausten jäädä automaattisesti kiinni seuraavaan jonossa olevaan varaukseen. Ei liene tarpeellinen.
+
+## NEW_CURBSIDE_PICKUP
+
+Viestillä ilmoitetaan asiakkaalle, että hänellä on noutopalvelussa valmiina nouto. Toiminto vielä tutkinnan alla, joten lisätään tähän pohja, jos joku päättää ottaa toiminnon käyttöön.
+
+## OPAC_REG
+
+Liittyy järjestelmäasetukseen  PatronSelfRegistration, jossa asiakkaat voivat itse rekisteröityä asiakkaaksi Kohan opacissa. Toimintoa ei voi käyttää, koska meillä ei ole käytössä Kohan omaa opacia.
+
+## OVERDUE_FINE_DESC
+
+Tämä ei ole varsinaisesti viestipohja, vaan sillä säädellään, mitä tietoja säilytetään myöhästymismaksun _Kuvauksessa_, kun nide poistetaan.
+
+Myöhästymismaksu ennen siihen liittyvän niteen poistoa:
+![kuva](https://user-images.githubusercontent.com/33121325/223685774-d67db8f1-5cdd-421b-b340-0991463d2348.png)
+
+Myöhästymismaksu niteen poiston jälkeen:
+![kuva](https://user-images.githubusercontent.com/33121325/223685972-79bac0ac-390c-4bdf-8c8f-03ac7bfc7e7d.png)
+
+Tähän voisi ainakin alustavasti laittaa nämä tiedot:
+
+```
+[% item.biblio.title %] [% checkout.date_due | $KohaDates %] [% item.barcode %]
+```
+
+### STAFF_PASSWORD_RESET
+
+Tämä viestipohja liittyy toimintoon, jossa henkilökunta voi lähettää asiakkaalle sähköpostiviestin, jonka kautta asiakas voi vaihtaa salasanansa. Tämä vaatii Kohan opacin käytön, joten toimintoa ei voida käyttää.
+
+![kuva](https://user-images.githubusercontent.com/33121325/223687743-63a37599-07f0-465f-9379-e56177c5e960.png)
+
+![kuva](https://user-images.githubusercontent.com/33121325/223687505-03a1c8f8-0887-46b6-8cf7-6955f346a5ce.png)
+
+ 
 #### Päivitysloki
 
 Pvm | Muutos
 --- | ---
 7.3.2023 klo 14.49 | Kaikkiin pohjiin lisätty tieto, mitä viestityyppiä se koskee.
 8.3.2023 klo 9.51 | Lisätty kaikkiin pohjiin englanninkielinen versio.
+8.3.2023 klo 12.24 | Lisätty HOLD_CHANGED, NEW_CURBSIDE_PICKUP, OVERDUE_FINE_DESC ja STAFF_PASSWORD_RESET
