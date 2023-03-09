@@ -178,6 +178,9 @@ body#circ_request.catalog input#always_show_holds { display:none; }
 
 /* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
 tr:hover td { background-color:#f8fcf6 !important; }
+
+/* Korjataan päivämääräkenttien leveys sopivaksi. Tiketit 111 ja 119 */
+.flatpickr-input {width: auto}
 ```
 
 ### Päivitysloki
@@ -190,6 +193,7 @@ Aika | Muutos
 7.3.2023 klo 12.26 | Lisätty Piilota Luo hyvitys -välilehti asiakkaan maksuista -kohtaan toinenkin rimpsu, jolla saa [Tiketissä 115](https://github.com/KohaSuomi/Koha-22x/issues/115) mainitut kohdat piiloon.
 7.3.2023 klo 13.11 | Lisätty Varaukset-osioon Piilota "Näytä aina varaukset" -täppä. Liittyy [tikettiin 109](https://github.com/KohaSuomi/Koha-22x/issues/109).
 7.3.2023 klo 13.37 | Lisätty Varaukset-osioon Piilota varauksen teko -sivulta asiakashaun tulostaulukko. Liittyy [tikettiin 117](https://github.com/KohaSuomi/Koha-22x/issues/117).
+9.3.2023 klo 15.07 | Lisätty Yleiset-osioon _Korjataan päivämääräkenttien leveys sopivaksi_. Liittyy [tikettiin 111](https://github.com/KohaSuomi/Koha-22x/issues/111) ja [tikettiin 119](https://github.com/KohaSuomi/Koha-22x/issues/119).
 
 ## Vapaaehtoiset
 
