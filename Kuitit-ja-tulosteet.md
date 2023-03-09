@@ -271,6 +271,7 @@ Myöhästymismaksu niteen poiston jälkeen:
 
 Tähän voisi ainakin alustavasti laittaa nämä tiedot:
 
+Viestityyppi: Tulosta
 ```
 [% item.biblio.title %] [% checkout.date_due | $KohaDates %] [% item.barcode %]
 ```
@@ -311,3 +312,4 @@ Pvm | Muutos
 8.3.2023 klo 9.51 | Lisätty kaikkiin pohjiin englanninkielinen versio.
 8.3.2023 klo 12.24 | Lisätty HOLD_CHANGED, NEW_CURBSIDE_PICKUP, OVERDUE_FINE_DESC ja STAFF_PASSWORD_RESET
 8.3.2023 klo 15.49 | Lisätty ILL_REQUEST_UPDATE ja RECEIPT
+9.3.2023 klo 14.02 | Lisätty OVERDUE_FINE_DESC-kohtaan tieto viestityypistä.
