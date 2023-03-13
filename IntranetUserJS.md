@@ -97,6 +97,7 @@ $(document).ready(function() {
       $("#advsearch-tab-mtype a").text("Aineistotyyppi"); /* MTYPE auktorisoituarvo tarkassa haussa */
       $("#advsearch-tab-subloc a").text("Hyllytarkenne"); /* SUBLOC auktorisoituarvo tarkassa haussa */
       $("#advsearch-tab-agelevel a").text("Ikärajat"); /* AGELEVEL auktorisoituarvo tarkassa haussa */
+      $("#advsearch-tab-bib-level a").text("Emokohde/Osakohde"); /* bib-level auktorisoituarvo tarkassa haussa */
       $("#searchterms select").append(new Option('YKL-luokitus', 'other-classification')); /* Lisää uuden valinnan YKL-luokitus */
       $("#searchterms select").append(new Option('UDK-luokitus', 'udc-classification')); /* Lisää uuden valinnan UDK-luokitus */
       $("#subtype select option[value='mus:i'").parent().append(new Option('Päivittyvä julkaisu', 'bib-level:i')); /*Lisää lisärajoitukset valikkoon uuden arvon */
@@ -106,15 +107,17 @@ $(document).ready(function() {
       $("#advsearch-tab-mtype a").text("Materialtyp");
       $("#advsearch-tab-subloc a").text("Underplats");
       $("#advsearch-tab-agelevel a").text("Åldersgränser");
+      $("#advsearch-tab-bib-level a").text("Huvudobjekt/Delobjekt");
       $("#searchterms select").append(new Option('YKL-klassification', 'other-classification'));
       $("#searchterms select").append(new Option('UDC-klassification', 'udc-classification'));
-      $("#subtype select option[value='mus:i'").parent().append(new Option('Päivittyvä julkaisu', 'bib-level:i'));
-      $("#subtype select option[value='mus:i'").parent().append(new Option('Kausijulkaisu', 'bib-level:s'));
+      $("#subtype select option[value='mus:i'").parent().append(new Option('Publikation som uppdateras', 'bib-level:i'));
+      $("#subtype select option[value='mus:i'").parent().append(new Option('Seriell publikation', 'bib-level:s'));
     }
     else if ( $('html').attr('lang') == 'en') {
       $("#advsearch-tab-mtype a").text("Material type");
       $("#advsearch-tab-subloc a").text("Sub location"); 
       $("#advsearch-tab-agelevel a").text("Age levels");
+      $("#advsearch-tab-bib-level a").text("Child/monographic record");
       $("#searchterms select").append(new Option('Other classification', 'other-classification'));
       $("#searchterms select").append(new Option('UDC classification', 'udc-classification'));
       $("#subtype select option[value='mus:i'").parent().append(new Option('Integrating resource', 'bib-level:i'));
@@ -375,6 +378,7 @@ if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
 Aika | Muutos
 --- | ---
 2.3.2023 klo 12.45 | Finna-nappi tietueen perustiedot-näytölle valikkoriville
+13.3.2023 klo 13.21 | Indeksointityöryhmän päättämät lisäykset -kohta päivitetty Osakohde/Emokohde-rimpsulla.
 
 ## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
 
