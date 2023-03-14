@@ -292,18 +292,111 @@ Liittyy Kaukolaina-moduuliin, joka meillä ei ole käytössä.
 
 Liittyy Myyntipiste-moduuliin, joka meillä ei ole käytössä.
 
+## PICKUP_RECALLED_ITEM
 
+Recall on eräänlainen korkean prioriteetin varaus, jonka asiakas voi tehdä (jos asetukset sen sallivat) lainassa olevaan aineistoon. Sen hetkiselle ainaajalle lähtee viesti uudesta eräpäivästä ja pyyntö palauttaa teos. Kun nide palautetaan, jää prioriteettivaraus kiinni ja siitä lähtee tällä pohjalla "noutoilmoitus" prioriteettivarauksen tekijälle. Tämä toiminto ei todennäköisesti sovi yleisten kirjastojen toimintaympäristöön.
 
-    2FA_DEREGISTER
-    2FA_DISABLE
-    2FA_ENABLE
-    2FA_REGISTER
-    PICKUP_RECALLED_ITEM
-    RECALL_REQUESTER_DET
-    RETURN_RECALLED_ITEM
-    STAFF_PASSWORD_RESET
-    WELCOME
- 
+Tälle on valmiina Kohassa englanninkielisenä seuraava viestipohja:
+
+Viestityyppi: Sähköposti
+```
+Date: <<today>>
+
+<<borrowers.firstname>> <<borrowers.surname>>,
+
+A recall that you requested on the following item: <<biblio.title>> / <<biblio.author>> (<<items.barcode>>) is now ready for you to pick up at <<recalls.branchcode>>. Please pick up your item by <<recalls.expirationdate>>.
+
+Thank you!
+```
+
+## RECALL_REQUESTER_DET
+
+Recall on eräänlainen korkean prioriteetin varaus, jonka asiakas voi tehdä (jos asetukset sen sallivat) lainassa olevaan aineistoon. Sen hetkiselle lainaajalle lähtee viesti uudesta eräpäivästä ja pyyntö palauttaa teos ja kun se palautetaan, jää prioriteettivaraus kiinni ja siitä tulostuu tällä pohjalla "infokuitti". Tämä toiminto ei todennäköisesti sovi yleisten kirjastojen toimintaympäristöön.
+
+Tälle on Kohassa valmiina englanninkielinen viestipohja.
+
+Viestityyppi: Tulosta
+```
+Date: <<today>>
+
+Recall for pickup at <<branches.branchname>>
+<<borrowers.surname>>, <<borrowers.firstname>> (<<borrowers.cardnumber>>)
+<<borrowers.phone>>
+<<borrowers.streetnumber>> <<borrowers.address>>, <<borrowers.address2>>, <<borrowers.city>> <<borrowers.zipcode>>
+<<borrowers.email>>
+
+ITEM RECALLED
+<<biblio.title>> by <<biblio.author>>
+Barcode: <<items.barcode>>
+Callnumber: <<items.itemcallnumber>>
+Waiting since: <<recalls.waitingdate>>
+Notes: <<recalls.recallnotes>>
+```
+
+## RETURN_RECALLED_ITEM
+
+Recall on eräänlainen korkean prioriteetin varaus, jonka asiakas voi tehdä (jos asetukset sen sallivat) lainassa olevaan aineistoon. Sen hetkiselle lainaajalle lähtee viesti uudesta eräpäivästä ja pyyntö palauttaa teos tällä viestipohjalla. Tämä toiminto ei todennäköisesti sovi yleisten kirjastojen toimintaympäristöön.
+
+Kohassa on valmiina englanninkielinen viestipohja tälle.
+
+Viestityyppi: Sähköposti
+```
+Date: <<today>>
+
+<<borrowers.firstname>> <<borrowers.surname>>,
+
+A recall has been placed on the following item: <<biblio.title>> / <<biblio.author>> (<<items.barcode>>). The due date has been updated, and is now <<issues.date_due>>. Please return the item before the due date.
+
+Thank you!
+```
+
+## WELCOME
+
+Kohassa pystyy lähettämään automaattisesti tai asiakkaan tiedoista käsin asiakkaalle tervetuloviestin, jossa käytetään tätä viestipohjaa. Viestiin voi lisätä esim. linkin kirjaston käyttösääntöihin, verkkokirjastoon, e-kirjastoon yms.
+
+### Suomeksi
+
+Viestityyppi: Sähköposti
+HTML-viesti: kyllä
+Viestin aihe: Tervetuloa Vaara-kirjastojen asiakkaaksi
+```
+[% USE Koha %]
+Hei [% borrower.firstname %].
+
+Tervetuloa Vaara-kirjastojen asiakkaaksi.
+
+<a href='https://vaara.finna.fi'>Verkkokirjastossamme</a> voit uusia lainojasi, etsiä tietoa kirjaston kokoelmista ja tehdä varauksia.
+
+Tutustuthan myös <a href='https://vaara.finna.fi/Content/asiakkaana#userrights'>käyttösääntöihimme</a>.
+
+Jos sinulla on mitä tahansa kysyttävää kirjaston toiminnasta tai aineistostamme, ole meihin yhteydessä. <a href='https://vaara.finna.fi/Content/kirjastot'>Yhteystietomme löytyvät verkkokirjastosta</a>.
+
+Ystävällisin terveisin
+
+Vaara-kirjastot
+```
+
+### Englanniksi
+
+Viestityyppi: Sähköposti
+HTML-viesti: kyllä
+Viestin aihe: Welcome to Vaara Libraries
+```
+[% USE Koha %]
+Hello [% borrower.firstname %].
+
+Welcome to Vaara Libraries.
+
+<a href='https://vaara.finna.fi'>In our web library</a> you can renew your loans, search for materials and make reservations.
+
+Please read our <a href='https://vaara.finna.fi/Content/asiakkaana#userrights'>library rules of use</a>.
+
+If you have any questions about our library or our services, please do not hesitate to contact us. <a href='https://vaara.finna.fi/Content/kirjastot'>Our contact info</a>.
+
+Best regards
+
+Vaara Libraries
+```
 #### Päivitysloki
 
 Pvm | Muutos
@@ -313,3 +406,4 @@ Pvm | Muutos
 8.3.2023 klo 12.24 | Lisätty HOLD_CHANGED, NEW_CURBSIDE_PICKUP, OVERDUE_FINE_DESC ja STAFF_PASSWORD_RESET
 8.3.2023 klo 15.49 | Lisätty ILL_REQUEST_UPDATE ja RECEIPT
 9.3.2023 klo 14.02 | Lisätty OVERDUE_FINE_DESC-kohtaan tieto viestityypistä.
+14.3.2023 klo | Lisätty PICKUP_RECALLED_ITEM, RECALL_REQUESTER_DET, RETURN_RECALLED_ITEM sekä WELCOME
