@@ -24,7 +24,7 @@ Asiakastietoihin on tullut uusia kenttiä kuten middle name ja pronouns. Piilota
 
 ## Kuitit ja tulosteet
 
-Käy läpi uudet [kuitti- ja viestipohjat](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet), jotta sinne ei jää englanninkielisiä Koha-yhteisön oletusteksejä.
+Käy läpi uudet [kuitti- ja viestipohjat](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet), jotta sinne ei jää englanninkielisiä Koha-yhteisön oletustekstejä.
 
 ### Päivitysloki
 
