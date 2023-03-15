@@ -14,8 +14,14 @@ https://outi.finna-pre.fi/next
 
 https://siilinjarvenkirjasto.finna-pre.fi/next
 
-https://vaarakirjastot.finna-pre.fi/next
+https://vaara.finna-pre.fi/next
 
 https://vaski.finna-pre.fi/next
 
 Tilanne 14.3.2023: Haravointi on aloitettu. Puuttuu vielä apitunnukset ja niiden secretit. Anneli toimittaa ne Finna-toimistolle vkolla 11.
+
+### Päivitysloki
+
+Aika | Muutos
+--- | ---
+15.3.2023 klo 11.26 | Vaaran osoite korjattu, Finna-toimisto lähetti uuden osoitteen.
