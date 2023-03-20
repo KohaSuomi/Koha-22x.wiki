@@ -78,6 +78,10 @@ Viestin sisältö:
 ```
 ### Englanniksi
 
+Viestityyppi: Tulosta<br />
+HTML-viesti: kyllä<br />
+Viestin aihe: Accounts summary<br />
+Viestin sisältö:
 ```
 [% USE Branches %]
 [% USE Koha %]
@@ -140,6 +144,72 @@ Viestin sisältö:
       </td>
       [% IF ( borrower.account.balance <= 0 ) %]<td class='credit'>[% borrower.account.balance * -1 | $Price %]</td>
       [% ELSE %]<td class='debit'>[% borrower.account.balance | $Price %]</td>[% END %]
+    </tr>
+  </tfoot>
+</table>
+```
+
+### Ruotsiksi
+
+Viestityyppi: Tulosta<br />
+HTML-viesti: kyllä<br />
+Viestin aihe: Avgifter<br />
+Viestin sisältö:
+```
+[% USE Branches %]
+[% USE Koha %]
+[% USE KohaDates %]
+[% USE Price %]
+[% PROCESS 'accounts.inc' %]
+<table>
+  [% IF ( Koha.Preference('LibraryName') ) %]
+    <tr>
+      <th colspan='3' class='centerednames'>
+        <h1>[% Koha.Preference('LibraryName') | html %]</h1>
+      </th>
+    </tr>
+  [% END %]
+
+  <tr>
+    <th colspan='3' class='centerednames'>
+      <h2>[% Branches.GetName( borrower.branchcode ) | html %]</h2>
+    </th>
+  </tr>
+
+  <tr>
+    <th colspan='3' class='centerednames'>
+      <h3>Nuvarande avgifter</h3>
+    </th>
+  </tr>
+
+  [% IF borrower.account.outstanding_debits.total_outstanding %]
+  <tr>
+    <th>Datum</th>
+    <th>Förklaring</th>
+    <th>Obetald avgift</th>
+  </tr>
+  [% FOREACH debit IN borrower.account.outstanding_debits %]
+  <tr>
+    <td>[% debit.date | $KohaDates %]</td>
+    <td>
+      [% PROCESS account_type_description account=debit %]
+      [%- IF debit.description %], [% debit.description | html %][% END %]
+    </td>
+    <td class='debit'>[% debit.amountoutstanding | $Price %]</td>
+  </tr>
+  [% END %]
+  [% ELSE %]
+  <tr>
+    <td colspan='3'>Du har inga obetalda avgifter.</td>
+  </tr>
+  [% END %]
+
+    <tfoot>
+    <tr>
+      <td colspan='2'>
+       Obetalda avgifter sammanlagt [% today | $KohaDates %]:
+      </td>
+     <td class='debit'>[% borrower.account.balance | $Price %]</td>
     </tr>
   </tfoot>
 </table>
@@ -407,3 +477,4 @@ Pvm | Muutos
 8.3.2023 klo 15.49 | Lisätty ILL_REQUEST_UPDATE ja RECEIPT
 9.3.2023 klo 14.02 | Lisätty OVERDUE_FINE_DESC-kohtaan tieto viestityypistä.
 14.3.2023 klo | Lisätty PICKUP_RECALLED_ITEM, RECALL_REQUESTER_DET, RETURN_RECALLED_ITEM sekä WELCOME
+20.3.2023 klo 12.58 | Lisätty ruotsinkielinen viestipohja ACCOUNTS_SUMMARY-kohtaan.
