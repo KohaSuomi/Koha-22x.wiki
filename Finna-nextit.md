@@ -21,6 +21,7 @@ https://vaski.finna-pre.fi/next
 **Tilanne:**<br /> 
 14.3.2023: Haravointi on aloitettu. Puuttuu vielä api-tunnukset ja niiden secretit. Anneli toimittaa ne Finna-toimistolle vkolla 11.<br />
 15.3.2023: Finna-toimistolle on toimitettu api-tunnukset ja niiden avaimet/secretit.
+16.3.2023: Finna-nextit toiminnassa kaikilla.
 
 ### Päivitysloki
 
