@@ -80,6 +80,7 @@ form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
 body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
 body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
 
+
 /* Asiakashaku */
 
 /* Säädä Selaa sukunimen mukaan -kohdan kirjaimet isommaksi harvemmaksi */
@@ -195,6 +196,7 @@ Aika | Muutos
 7.3.2023 klo 13.37 | Lisätty Varaukset-osioon Piilota varauksen teko -sivulta asiakashaun tulostaulukko. Liittyy [tikettiin 117](https://github.com/KohaSuomi/Koha-22x/issues/117).
 9.3.2023 klo 15.07 | Lisätty Yleiset-osioon _Korjataan päivämääräkenttien leveys sopivaksi_. Liittyy [tikettiin 111](https://github.com/KohaSuomi/Koha-22x/issues/111) ja [tikettiin 119](https://github.com/KohaSuomi/Koha-22x/issues/119).
 
+
 ## Vapaaehtoiset
 
 ```
@@ -234,6 +236,11 @@ body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
 /* Piilota asiakkaan tiedot -sivulta "Tarkista edelliset lainat" -kohta */
 body#pat_moremember.pat li#patron-checkprev { display: none; }
 
+/* Noutomuistutuksen piilotus asiakaslomakkeelta / / Toimii 9.3.2023 MLI */
+body#pat_memberentrygen #memberentry_messaging_prefs table tbody tr:last-child { display:none; }
+
+/* Noutomuistutuksen piilotus tiedot-sivulta / / Toimii 9.3.2023 MLI */
+body#pat_moremember #patron-messaging-prefs table tbody tr:last-child { display:none; }
 
 /* Asiakashaku */
 
@@ -271,3 +278,4 @@ body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: no
 Aika | Muutos
 --- | ---
 3.3.2023 klo 12.18 | Lisätty rimpsut, joilla saa piilon Tarkista edelliset lainat -kohta asiakastietojen muokkauksessa ja tiedot-sivulla.
+20.3.2023 klo 13.03 | Lisätty Asiakastiedot-osioon kaksi rimpsua, joilla saa piilotettua noutomuistutuksen
