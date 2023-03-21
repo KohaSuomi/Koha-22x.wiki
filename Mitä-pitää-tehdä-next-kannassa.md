@@ -36,6 +36,7 @@ Lisää Ylläpito -> Asiakasmääreet uusi arvo HOLDID, jolle kuvaukseksi Varaus
 * Muokattavissa verkkokirjastossa
 * Haettavissa
 * Pakollinen
+* Näytä asiakkaan suppeissa tiedoissa
 
 ### Muutokset viestipohjiin
 
@@ -55,3 +56,4 @@ Aika | Muutos
 --- | ---
 7.3.2023 klo 15.39 | Lisätty Päivitettävät vanhat järjestelmäasetukset -otsikko.
 21.3.2023 klo 8.59 | Lisätty ohjeita varaustunnusmuutosta varten
+21.3.2023 | Lisätty Näytä asiakkaan suppeissa tiedoissa varautunnus-osioon
