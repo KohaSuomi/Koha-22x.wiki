@@ -26,8 +26,32 @@ Asiakastietoihin on tullut uusia kenttiä kuten middle name ja pronouns. Piilota
 
 Käy läpi uudet [kuitti- ja viestipohjat](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet), jotta sinne ei jää englanninkielisiä Koha-yhteisön oletustekstejä.
 
+## Varaustunnus asiakasmääreeksi
+
+### Asiakasmääreen lisääminen
+
+Lisää Ylläpito -> Asiakasmääreet uusi arvo HOLDID, jolle kuvaukseksi Varaustunnus. Laita rastit seuraaviin kohtiin:
+* Yksilöivä tunnus
+* Näytä verkkokirjastossa
+* Muokattavissa verkkokirjastossa
+* Haettavissa
+* Pakollinen
+
+### Muutokset viestipohjiin
+
+Mene Työkalut -> Ilmoitukset ja kuitit ja muokkaa pohjiin HOLD ja HOLD_SLIP (sekä HOLD_REMINDER, jos se käytössä) <<borrowers.othernames>>-tägin tilalle <<borrower-attribute:HOLDID>> (tai valitse se vasemman puoleisesta valikkoruudusta). Muista muokata kaikki viestityypit ja kieliversiot.
+
+### Varaustunnuksen generointi
+
+Vaihda IntranetUserJS:ään uusi versio varaustunnuksen generoinnista. Rimpsu tulossa...
+
+### Other names -kentästä pois pakollisuus 
+
+Käy ottamassa pois othernames-kentästä (Muu nimi (Varaustunnus)) BorrowerMandatoryField-järjestelmäasetuksessa.
+
 ### Päivitysloki
 
 Aika | Muutos
 --- | ---
 7.3.2023 klo 15.39 | Lisätty Päivitettävät vanhat järjestelmäasetukset -otsikko.
+21.3.2023 klo 8.59 | Lisätty ohjeita varaustunnusmuutosta varten
