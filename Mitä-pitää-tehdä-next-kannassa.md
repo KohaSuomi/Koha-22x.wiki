@@ -39,7 +39,7 @@ Lisää Ylläpito -> Asiakasmääreet uusi arvo HOLDID, jolle kuvaukseksi Varaus
 
 ### Muutokset viestipohjiin
 
-Mene Työkalut -> Ilmoitukset ja kuitit ja muokkaa pohjiin HOLD ja HOLD_SLIP (sekä HOLD_REMINDER, jos se käytössä) <<borrowers.othernames>>-tägin tilalle <<borrower-attribute:HOLDID>> (tai valitse se vasemman puoleisesta valikkoruudusta). Muista muokata kaikki viestityypit ja kieliversiot.
+Mene Työkalut -> Ilmoitukset ja kuitit ja muokkaa pohjiin HOLD ja HOLD_SLIP (sekä HOLD_REMINDER, jos se käytössä) <<borrowers.othernames>>-tägin tilalle <<<borrower-attribute:HOLDID>>> (tai valitse se vasemman puoleisesta valikkoruudusta borrowers-osiosta). Muista muokata kaikki viestityypit ja kieliversiot.
 
 ### Varaustunnuksen generointi
 
