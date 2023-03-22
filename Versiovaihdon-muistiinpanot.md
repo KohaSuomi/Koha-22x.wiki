@@ -17,6 +17,10 @@ Tehdään seuraavat muutokset:
 
 * usercode sarakkeen tiputus statistics-taulusta
 
+## Ajot
+
+* [othernames-kentästä varaustunnus HOLDID-asiakasmääreeseen](https://github.com/KohaSuomi/Koha-22x/issues/36)
+
 Tiputetaan seuraavat taulut:
 
 * okm_statistics
