@@ -130,7 +130,7 @@ $(document).ready(function() {
 /// LOPPU ///
 
 /// ALKU ///
-/// Niteiden lisäys tarratulostusjonoon. Ilman näitä niteitä ei saa vietyä niteiden muokkauksesta ja perustiedot-näytöltä omaan tulostusjonoon. ///
+/// Niteiden lisäys tarratulostusjonoon ///
 
 $(document).ready(function() {
     $(".print_label").after('<li><a href="#" onclick="setPrintQueue($(this))">Tulostusjonoon</a></li>');
@@ -158,7 +158,7 @@ function setPrintQueue(element) {
 
 /* Niteiden lisätys tarratulostustyökaluun perustiedot-näytöltä */
 $(document).ready(function() {
-    $("#holdings .itemselection_action_modify, #otherholdings .itemselection_action_modify").after('<a href="#" class="itemselection_action_print" onclick="addItemsToPrintQueue(event, $(this))"> <i class="fa fa-print"></i> Lisää valitut niteet tulostusjonoon</a>');
+    $("#holdings .itemselection_action_modify, #otherholdings .itemselection_action_modify").after(' <a href="#" class="itemselection_action_print" onclick="addItemsToPrintQueue(event, $(this))"><i class="fa fa-print"></i> Lisää valitut niteet tulostusjonoon</a>');
 });
 function addItemsToPrintQueue(e, element) {
     e.preventDefault();
@@ -181,13 +181,13 @@ function addItemsToPrintQueue(e, element) {
             return "";
         }
     };
-    $('.itemselection_action_print').html(`<a> <i class="fa fa-print"></i> Lisätään ${requests.length} nide${requests.length == 1 ? "" : "ttä"} tulostusjonoon...</a>`);
+    $('.itemselection_action_print').replaceWith(`<a class="itemselection_action_print disabled" style="cursor: not-allowed;"><i class="fa fa-print"></i> Lisätään ${requests.length} nide${requests.length == 1 ? "" : "ttä"} tulostusjonoon...</a>`);
     $.when.apply($, requests).done(function () {
         alert( `${requests.length} nide${requests.length == 1 ? "" : "ttä"} lisätty tulostusjonoon.` );
     }).fail(function () {
         alert( "Niteiden lisäys tulostusjonoon keskeytyi. Tarkista tulostusjono." );
     }).always(function () {
-        $('.itemselection_action_print').html('<a href="#" class="itemselection_action_print" onclick="addItemsToPrintQueue(event, $(this))"> <i class="fa fa-print"></i> Lisää valitut niteet tulostusjonoon</a>');
+        $('.itemselection_action_print').replaceWith('<a href="#" class="itemselection_action_print" onclick="addItemsToPrintQueue(event, $(this))"><i class="fa fa-print"></i> Lisää valitut niteet tulostusjonoon</a>');
         requests = [];
     });
 }
@@ -379,6 +379,7 @@ Aika | Muutos
 --- | ---
 2.3.2023 klo 12.45 | Finna-nappi tietueen perustiedot-näytölle valikkoriville
 13.3.2023 klo 13.21 | Indeksointityöryhmän päättämät lisäykset -kohta päivitetty Osakohde/Emokohde-rimpsulla.
+22.3.2023 klo 9.40 | Vaihdettu Niteiden lisäys tarratulostusjonoon -osio korjattuun versioon.
 
 ## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
 
