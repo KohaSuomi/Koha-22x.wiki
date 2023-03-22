@@ -21,13 +21,13 @@ Tehdään seuraavat muutokset:
 
 * [othernames-kentästä varaustunnus HOLDID-asiakasmääreeseen](https://github.com/KohaSuomi/Koha-22x/issues/36)
 
-Tiputetaan seuraavat taulut:
+## Tiputetaan seuraavat taulut:
 
 * okm_statistics
 * okm_statistics_logs
 * biblio_data_elements
 
-Huomioitavaa:
+## Huomioitavaa:
 
 * Bug 31086: Reserves.branchcode ei voi olla enää NULL. Päivitys ajaa näille varauksille ensimmäisen löytämänsä kirjaston. Tarkistetaan ennen vaihtoa, ettei kimpoista löydy tällaisiä varauksia.
 * Bug 30483: issues.borrowernumber ja issues.itemnumber ei voi olla enää NULL. Jos tällaisiä löytyy, ajo kaatuu. Tarkistetaan/korjataan kimpoista ennen vaihtoa.
@@ -53,3 +53,6 @@ Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
 
 Kopioidaan versionvaihdon aikaan nextiltä tuotantoon seuraavat tiedot:
 * järjestelmäasetukset
+* kuittipohjat
+* asiakasrajoitukset ylläpidosta?
+* asiakasmääreet ylläpidosta?
