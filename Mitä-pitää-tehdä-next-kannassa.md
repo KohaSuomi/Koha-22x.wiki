@@ -20,7 +20,10 @@ Käy sallimassa kaksivaiheinen kirjautuminen järjestelmäasetuksessa TwoFactorA
 
 ## Päivitettävät vanhat järjestelmäasetukset
 
-Asiakastietoihin on tullut uusia kenttiä kuten middle name ja pronouns. Piilota uudet kentät tarvittaessa BorrowerUnwantedFields-järjestelmäasetuksessa.
+* Asiakastietoihin on tullut uusia kenttiä kuten middle name ja pronouns. Piilota uudet kentät tarvittaessa BorrowerUnwantedFields-järjestelmäasetuksessa.
+
+* Uudessa versiossa tehdään automaattisesti uusi haku hipsujen kanssa, jos ei tule hakutuloksia. Tämän ajateltiin auttavan esim. kauttaviivan sisältävien hakujen tekemisessä ja se auttaakin, jos QueryRegexEscapeOptions-asetuksessa on "Unescape escaped". Huomioitava, että asetuksen muutos hankaloittaa regex-hakujen tekoa tiedonhaussa, mutta niitä tehtäneen vähemmän kuin mitä ongelmia aiheutuu, jos asetusta ei muuteta.
+  * [Liittyy tikettiin 33](https://github.com/KohaSuomi/Koha-22x/issues/33)
 
 ## Kuitit ja tulosteet
 
@@ -57,3 +60,4 @@ Aika | Muutos
 7.3.2023 klo 15.39 | Lisätty Päivitettävät vanhat järjestelmäasetukset -otsikko.
 21.3.2023 klo 8.59 | Lisätty ohjeita varaustunnusmuutosta varten
 21.3.2023 | Lisätty Näytä asiakkaan suppeissa tiedoissa varautunnus-osioon
+23.3.2023 klo 10.47 | Lisätty QueryRegexEscapeOptions päivitettäviin järjestelmäasetuksiin.
