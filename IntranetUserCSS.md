@@ -267,6 +267,12 @@ body#pat_member #searchfieldstype_filter option[value='address'] { display:none;
 /* Varausten keskeytyksen korostus punaikseksi tietueen varaukset-sivulla */ 
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
 
+/* Kausijulkaisut */
+
+/* Tasaa kausijulkaisujen vastaanotossa nidetiedot keskemmälle ruutua. */
+body#ser_serials-edit.ser fieldset.rows ol li {display:block;}
+body#ser_serials-edit.ser fieldset.rows ol li label {float: left; font-weight: 700; margin-right: 1rem; text-align: right;}
+
 /* Muut */
 
 /* OpenDocumentin piilotus raporteista */ /* Toimii 16.5.2022 MLI */
@@ -279,3 +285,4 @@ Aika | Muutos
 --- | ---
 3.3.2023 klo 12.18 | Lisätty rimpsut, joilla saa piilon Tarkista edelliset lainat -kohta asiakastietojen muokkauksessa ja tiedot-sivulla.
 20.3.2023 klo 13.03 | Lisätty Asiakastiedot-osioon kaksi rimpsua, joilla saa piilotettua noutomuistutuksen
+22.3.2023 klo 8.54 | Lisätty Kausijulkaisut-osio ja sinne vastaanotossa kenttien tasausrimpsu. Liittyy [tikettiin 134](https://github.com/KohaSuomi/Koha-22x/issues/134).
