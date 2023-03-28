@@ -53,6 +53,7 @@ Lista uusista järjestelmäasetuksista
 * ApplyFrameworkDefaults
   * Asetuksella määritetään, milloin käytetään luettelointipohjan oletusarvoja.
   * Suositus: testattava vielä
+  * Kuvailuryhmä miettii tähän vaihtoehdot
 * AuthorityXSLTOpacResultsDisplay
   * Suositus: ei tarpeellinen
 * AutoLinkBiblios
@@ -105,7 +106,7 @@ Lista uusista järjestelmäasetuksista
 * NotifyPasswordChange
   * Suositus: Kimpan päätöksen mukaan. Huom! Jos laitetaan päälle, tarkista [PASSWORD_CHANGE](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet#password_change)-viestipohjan sisältö.
 * OPACAllowUserToChangeBranch
-  * Suositus: Valitse ainakin keskeytetyt. Tätä pitää testata vielä testi-Finnassa.
+  * Suositus: Finna ei noudata tätä. Ei merkitystä valinnoilla.
 * OPACAuthorIdentifiers
   * Kohan OPACiin vaikuttava asetus, ei merkitystä.
 * OverdueNoticeFrom
@@ -130,3 +131,9 @@ Lista uusista järjestelmäasetuksista
   * Suositus: generoidaan tietuenumerona. Tällä asetuksella korvataan Koha-Suomen liitännäinen, jolla asetettiin 001:een tietueen biblionumber. Pakollinen.
 * suggestionPatronCategoryExceptions
   * Suositus: Ei merkitystä, tämä on Kohan OPACiin vaikuttava asetus.
+
+Päivitysloki
+
+Pvm | Muutos
+--- | ---
+28.3.2023 klo 8.37 | OPACAllowUserToChangeBranch ja ApplyFrameworkDefaults
