@@ -233,27 +233,27 @@ $(document).ready(function() {
 
 /// ALKU ///
 
-// Varaustunnuksen automaattinen generointi/anonymisointi unix-aikaleimasta. - Adapted from Koha-suomi patch for KD-1452 (commit 1c71b272885d9c510630 from https://github.com/KohaSuomi/Koha/ branch master)
-// Tämä generoi vielä othernames-kenttään //
+// Varaustunnuksen automaattinen generointi/anonymisointi - Adapted from Koha-suomi patch for KD-1452 (commit 1c71b272885d9c510630 from https://github.com/KohaSuomi/Koha/ branch master)
+// Tämä generoi patron_attr_2-kenttään. Tarkista oikea attribuutti asiakkaan muokkaussivulta selaimen Tarkista-toiminnolla. Jos attribuutin arvo muuttuu, pitää se muuttaa jokaiseen kohtaan, jossa se mainitaan. //
 
 $(document).ready(function(){
     if (window.location.pathname == '/cgi-bin/koha/members/memberentry.pl' && window.location.search.includes("?op=add&") || window.location.search.includes("?op=duplicate&")) {
       var unixepoch = Math.round( (new Date()).getTime() / 10 ).toString();
       var epochdashed = unixepoch.replace( /(....)/g, '$1-').replace(/-$/,'' );
-      $('input[id=othernames]').val(epochdashed);
+      $('textarea#patron_attr_2').val(epochdashed);
 
-      $("#othernames").focus(function() {
+      $("#patron_attr_2").focus(function() {
         unixepoch = Math.round( (new Date()).getTime() / 10 ).toString();
         epochdashed = unixepoch.replace( /(....)/g, '$1-').replace(/-$/,'' );
-        $('input[id=othernames]').val(epochdashed);
+        $('textarea#patron_attr_2').val(epochdashed);
       });
     }
 
       if (window.location.pathname == '/cgi-bin/koha/members/memberentry.pl' && window.location.search.includes("?op=modify")) {
-      $("#othernames").focus(function() {
+      $("#patron_attr_2").focus(function() {
         unixepoch = Math.round( (new Date()).getTime() / 10 ).toString();
         epochdashed = unixepoch.replace( /(....)/g, '$1-').replace(/-$/,'' );
-        $('input[id=othernames]').val(epochdashed);
+        $('textarea#patron_attr_2').val(epochdashed);
       });
     }
 });
@@ -380,6 +380,7 @@ Aika | Muutos
 2.3.2023 klo 12.45 | Finna-nappi tietueen perustiedot-näytölle valikkoriville
 13.3.2023 klo 13.21 | Indeksointityöryhmän päättämät lisäykset -kohta päivitetty Osakohde/Emokohde-rimpsulla.
 22.3.2023 klo 9.40 | Vaihdettu Niteiden lisäys tarratulostusjonoon -osio korjattuun versioon.
+30.3.2023 klo 9.45 | Vaihdettu Varaustunnuksen generointi -rimpsuun versio, joka generoi asiakasmääreeseen
 
 ## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
 
