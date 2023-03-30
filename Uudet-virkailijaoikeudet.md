@@ -19,3 +19,13 @@ edit_public_lists | Niille, joiden pitää muokata julkisia listoja. Ei kovin ta
 Palautuspyynnöt | Tarve
 --- | ---
 manage_recalls | Ei tarvetta. Liittyy Recalleihin eli "korkean prioriteetin varauksiin".
+
+
+Hallinnoida asiakkaan maksuja | Tarve
+--- | ---
+manual_invoice | Tarvitaan niille uusille käyttäjille, joiden on tarve lisätä asiakkaille manuaalisesti maksuja. Konvertoiduille käyttäjille tullut kaikki osion oikeudet.
+
+Päivitysloki
+Aika | Muutos
+--- | ---
+30.3.2023 klo 14.10 | Lisätty manual_invoice -käyttäjäoikeus.
