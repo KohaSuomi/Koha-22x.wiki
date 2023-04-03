@@ -124,7 +124,8 @@ Lista uusista järjestelmäasetuksista
 * SearchWithISSNVariations
   * Suositus: hae
 * UseLocationAsAQInSIP
-  * Testatava vielä
+  * Testattu Vaskissa: kumpikin vaihtoehto toimii
+  * Suositus: homebranch
 * UseOCLCEncodingLevels
   * Suositus: Älä näytä. Suomessa ei ole käytössä tuollaisia OCLC-tasoja.
 * autoControlNumber
@@ -137,3 +138,4 @@ Päivitysloki
 Pvm | Muutos
 --- | ---
 28.3.2023 klo 8.37 | OPACAllowUserToChangeBranch ja ApplyFrameworkDefaults
+3.4.2023 klo 15.34 | UseLocationAsAQInSIP, lisätty suositus
