@@ -19,20 +19,20 @@ Viestin sisältö:
 <table>
   [% IF ( Koha.Preference('LibraryName') ) %]
     <tr>
-      <th colspan='4' class='centerednames'>
+      <th colspan='3' class='centerednames'>
         <h1>[% Koha.Preference('LibraryName') | html %]</h1>
       </th>
     </tr>
   [% END %]
 
   <tr>
-    <th colspan='4' class='centerednames'>
+    <th colspan='3' class='centerednames'>
       <h2>[% Branches.GetName( borrower.branchcode ) | html %]</h2>
     </th>
   </tr>
 
   <tr>
-    <th colspan='4' class='centerednames'>
+    <th colspan='3' class='centerednames'>
       <h3>Voimassa olevat maksut</h3>
     </th>
   </tr>
@@ -41,8 +41,7 @@ Viestin sisältö:
   <tr>
     <th>Päivämäärä</th>
     <th>Maksu</th>
-    <th>Määrä</th>
-    <th>Maksamatta</th>
+    <th style="text-align:right;">Maksamatta</th>
   </tr>
   [% FOREACH debit IN borrower.account.outstanding_debits %]
   <tr>
@@ -51,19 +50,18 @@ Viestin sisältö:
       [% PROCESS account_type_description account=debit %]
       [%- IF debit.description %], [% debit.description | html %][% END %]
     </td>
-    <td class='debit'>[% debit.amount | $Price %]</td>
     <td class='debit'>[% debit.amountoutstanding | $Price %]</td>
   </tr>
   [% END %]
   [% ELSE %]
   <tr>
-    <td colspan='4'>Sinulla ei ole maksamattomia maksuja.</td>
+    <td colspan=3'>Sinulla ei ole maksamattomia maksuja.</td>
   </tr>
   [% END %]
 
     <tfoot>
     <tr>
-      <td colspan='3'>
+      <td colspan='2'>
         [% IF borrower.account.balance < 0 %]
          Creditiä yhteensä [% today | $KohaDates %]:
         [% ELSE %]
@@ -91,20 +89,20 @@ Viestin sisältö:
 <table>
   [% IF ( Koha.Preference('LibraryName') ) %]
     <tr>
-      <th colspan='4' class='centerednames'>
+      <th colspan='3' class='centerednames'>
         <h1>[% Koha.Preference('LibraryName') | html %]</h1>
       </th>
     </tr>
   [% END %]
 
   <tr>
-    <th colspan='4' class='centerednames'>
+    <th colspan='3' class='centerednames'>
       <h2>[% Branches.GetName( borrower.branchcode ) | html %]</h2>
     </th>
   </tr>
 
   <tr>
-    <th colspan='4' class='centerednames'>
+    <th colspan='3' class='centerednames'>
       <h3>Outstanding accounts</h3>
     </th>
   </tr>
@@ -113,8 +111,7 @@ Viestin sisältö:
   <tr>
     <th>Date</th>
     <th>Charge</th>
-    <th>Amount</th>
-    <th>Amount outstanding</th>
+    <th style="text-align:right;">Amount outstanding</th>
   </tr>
   [% FOREACH debit IN borrower.account.outstanding_debits %]
   <tr>
@@ -123,19 +120,18 @@ Viestin sisältö:
       [% PROCESS account_type_description account=debit %]
       [%- IF debit.description %], [% debit.description | html %][% END %]
     </td>
-    <td class='debit'>[% debit.amount | $Price %]</td>
     <td class='debit'>[% debit.amountoutstanding | $Price %]</td>
   </tr>
   [% END %]
   [% ELSE %]
   <tr>
-    <td colspan='4'>There are no outstanding debts on your account.</td>
+    <td colspan='3'>There are no outstanding debts on your account.</td>
   </tr>
   [% END %]
 
     <tfoot>
     <tr>
-      <td colspan='3'>
+      <td colspan='2'>
         [% IF borrower.account.balance < 0 %]
          Total credit as of [% today | $KohaDates %]:
         [% ELSE %]
@@ -186,7 +182,7 @@ Viestin sisältö:
   <tr>
     <th>Datum</th>
     <th>Förklaring</th>
-    <th>Obetald avgift</th>
+    <th style="text-align:right;">Obetald avgift</th>
   </tr>
   [% FOREACH debit IN borrower.account.outstanding_debits %]
   <tr>
@@ -478,3 +474,4 @@ Pvm | Muutos
 9.3.2023 klo 14.02 | Lisätty OVERDUE_FINE_DESC-kohtaan tieto viestityypistä.
 14.3.2023 klo | Lisätty PICKUP_RECALLED_ITEM, RECALL_REQUESTER_DET, RETURN_RECALLED_ITEM sekä WELCOME
 20.3.2023 klo 12.58 | Lisätty ruotsinkielinen viestipohja ACCOUNTS_SUMMARY-kohtaan.
+4.4.2023 klo 11.25 | Korjattu ACCOUNTS_SUMMARY-pohjat kolmisarakkeiseksi ja poistettu Määrä-sarake. Maksettava-sarakkeessa teksti tasattu oikealle.
