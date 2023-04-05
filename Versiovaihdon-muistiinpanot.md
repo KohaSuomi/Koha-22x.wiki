@@ -62,3 +62,4 @@ Kopioidaan versionvaihdon aikaan nextiltä tuotantoon seuraavat tiedot:
 Muistilistaa asioista, mitkä pitää muistaa tehdä versionvaihtopäivänä 16.5.2023.
 
 * käy lisäämässä _Voi olla taattava_ -valinta niille asiakastyypeille, joilla pitää olla takaaja (esim. lapsiasiakkaat ja huollettava muu kuin lapsi)
+* jos käytössä on huollettava muu kuin lapsi / holhottava -asiakastyyppi, käy vaihtamassa asiakastyypin tyypiksi _Aikuinen_.
