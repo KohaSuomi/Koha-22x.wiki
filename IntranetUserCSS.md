@@ -277,7 +277,32 @@ body#ser_serials-edit.ser fieldset.rows ol li label {float: left; font-weight: 7
 
 /* OpenDocumentin piilotus raporteista */ /* Toimii 16.5.2022 MLI */
 body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: none;}
+
+/* Kimpan logo näkyviin yläreunaan */
+/* Vaihda kuvan osoite oikeaksi, logojen osoitteet löytyvät osoitteesta https://github.com/KohaSuomi/Koha-22x/commit/c55dbc5f6b4a721361bc42529e6aa7865d31cee6 Voit myös säätää kuvan kokoa tarvittaessa. */
+/* Yläkulman logon pienennys sopimaan yläpalkin tilaan. Toimii 6.3.2023 MLI */
+#logo.navbar-brand:after {
+  background-image: url(/koha-suomi-images/vaski-images/vaski-logo-transparent-white.png);
+  background-size: 103px 30px;  
+  display: block;
+  width: 103px; 
+  height: 30px;
+  content:"";
+}
+
+/* Yläkulman Koha-logon piilotus */
+.navbar-brand > img {
+    display:none;
+}
+
+/* Musta yläpalkki leveämmäksi - tarvittaessa vain */
+.navbar {
+  height: 45px;
+}
+
 ```
+
+
 
 ### Päivitysloki
 
@@ -286,3 +311,4 @@ Aika | Muutos
 3.3.2023 klo 12.18 | Lisätty rimpsut, joilla saa piilon Tarkista edelliset lainat -kohta asiakastietojen muokkauksessa ja tiedot-sivulla.
 20.3.2023 klo 13.03 | Lisätty Asiakastiedot-osioon kaksi rimpsua, joilla saa piilotettua noutomuistutuksen
 22.3.2023 klo 8.54 | Lisätty Kausijulkaisut-osio ja sinne vastaanotossa kenttien tasausrimpsu. Liittyy [tikettiin 134](https://github.com/KohaSuomi/Koha-22x/issues/134).
+13.4.2023 klo 15.33 | Lisätty vapaaehtoisiin Kimpan logo näkyviin yläreunaan. Liittyy [tikettiin 18](https://github.com/KohaSuomi/Koha-22x/issues/18).
