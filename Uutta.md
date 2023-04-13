@@ -293,6 +293,10 @@ Ohje:
   * Voit myös korvata jonkin aiemman rajauksen, jos olet harjoitellut tekemistä aiemmin.
 * Rajauksia voi muokata jälkikäteen Ylläpito -> Haun rajaukset
 
+**Huom!** Jos haluat rajauksiin laajemmin mukaan eri tyyppisiä tietueita, niin 
+* emokohderajauksen voi tehdä myös tästä hausta: bib-level:m OR bib-level:c OR bibl-level:i OR bib-level:s
+* osakohderajauksen voi tehdä myös tästä hausta: bib-level:a OR bib-level:b OR bibl-level:d
+
 ###  StaffHighlightedWords
 
 StaffHighlightedWords-järjestelmäasetuksella määritetään korostetaanko virkailijaliittymässä haun tuloksissa haettu/haetut termit.
