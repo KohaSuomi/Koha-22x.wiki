@@ -620,6 +620,7 @@ $(document).ready(function() {
 ```
 
 ```
+/// ALKU ///
 /* Lisää huollettava monivalintanappi. Asiakastyyppien tunnisteet pitää tarkistaa ja muuttaa tarvittaessa kimpassa käytettäviin. */
 $(document).ready(function() {
   if ( !!document.getElementById("addchild") ){
@@ -650,3 +651,45 @@ $(document).ready(function() {
 /// LOPPU ///
 ```
 
+```
+/// ALKU ///
+// Varaustunnus-asiakasmääreen siirto
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    var holdidlabel = $('label[for="' + "patron_attr_2" + '"]');
+    var clearbutton = holdidlabel.next().next().next();
+    clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
+    holdidlabel.next().next().next().on('click', function(e){
+        holdidlabel.next().val('');
+    });
+    var li = holdidlabel.parent();
+    $( "#identity_lgd" ).next().append(li);
+  }
+});
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
+// Sotuavain-asiakasmääreen siirto
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    var sotuavainlabel = $('label[for="' + "patron_attr_6" + '"]');
+    var clearbutton = sotuavainlabel.next().next().next();
+    clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
+    sotuavainlabel.next().next().next().on('click', function(e){
+        sotuavainlabel.next().val('');
+    });
+    var li = sotuavainlabel.parent();
+    var ssnfield = $( '#ssnvalue' );
+    ssnfield.parent().append(li);
+  }
+});
+/// LOPPU ///
+```
+
+### Päivitysloki
+
+Aika | Muutos
+--- | ---
+20.4.2024 | Lisätty sotu-avaimen ja varaustunnisteen siirtoon rimpsut.
