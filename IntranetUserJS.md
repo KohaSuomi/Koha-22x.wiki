@@ -195,40 +195,41 @@ function addItemsToPrintQueue(e, element) {
 /// LOPPU ///
 
 /// ALKU ///
-/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus ja lisätään syntymäaika hetun perusteella dateofbirth-kenttään. Ilman tätä sotu-siiloyhteys ei toimi. Varmista, että id on oikein patron_attribute-kohdassa. ///
-
+/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus. ///
 $(document).ready(function() {
-        $("#entryform #memberentry_identity ol").before('<ol><li><label>Lisää hetu:</label><input type="text" id="ssnvalue"></input><button onclick="addSSN(event)">Tallenna</button></li></ol><hr/>');
-    });
-    function addSSN(event) {
-        event.preventDefault();
-        $.ajax({
-            url: "/api/v1/contrib/kohasuomi/ssn/add",
-            type: "POST",
-            dataType: "json",
-            contentType: "application/json; charset=utf-8",
-            data: JSON.stringify({ token: 'yS390RiiReRhd2qXBmEIkD', ssn: $("#ssnvalue").val() }),
-            success: function (result) {
-                alert(result.msg);
-                var entry = $("#ssnvalue").val().trim();
-                $('#dateofbirth').val(entry.substr(0, 2) + "." + entry.substr(2, 2) + "." + (entry.substr(6, 1) == "-" ? "19" : "20") + entry.substr(4, 2));
-                $("#patron_attr_4").val(result.ssnkey); //Tämä id on katsottava järjestelmäkohtaisesti
-            },
-            error: function (err) {
-                var message = JSON.parse(err.responseText).message;
-                if ($.isNumeric(message)) {
-                  if (window.confirm('Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.'))
-                   {
-                   window.open('/cgi-bin/koha/members/moremember.pl?borrowernumber='+message, '_blank');
-                   }
-                } else {
-                  alert(message);
+    $("#entryform #memberentry_identity ol").before('<ol><li><label>Lisää hetu:</label><input type="text" id="ssnvalue"></input><button onclick="addSSN(event)">Tallenna</button></li></ol><hr/>');
+});
+function addSSN(event) {
+    event.preventDefault();
+    $.ajax({
+        url: "/api/v1/contrib/kohasuomi/ssn/add",
+        type: "POST",
+        dataType: "json",
+        contentType: "application/json; charset=utf-8",
+        data: JSON.stringify({
+            token: 'yS390RiiReRhd2qXBmEIkD',
+            ssn: $("#ssnvalue").val()
+        }),
+        success: function(result) {
+            alert(result.msg);
+            var entry = $("#ssnvalue").val().trim();
+            var dateofbirth = ((entry.substr(6, 1) == "-" ? "19": "20") + entry.substr(4, 2) + "-" + entry.substr(2, 2) + "-" + entry.substr(0, 2));
+            var fp = document.querySelector("#dateofbirth")._flatpickr;
+            fp.setDate(dateofbirth);
+            $("#patron_attr_5").val(result.ssnkey); //Tämä id on katsottava järjestelmäkohtaisesti
+        },
+        error: function(err) {
+            var message = JSON.parse(err.responseText).message;
+            if ($.isNumeric(message)) {
+                if (window.confirm('Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.')) {
+                    [window.open](http://window.open/)('/cgi-bin/koha/members/moremember.pl?borrowernumber=' + message, '_blank');
                 }
+            } else {
+                alert(message);
             }
-        });
-    }
-
-
+        }
+    });
+}
 /// LOPPU ///
 
 /// ALKU ///
@@ -381,6 +382,7 @@ Aika | Muutos
 13.3.2023 klo 13.21 | Indeksointityöryhmän päättämät lisäykset -kohta päivitetty Osakohde/Emokohde-rimpsulla.
 22.3.2023 klo 9.40 | Vaihdettu Niteiden lisäys tarratulostusjonoon -osio korjattuun versioon.
 30.3.2023 klo 9.45 | Vaihdettu Varaustunnuksen generointi -rimpsuun versio, joka generoi asiakasmääreeseen
+21.4.2023 klo 13.40 | Vaihdettu korjattu versio sotu-siilo/syntymäaika -rimpsusta. [Liittyy tikettiin 149](https://github.com/KohaSuomi/Koha-22x/issues/149),
 
 ## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
 
