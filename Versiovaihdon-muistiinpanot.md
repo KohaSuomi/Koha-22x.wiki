@@ -62,3 +62,4 @@ Muistilistaa asioista, mitkä pitää muistaa tehdä versionvaihtopäivänä 16.
 
 * käy lisäämässä _Voi olla taattava_ -valinta niille asiakastyypeille, joilla pitää olla takaaja (esim. lapsiasiakkaat ja huollettava muu kuin lapsi)
 * jos käytössä on huollettava muu kuin lapsi / holhottava -asiakastyyppi, käy vaihtamassa asiakastyypin tyypiksi _Aikuinen_.
+* Muistetaan vaihtaa nexteissä staffClientBaseURL-asetukseen oikea virkailijaliittymän polku. Muuten kielen vaihtaminen heittää etusivulle.
