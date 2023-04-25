@@ -58,7 +58,7 @@ body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556
 
 
 /* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
-body#pat_memberentrygen.pat option[value='0'] { display:none; }
+body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
 
 /* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
 body#pat_borraccount button.discount-action { display: none; }
@@ -207,6 +207,7 @@ Aika | Muutos
 7.3.2023 klo 13.37 | Lisätty Varaukset-osioon Piilota varauksen teko -sivulta asiakashaun tulostaulukko. Liittyy [tikettiin 117](https://github.com/KohaSuomi/Koha-22x/issues/117).
 9.3.2023 klo 15.07 | Lisätty Yleiset-osioon _Korjataan päivämääräkenttien leveys sopivaksi_. Liittyy [tikettiin 111](https://github.com/KohaSuomi/Koha-22x/issues/111) ja [tikettiin 119](https://github.com/KohaSuomi/Koha-22x/issues/119).
 25.4.2023 klo 12.39 | Lisätty Varaukset-osioon rimpsu, jolla saa säädettyä, minkä levyiseltä näytöltä piilotetaan sivutusnumerointi.
+25.4.2023 klo 12.54 | Päivitetty Piilota ennakkoilmoituksen valinnasta 0 päivän keston -rimpsu, koska se piilottii asiakkaan muokkauksessa/lisäyksessä kalentereista tammikuun, jolla oli myös 0-arvo. Liittyy [tikettiin 168](https://github.com/KohaSuomi/Koha-22x/issues/168).
 
 
 ## Vapaaehtoiset
