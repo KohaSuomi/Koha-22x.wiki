@@ -463,6 +463,61 @@ Best regards
 
 Vaara Libraries
 ```
+
+## ISSUESLIP
+
+Asiakkaan kaikki lainat kuitille, myöhässä olevat omana osionaan. Tässä ei toimi enää vanha uusinnat-tägi vaan se pitää korvata /<<issues.renewals_count>> -tägillä.
+
+Viestin aihe: Kaikki lainat kuitille
+HTML: kyllä
+```
+[% USE Price %]
+
+<style type="text/css">
+  h1 { font-family: arial; font-size: 20pt; }
+  h2 { font-family: arial; font-size: 14pt; }
+  h3 { font-family: arial; font-size: 18pt; }
+  h4 { font-family: arial; font-size: 14pt; }
+  p { font-family: arial; font-size: 10pt; }
+</style>
+
+<h3><<branches.branchname>><br />
+<<today>></h3><br />
+
+<h3>Kaikki lainassa olevat</h3>
+<checkedout>
+<p><<biblio.title>> <<items.enumchron>> / <<biblio.author>> <br />
+Nidetunnus: <<items.barcode>><br />
+Eräpäivä: <<issues.date_due | dateonly >><br />
+Uusittu: <<issues.renewals_count>> / 7 kertaa
+</p>
+</checkedout>
+<p>Yhteensä lainoja: [% checkouts.count %] 
+
+<br/>
+<h4>Myöhässä olevat</h4>
+<overdue>
+<p>
+<<biblio.title>> / <<biblio.author>>  <br />
+Nidetunnus: <<items.barcode>><br />
+Eräpäivä: <<issues.date_due | dateonly >> <br />
+Uusintakerrat: <<issues.renewals_count>>
+</p>
+</overdue>
+<p>Yhteensä myöhässä: [% overdues.count %]
+<br />
+<p>Maksut:
+[% SET balance = borrower.account.balance %]
+[% balance | $Price %] €
+<br>
+<br>
+<br>
+<br>Lainat voi uusia puhelimitse p. <<branches.branchphone>>
+<br>tai verkkokirjastossa: https://vaara.finna.fi
+<br>Tutustu myös e-aineistoihimme!
+<br /></p>
+```
+
 #### Päivitysloki
 
 Pvm | Muutos
@@ -475,3 +530,4 @@ Pvm | Muutos
 14.3.2023 klo | Lisätty PICKUP_RECALLED_ITEM, RECALL_REQUESTER_DET, RETURN_RECALLED_ITEM sekä WELCOME
 20.3.2023 klo 12.58 | Lisätty ruotsinkielinen viestipohja ACCOUNTS_SUMMARY-kohtaan.
 4.4.2023 klo 11.25 | Korjattu ACCOUNTS_SUMMARY-pohjat kolmisarakkeiseksi ja poistettu Määrä-sarake. Maksettava-sarakkeessa teksti tasattu oikealle.
+25.4.2023 klo 10.50 | Lisätty ISSUESLIP-pohja
