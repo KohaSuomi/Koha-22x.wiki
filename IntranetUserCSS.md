@@ -175,6 +175,17 @@ body#circ_request.catalog div#table_borrowers_wrapper.dataTables_wrapper.no-foot
 body#circ_request.catalog label[for="always_show_holds"] { display:none; }
 body#circ_request.catalog input#always_show_holds { display:none; }
 
+/* Säädetään sitä, kuinka leveä näytön pitää olla, että taulukoista piilotetaan siirtyminen sivulta toiselle sivunumeroiden perusteella esim. varaustenteko-sivulla. Eli piilotetaan numerolinkit. */
+@media only screen and (min-width: 1000px) {
+    .dataTables_wrapper
+        .dataTables_paginate
+            span
+                .paginate_button,
+                .ellipsis {
+                    display: inline-block;
+                }
+}
+
 /* Yleisiä */
 
 /* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
@@ -195,6 +206,7 @@ Aika | Muutos
 7.3.2023 klo 13.11 | Lisätty Varaukset-osioon Piilota "Näytä aina varaukset" -täppä. Liittyy [tikettiin 109](https://github.com/KohaSuomi/Koha-22x/issues/109).
 7.3.2023 klo 13.37 | Lisätty Varaukset-osioon Piilota varauksen teko -sivulta asiakashaun tulostaulukko. Liittyy [tikettiin 117](https://github.com/KohaSuomi/Koha-22x/issues/117).
 9.3.2023 klo 15.07 | Lisätty Yleiset-osioon _Korjataan päivämääräkenttien leveys sopivaksi_. Liittyy [tikettiin 111](https://github.com/KohaSuomi/Koha-22x/issues/111) ja [tikettiin 119](https://github.com/KohaSuomi/Koha-22x/issues/119).
+25.4.2023 klo 12.39 | Lisätty Varaukset-osioon rimpsu, jolla saa säädettyä, minkä levyiseltä näytöltä piilotetaan sivutusnumerointi.
 
 
 ## Vapaaehtoiset
