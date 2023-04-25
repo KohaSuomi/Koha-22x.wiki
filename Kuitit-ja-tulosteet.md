@@ -468,9 +468,9 @@ Vaara Libraries
 
 Asiakkaan kaikki lainat kuitille, myöhässä olevat omana osionaan. Tässä ei toimi enää vanha uusinnat-tägi vaan se pitää korvata <<issues.renewals_count>> -tägillä.
 
-Viestityyppi: Sähköposti
-HTML-viesti: kyllä
-Viestin aihe: Kaikki lainat kuitille
+Viestityyppi: Sähköposti<br />
+HTML-viesti: kyllä<br />
+Viestin aihe: Kaikki lainat kuitille<br />
 ```
 [% USE Price %]
 
