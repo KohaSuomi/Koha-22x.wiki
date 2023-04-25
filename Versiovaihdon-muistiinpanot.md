@@ -54,8 +54,7 @@ Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
 Kopioidaan versionvaihdon aikaan nextiltä tuotantoon seuraavat tiedot:
 * järjestelmäasetukset
 * kuittipohjat
-* asiakasrajoitukset ylläpidosta?
-* asiakasmääreet ylläpidosta?
+* asiakasmääreet
 
 # Pääkäyttäjien muistilista
 
