@@ -181,6 +181,9 @@ body#circ_request.catalog input#always_show_holds { display:none; }
         .dataTables_paginate
             span
                 .paginate_button,
+    .dataTables_wrapper
+        .dataTables_paginate
+            span
                 .ellipsis {
                     display: inline-block;
                 }
@@ -208,7 +211,7 @@ Aika | Muutos
 9.3.2023 klo 15.07 | Lisätty Yleiset-osioon _Korjataan päivämääräkenttien leveys sopivaksi_. Liittyy [tikettiin 111](https://github.com/KohaSuomi/Koha-22x/issues/111) ja [tikettiin 119](https://github.com/KohaSuomi/Koha-22x/issues/119).
 25.4.2023 klo 12.39 | Lisätty Varaukset-osioon rimpsu, jolla saa säädettyä, minkä levyiseltä näytöltä piilotetaan sivutusnumerointi.
 25.4.2023 klo 12.54 | Päivitetty Piilota ennakkoilmoituksen valinnasta 0 päivän keston -rimpsu, koska se piilottii asiakkaan muokkauksessa/lisäyksessä kalentereista tammikuun, jolla oli myös 0-arvo. Liittyy [tikettiin 168](https://github.com/KohaSuomi/Koha-22x/issues/168).
-
+25.4.2023 klo 13.03 | Korjattu klo 12.39 lisättyä näytönsäätörimpsua.
 
 ## Vapaaehtoiset
 
