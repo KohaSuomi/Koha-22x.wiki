@@ -466,7 +466,7 @@ Vaara Libraries
 
 ## ISSUESLIP
 
-Asiakkaan kaikki lainat kuitille, myöhässä olevat omana osionaan. Tässä ei toimi enää vanha uusinnat-tägi vaan se pitää korvata /<<issues.renewals_count>> -tägillä.
+Asiakkaan kaikki lainat kuitille, myöhässä olevat omana osionaan. Tässä ei toimi enää vanha uusinnat-tägi vaan se pitää korvata <<issues.renewals_count>> -tägillä.
 
 Viestityyppi: Sähköposti
 HTML-viesti: kyllä
