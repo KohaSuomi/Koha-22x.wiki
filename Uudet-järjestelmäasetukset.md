@@ -20,7 +20,8 @@ Lista uusista järjestelmäasetuksista
 * GenerateAuthorityField670
   * Suositus: Ei tarvittane tähän mitään, koska auktoriteettitietueita käytetään tosi vähäisesti
 * OPACMandatoryHoldDates
-  * Testattava, vaikuttaako Finnaan.
+  * Ei vaikutusta Finnaan
+  * Suositus: Ei varauspvm:ää
 * OPACSuggestionAutoFill
   * Suositus: Disable, käyttää Googlen palvelua, jota ei ole meillä käytössä.
 * OpacAdvancedSearchTypes
@@ -52,12 +53,13 @@ Lista uusista järjestelmäasetuksista
 
 * ApplyFrameworkDefaults
   * Asetuksella määritetään, milloin käytetään luettelointipohjan oletusarvoja.
-  * Suositus: testattava vielä
-  * Kuvailuryhmä miettii tähän vaihtoehdot
+  * Kuvailuryhmän päätös: ”uutta tietuetta kuvailtaessa” (when cataloguing new records)
 * AuthorityXSLTOpacResultsDisplay
   * Suositus: ei tarpeellinen
 * AutoLinkBiblios
   * Suositus: testattava
+  * This system preference determines whether or not Koha will attempt to link terms in authority controlled field to existing authority records upon saving a new bibliographic record. If set to «Do», Koha will search in the thesaurus to find a matching authority record. If it finds one, it will link it. If it finds more than one, LinkerModule will determine which one is linked.
+  * Tarpeellinen ehkä Tätissä?
 * AutomaticWrongTransfer
   * Tällaista ei taida olla olemassa, koska tästä ei löydy mistään muualta mainintaa kuin release noteseista.
   * Kuuluisikohan olla AutomaticConfirmTransfer, jossa valitaan, vahvistetaanko kuljetus automaattisesti, jos kuljetuspoppari "ohitetaan".
@@ -139,3 +141,4 @@ Pvm | Muutos
 --- | ---
 28.3.2023 klo 8.37 | OPACAllowUserToChangeBranch ja ApplyFrameworkDefaults
 3.4.2023 klo 15.34 | UseLocationAsAQInSIP, lisätty suositus
+26.4.2023 klo 9.48 |  Suositukset: OPACMandatoryHoldDates ja ApplyFrameworkDefaults. Lisätietoja AutoLinkBiblios.
