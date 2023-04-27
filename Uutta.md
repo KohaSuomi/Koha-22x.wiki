@@ -176,6 +176,16 @@ Kun tekee varausta, näytetään varauksenteko-sivulla nyt nimekkeen lisäksi my
 
 Tällä hetkellä kun lähetetään varausmuistutuksia, lähetetään viesti joka päivä, jos muistutus halutaan lähettää esim. 3 päivää ennen viimeistä noutopäivää. Jatkossa voidaan määrittää, että ilmoitus lähetetään vain sinä päivänä, mitä on määritetty. Eli viesti lähtee kerran esim. 3 päivää ennen viimeistä noutopäivää.
 
+### Oletussäännöt noudettavissa olevien varausten peruutukselle
+
+Laina- ja maksusäännöissä on uusi osio _Oletussäännöt noudettavissa olevien varausten peruutukselle_, jolla voi määrittää asiakastyyppikohtaisesti, voiko asiakas peruttaa noudettavissa olevan varauksen.
+
+![kuva](https://user-images.githubusercontent.com/33121325/234830479-304ab3ec-708f-41f7-b709-ddfaa15270a5.png)
+
+Finna ei tue tätä ominaisuutta, joten se ei toimi meidän kokoonpanossa.
+
+Lisätty: 27.4.2023
+
 ## Lainaus ja palautus
 
 ### Item bundles
@@ -448,3 +458,8 @@ Niteen automaattiseen muokkaukseen iän mukaan on lisätty mahdollisuus määrit
 Jos AllowRenewalIfOtherItemsAvailable -järjestelmäasetus on päällä, voi asiakas uusia varatun tietueen lainan, jos tietueessa on muita niteitä, jotka voi täyttää varauksen. Tämä asetus on kuitenkin aiheuttanut saatavuuslaskentaan suorituskykyongelmia ja se on jouduttu ottamaan pois päältä. Nyt sen toimivuutta on parannettu, joten tätä ehkä kannattaisi testata uudessa versiossa.
 
 
+## Päivitysloki
+
+Pvm | Muutos
+--- | ---
+27.4.2023 klo 13.08 | Lisätty Varaukset-osioon Oletussäännöt noudettavissa olevien varausten peruutukselle
