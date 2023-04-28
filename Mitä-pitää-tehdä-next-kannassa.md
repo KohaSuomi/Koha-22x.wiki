@@ -49,7 +49,7 @@ Mene Työkalut -> Ilmoitukset ja kuitit ja muokkaa pohjiin HOLD ja HOLD_SLIP (se
 
 ### Varaustunnuksen generointi
 
-Vaihda IntranetUserJS:ään uusi versio varaustunnuksen generoinnista. Rimpsu tulossa...
+Vaihda [IntranetUserJS:ään](https://github.com/KohaSuomi/Koha-22x/wiki/IntranetUserJS) uusi versio varaustunnuksen generoinnista. Löytyy vahvasti suositelluista.
 
 ### Other names -kentästä pois pakollisuus 
 
@@ -64,3 +64,4 @@ Aika | Muutos
 21.3.2023 | Lisätty Näytä asiakkaan suppeissa tiedoissa varautunnus-osioon
 23.3.2023 klo 10.47 | Lisätty QueryRegexEscapeOptions päivitettäviin järjestelmäasetuksiin.
 23.3.2023 klo 15.23 | Vanhoihin päivitettäviin järjestelmäasetuksiin lisätty DefaultPatronSearchFields.
+28.4.2023 klo 15.02 | Lisätty Varaustunnuksen generointi -kohtaan linkki IntranetUserJS-wikiin, josta löytyy uusi versio generointirimpsusta.
