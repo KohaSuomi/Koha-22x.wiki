@@ -1,8 +1,8 @@
 # Työjärjestys (alustava)
-* Kopiodaan uuden version repo, Koha-22x
 * Vaihdetaan vanhan version hakemiston nimi -> Koha-old (tms.)
-* Vaihdetaan Koha-22x -> Koha (näin oletettavasti vältytään asetusten polkujen uudelleen nimeämiseltä)
-* Asennetaan ja päivitetään moodulit 
+* Kloonataan GitHubista uusi repo -> git clone https://github.com/KohaSuomi/Koha-22x.git Koha
+  * Kaiken järjen mukaan Koha-22x repon kloonaamisella Kohana vältytään mm. koha-confin polkujen uudelleennimeämiseltä
+* Asennetaan ja päivitetään moduulit 
   * Cryptit eivät asennu cpanmilla, käytä apt-install 
   * API:n moduulit myös käsin, koska vaativat tietyt versiot, kts. [täältä](https://wiki.koha-community.org/wiki/REST_API_Debug) 
 * Päivitetään tietokanta
@@ -15,19 +15,26 @@
 
 Tehdään seuraavat muutokset:
 
-* usercode sarakkeen tiputus statistics-taulusta
-
 ## Ajot
 
 * [othernames-kentästä varaustunnus HOLDID-asiakasmääreeseen](https://github.com/KohaSuomi/Koha-22x/issues/36)
+* [päivitetään kaikkien asiakkaiden kieliasetus fi-FI -> default](https://github.com/KohaSuomi/Koha-22x/issues/151)
 
-## Tiputetaan seuraavat taulut:
+## Tiputetaan seuraavat taulut (kantojen päivityksen yhteydessä):
 
 * okm_statistics
 * okm_statistics_logs
 * biblio_data_elements
+* holdings
+* holdings_metadata
 
-## Huomioitavaa:
+## Tiputetaan seuraavat sarakkeet (kantojen päivityksen yhteydessä):
+
+* statistics.usercode
+* biblioitems.datereceived
+* deletedbiblioitems.datereceived 
+
+## Huomioitavaa tietokannoissa:
 
 * Bug 31086: Reserves.branchcode ei voi olla enää NULL. Päivitys ajaa näille varauksille ensimmäisen löytämänsä kirjaston. Tarkistetaan ennen vaihtoa, ettei kimpoista löydy tällaisiä varauksia.
 * Bug 30483: issues.borrowernumber ja issues.itemnumber ei voi olla enää NULL. Jos tällaisiä löytyy, ajo kaatuu. Tarkistetaan/korjataan kimpoista ennen vaihtoa.
