@@ -43,6 +43,14 @@ Tehdään seuraavat muutokset:
 * biblioitems.datereceived
 * deletedbiblioitems.datereceived 
 
+## Tehdään seuraavat muutokset (kantojen päivityksen yhteydessä):
+
+* aqorders.replacementprice AFTER aqorders.rrp
+* course_items.holdingbranch_storage AFTER course_items.holdingbranch_enabled
+* need_merge_authorities.done AFTER need_merge_authorities.timestamp
+* accountlines ADD KEY manager_id
+* borrowers DROP KEY othernames_3
+
 ## Huomioitavaa tietokannoissa:
 
 * Bug 31086: Reserves.branchcode ei voi olla enää NULL. Päivitys ajaa näille varauksille ensimmäisen löytämänsä kirjaston. Tarkistetaan ennen vaihtoa, ettei kimpoista löydy tällaisiä varauksia.
