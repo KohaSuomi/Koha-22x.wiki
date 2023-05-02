@@ -131,7 +131,7 @@ Lista uusista järjestelmäasetuksista
 * UseOCLCEncodingLevels
   * Suositus: Älä näytä. Suomessa ei ole käytössä tuollaisia OCLC-tasoja.
 * autoControlNumber
-  * Suositus: generoidaan tietuenumerona. Tällä asetuksella korvataan Koha-Suomen liitännäinen, jolla asetettiin 001:een tietueen biblionumber. Pakollinen.
+  * Suositus: ei generoida tietuenumerona. Pakollinen. **HUOM!** Suositus muuttunut [tiketissä 171](https://github.com/KohaSuomi/Koha-22x/issues/171) huomatun ongelman vuoksi.
 * suggestionPatronCategoryExceptions
   * Suositus: Ei merkitystä, tämä on Kohan OPACiin vaikuttava asetus.
 
@@ -142,3 +142,4 @@ Pvm | Muutos
 28.3.2023 klo 8.37 | OPACAllowUserToChangeBranch ja ApplyFrameworkDefaults
 3.4.2023 klo 15.34 | UseLocationAsAQInSIP, lisätty suositus
 26.4.2023 klo 9.48 |  Suositukset: OPACMandatoryHoldDates ja ApplyFrameworkDefaults. Lisätietoja AutoLinkBiblios.
+2.5.2023 klo 13.26 | autoControlNumber-asetuksen suositus muuttunut
