@@ -3,7 +3,7 @@
 
 ## 1. Käy läpi järjestelmäasetukset
 
-Käy läpi kaikki uudet järjestelmäasetukset. Voit käyttää apuna [Uudet järjestelmäasetukset](https://github.com/KohaSuomi/Koha-22x/wiki/Uudet-j%C3%A4rjestelm%C3%A4asetukset) -wikiä.
+Pääkäyttäjät: Käy läpi kaikki uudet järjestelmäasetukset. Voit käyttää apuna [Uudet järjestelmäasetukset](https://github.com/KohaSuomi/Koha-22x/wiki/Uudet-j%C3%A4rjestelm%C3%A4asetukset) -wikiä.
 
 ## 2. Testaa yhteisön ominaisuudet
 
@@ -52,7 +52,8 @@ Tarkista, että:
    
 Tarkista, että: 
 
-* asiakastiedoissa asiakkailla on sotuavain kentässä ”Sotuavain” 
+* asiakastiedoissa asiakkailla on sotuavain kentässä ”Sotuavain”
+* henkilötunnuksen lisääminen sotusiilon toimii
 
 ### Aineiston käyttö
    
@@ -80,6 +81,7 @@ Tarkista, että:
 * kuitit tulostuvat ja sisältö on oikein 
 * asiakkaille lähtee tekstiviestit, sähköpostit, e-kirjeet ja sisältö on oikein 
 * toimiiko lainan pikakuitintulostus (ALT+P)
+* toimiiko muut pikanäppäimet, esim. jos napissa lukee OK (Y), niin Alt+Shift+y kuittaa kyseisen toiminnon.
 
 ### Maksut ja laskutus 
     
@@ -107,8 +109,8 @@ Tarkista mm., että
 * tietoa voi hakea kaikilla tarjolla olevilla vaihtoehdoilla 
 * onko näkyvillä vähintään saman verran tietoja kuin edellisessä tuotantoversiossa 
 * haun pystyy rajaamaan pelkästään emoihin tai osakohteisiin
-* fasetit toimii 
-* kori- ja listatoiminnot toimii
+* fasetit toimivat
+* kori- ja listatoiminnot toimivat
 
 ### Hankinta 
    
@@ -120,7 +122,7 @@ Tarkista mm., että
 * laskuja voi luoda, muokata ja poistaa 
 * hankintaehdotuksia pystyy käsittelemään ja tekemään 
 * toimittajia ja sopimuksia pystyy luomaan, muokkaamaan ja poistamaan 
-* tarrojen tulostus 
+* niteiden vienti tulostuslistalle ja tarrojen tulostus toimii
      
 
 ### Kausijulkaisut 
@@ -162,15 +164,10 @@ Tarkista mm., että
 
 ### Ylläpito 
 
-Tarkista mm., että
+Pääkäyttäjät ja kehittäjät. Tarkista mm., että
 
 * taustajärjestelmät ja cron-ajot kunnossa (maksut muodostuu, tilaukset siirtyy, varaukset raukeaa, noutamattoman varauksen maksu…) 
 * viestien lähetys toimii 
 * toimiiko raportit 
 * eräpäiväkalenteri
 * viestipohjat
- 
-
-## 3. Testaa Koha-Suomi-ominaisuudet
-
-Koha-Suomen omat ominaisuudet siirretään ominaisuus kerrallaan uuteen versioon ja ne pitää testata aina siirron jälkeen, että ne toimivat kuten pitää. Valmistuvista ominaisuuksista tiedotetaan tässä repositoriossa ja Matrixissa.
