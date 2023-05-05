@@ -6,6 +6,8 @@ Käy lisäämässä [IntranetUserCSS:ään](https://github.com/KohaSuomi/Koha-22
 
 Vapaaehtoiset on sellaisia, jotka eivät ole yhdessä sovittujen käytäntöjen mukaisia (tai niistä ei ole sovittu  mitään) tai toiminnallisuus ei ole kaikilla käytössä, esim. Ceepos-kassa.
 
+Jos olette tehneet esim. taustavärimuutoksia IntranetUserCSS:ään, kannattaa ne ottaa pois ennen versionvaihtoa, jotta muutokset eivät kopioidu tuotantoon.
+
 ## Räätälöidyt rajaukset
 
 Käy lisäämässä räätälöityihin rajauksiin Emokohde ja Osakohde. [Ohje rajausten tekemiseen](https://github.com/KohaSuomi/Koha-22x/wiki/Uutta#savedsearchfilters-eli-r%C3%A4%C3%A4t%C3%A4l%C3%B6idyt-rajaukset).
@@ -65,3 +67,4 @@ Aika | Muutos
 23.3.2023 klo 10.47 | Lisätty QueryRegexEscapeOptions päivitettäviin järjestelmäasetuksiin.
 23.3.2023 klo 15.23 | Vanhoihin päivitettäviin järjestelmäasetuksiin lisätty DefaultPatronSearchFields.
 28.4.2023 klo 15.02 | Lisätty Varaustunnuksen generointi -kohtaan linkki IntranetUserJS-wikiin, josta löytyy uusi versio generointirimpsusta.
+5.5.2023 klo 11.25 | Lisätty IntranetUserCSS-kohtaan hoksautus poistaa taustaväri yms. muutokset ennen versionvaihtoa.
