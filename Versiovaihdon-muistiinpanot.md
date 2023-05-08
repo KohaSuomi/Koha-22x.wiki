@@ -19,6 +19,7 @@
 * Päivitetään tietokanta
 * Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
   * jos ei, luodaan avain `htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/'` ja lisätään konfiin <bcrypt_setting>/<encryption_key>
+  * Varmistettu 8.5. ja samalla tarkistettu myös <elasticsearch_index_mappings> sijainti / KK
 
 # Testikantojen luonti
 
