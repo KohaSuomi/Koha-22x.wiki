@@ -10,7 +10,6 @@
 * Päivitetään tietokanta
 * Varmistetaan, että konfissa on asetus <bcrypt_setting>
   * jos ei, luodaan avain `htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/'` ja lisätään konfiin <bcrypt_setting>
-  * Varmistettu 8.5. ja samalla tarkistettu myös elasticsearch_index_mappings -sijainti
 
 # Vaihtoehtoinen työjärjestys
 * Pysäytetään prod-roolissa olevat kontit
