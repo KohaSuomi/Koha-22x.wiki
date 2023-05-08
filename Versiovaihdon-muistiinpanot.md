@@ -1,3 +1,5 @@
+* käytetään vaihtoehtoista työjärjestystä
+
 # Työjärjestys (alustava)
 * Vaihdetaan vanhan version hakemiston nimi -> Koha-old (tms.)
 * Kloonataan GitHubista uusi repo -> git clone https://github.com/KohaSuomi/Koha-22x.git Koha
@@ -15,8 +17,8 @@
 * Kopioidaan koha-next rootfs uudeksi koha-prod:iksi
 * Nostetaan prod-kontit
 * Päivitetään tietokanta
-* Varmistetaan, että konfissa on asetus <bcrypt_setting>
-  * jos ei, luodaan avain `htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/'` ja lisätään konfiin <bcrypt_setting>
+* Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
+  * jos ei, luodaan avain `htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/'` ja lisätään konfiin <bcrypt_setting>/<encryption_key>
 
 # Testikantojen luonti
 
