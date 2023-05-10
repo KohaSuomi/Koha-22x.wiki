@@ -12,6 +12,7 @@
   * jos ei, luodaan avain `htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/'` ja lisätään konfiin <bcrypt_setting>
 
 # Vaihtoehtoinen työjärjestys
+* Disabloidaan tuotannon cronit ettei ne yritä pinkoa pysytyn liian aikaisin kontin noston jälkeen
 * Pysäytetään prod-roolissa olevat kontit
 * Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.21x
 * Kopioidaan koha-next rootfs uudeksi koha-prod:iksi
