@@ -93,3 +93,4 @@ Muistilistaa asioista, mitkä pitää muistaa tehdä versionvaihtopäivänä 16.
 * jos käytössä on [IntranetUserCSS](https://github.com/KohaSuomi/Koha-22x/wiki/IntranetUserCSS)-rimpsu, jolla piilotetaan viestiasetuksista 0-vaihtoehto, käy lisäämässä asiakastyyppien oletusviestiasetuksiin Päivää etukäteen -vaihtoehtoon jokin muu arvo kuin 0.
 * jos käytössä on huollettava muu kuin lapsi / holhottava -asiakastyyppi, käy vaihtamassa asiakastyypin tyypiksi _Aikuinen_.
 * Muistetaan vaihtaa nexteissä staffClientBaseURL-asetukseen oikea virkailijaliittymän polku. Muuten kielen vaihtaminen heittää etusivulle.
+* Tee hakurajaukset. [Lisäysohje](https://github.com/KohaSuomi/Koha-22x/wiki/Uutta#savedsearchfilters-eli-r%C3%A4%C3%A4t%C3%A4l%C3%B6idyt-rajaukset) (huomioi, että ohjeeseen lisätty laajempikin vaihtoehto)
