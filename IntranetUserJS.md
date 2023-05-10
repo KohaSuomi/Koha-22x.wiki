@@ -460,12 +460,12 @@ $(document).ready(function() {
 /// ALKU ///
 
 /// Ceepos-maksu -napin lisäys ///
-/// Napin taustaväriksi ja reunaväriksi vielä keltainen? #ffc32b. document ready -rivin jälkeiseen riviin pitää muuttaa kirjastoyksiköt, joissa Ceepos-kassa on käytössä. ///
+/// Napin taustavärinä ja reunavärinä keltainen? #ffc32b ///
 
 $(document).ready(function() {
   let ceeposBranches = ['JOE_JOE'];
   if (ceeposBranches.includes($("#logged-in-info-full .logged-in-branch-code").text())) {
-    $("#payfine .action, #payindivfine .action").find("input").after('<input type="button" id="CeeposMaksu" style="margin-left:3px;"  value="Ceepos-maksu"  onclick="setCeeposPayment($(this))"/>');
+    $("#payfine .action, #payindivfine .action").find("input").after('<input type="button" id="CeeposMaksu" class="btn btn-primary" style="margin-left:3px;"  value="Ceepos-maksu"  onclick="setCeeposPayment($(this))"/>');
    if(localStorage.getItem('ceeposOffice')){
      $('#payment_type').val(localStorage.getItem('ceeposOffice'));
    }
@@ -694,4 +694,5 @@ $(document).ready(function () {
 
 Aika | Muutos
 --- | ---
-20.4.2024 | Lisätty sotu-avaimen ja varaustunnisteen siirtoon rimpsut.
+20.4.2023 | Lisätty sotu-avaimen ja varaustunnisteen siirtoon rimpsut.
+10.5.2023 | Vaihdettu Ceepos-maksu -rimpsu sellaiseksi, jossa nappi on keltainen.
