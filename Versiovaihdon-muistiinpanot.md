@@ -14,8 +14,9 @@
 # Vaihtoehtoinen työjärjestys
 * Disabloidaan tuotannon cronit ettei ne yritä pinkoa pysytyn liian aikaisin kontin noston jälkeen
 * Pysäytetään prod-roolissa olevat kontit
+* Kopioidaan koha-next rootfs uudeksi koha-prod:iksi (koha-prod-next)
 * Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.21x
-* Kopioidaan koha-next rootfs uudeksi koha-prod:iksi
+* Nimetään koha-prod-next koha-prod:iksi
 * Nostetaan prod-kontit
 * Päivitetään tietokanta
 * Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
