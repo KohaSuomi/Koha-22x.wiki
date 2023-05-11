@@ -62,6 +62,12 @@ Tehdään seuraavat muutokset:
 * Bug 30483: issues.borrowernumber ja issues.itemnumber ei voi olla enää NULL. Jos tällaisiä löytyy, ajo kaatuu. Tarkistetaan/korjataan kimpoista ennen vaihtoa.
 * Bug 30944: Branchtransfers.cancellation_reason muutos. Tässä voi kestää, pyritään pitämään huoli että taulut on siivottu ennen vaihtoa.
 
+# Cronit
+
+* pysäytetään viestiliikenne ma-iltana
+* ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi tiistaina -> lähetys sitten kun viestiliikenne taas käynnistetään
+
+
 # ElasticSearch
 
 Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
