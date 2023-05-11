@@ -63,6 +63,20 @@ Tehdään seuraavat muutokset:
 * Bug 30483: issues.borrowernumber ja issues.itemnumber ei voi olla enää NULL. Jos tällaisiä löytyy, ajo kaatuu. Tarkistetaan/korjataan kimpoista ennen vaihtoa.
 * Bug 30944: Branchtransfers.cancellation_reason muutos. Tässä voi kestää, pyritään pitämään huoli että taulut on siivottu ennen vaihtoa.
 
+## Tietokantapäivityksiin testillä kuluneet ajat:
+
+* helle-test: 8 minuuttia, 14 sekuntia
+* kirkes-test: 9 minuuttia, 10 sekuntia
+* kyyti-test: 23 minuuttia, 11 sekuntia
+* lappi-test: 10 minuuttia, 2 sekuntia
+* lumme-test: 5 minuuttia, 8 sekuntia
+* outi-test: 30 minuuttia, 16 sekuntia
+* siili-test: 1 minuuttia, 50 sekuntia
+* tati-test: 0 minuuttia, 50 sekuntia
+* vaara-test: 28 minuuttia, 9 sekuntia
+
+Vaskin data puuttuu, mutta päivitykseen meni noin 15 minuuttia.
+
 # Cronit
 
 * pysäytetään viestiliikenne ma-iltana
