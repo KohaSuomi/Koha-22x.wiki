@@ -75,7 +75,7 @@ Tehdään seuraavat muutokset:
 * tati-test: 50 sekuntia
 * vaara-test: 28 minuuttia, 9 sekuntia
 
-Vaskin data puuttuu, mutta päivitykseen meni noin 15 minuuttia.
+Vaskin data puuttuu johtuen erilaisesta päivitystavasta (tietokanta päivitettiin buildin yhteydessä), mutta päivitykseen meni noin 15 minuuttia.
 
 # Cronit
 
