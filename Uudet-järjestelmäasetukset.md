@@ -90,9 +90,9 @@ Lista uusista järjestelmäasetuksista
 * EmailPatronRegistrations
   * Suositus: Ei mihinkään, koska vaatii Kohan opacin käyttöön
 * EnableItemGroupHolds
-  * Suositus: Ota käyttöön, jotta voidaan tehdä nideryhmiin varauksia.
+  * Suositus: Älä ota vielä käyttöön, luodaan ensin automaatiot ryhmien luontiin ja niteiden vientiin ryhmiin. **Suositus muuttunut**
 * EnableItemGroups
-  * Suositus: Ota käyttöön, jotta aikakauslehdille voidaan tehdä numerokohtaisia nideryhmiä.
+  * Suositus: Älä ota vielä käyttöön, luodaan ensin automaatiot ryhmien luontiin ja niteiden vientiin ryhmiin. **Suositus muuttunut**
 * ExpireReservesAutoFill
   * Suositus: Älä täytä
 * ExpireReservesAutoFillEmail
@@ -143,3 +143,4 @@ Pvm | Muutos
 3.4.2023 klo 15.34 | UseLocationAsAQInSIP, lisätty suositus
 26.4.2023 klo 9.48 |  Suositukset: OPACMandatoryHoldDates ja ApplyFrameworkDefaults. Lisätietoja AutoLinkBiblios.
 2.5.2023 klo 13.26 | autoControlNumber-asetuksen suositus muuttunut
+11.5.2023 klo 12.58 | Suositus muuttunut EnableItemGroups ja EnableItemGroupHolds
