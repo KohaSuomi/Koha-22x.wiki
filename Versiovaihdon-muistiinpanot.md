@@ -33,6 +33,7 @@ Tehdään seuraavat muutokset:
 
 * [othernames-kentästä varaustunnus HOLDID-asiakasmääreeseen](https://github.com/KohaSuomi/Koha-22x/issues/36)
 * [päivitetään kaikkien asiakkaiden kieliasetus fi-FI -> default](https://github.com/KohaSuomi/Koha-22x/issues/151)
+* Asetetaan cardnumberiksi userid, jos cardnumber on tyhjä
 
 ## Tiputetaan seuraavat taulut (kantojen päivityksen yhteydessä):
 
@@ -67,6 +68,9 @@ Tehdään seuraavat muutokset:
 * pysäytetään viestiliikenne ma-iltana
 * ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi tiistaina -> lähetys sitten kun viestiliikenne taas käynnistetään
 
+# Triggerit
+
+* asetetaan [tietokantatriggerit](https://github.com/KohaSuomi/Koha-22x/issues/137) toimintaan
 
 # ElasticSearch
 
