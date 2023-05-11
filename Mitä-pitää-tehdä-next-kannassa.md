@@ -29,6 +29,10 @@ Käy sallimassa kaksivaiheinen kirjautuminen järjestelmäasetuksessa TwoFactorA
 
 * Ota pois ylimääräiset arvot DefaultPatronSearchFields -järjestelmäasetuksesta. Sinne on ilmestynyt uusia, turhia arvoja kuten middle_name. Myös othernames-arvon voi poistaa, koska varaustunnusta ei enää jatkossa tallenneta kyseiseen kenttään.
 
+## Muuta järjestelmäasetuksiin liittyvää
+
+* Huolehdi, että AnonymousPatron -järjestelmäasetuksessa on tuotannosta löytyvä arvo. Jos asetus on tyhjä nextillä, se tyhjenee myös tuotannosta ja asiakkaat eivät saa sen jälkeen poistettua lainahistoriaansa.
+
 ## Kuitit ja tulosteet
 
 Käy läpi uudet [kuitti- ja viestipohjat](https://github.com/KohaSuomi/Koha-22x/wiki/Kuitit-ja-tulosteet), jotta sinne ei jää englanninkielisiä Koha-yhteisön oletustekstejä.
@@ -68,3 +72,4 @@ Aika | Muutos
 23.3.2023 klo 15.23 | Vanhoihin päivitettäviin järjestelmäasetuksiin lisätty DefaultPatronSearchFields.
 28.4.2023 klo 15.02 | Lisätty Varaustunnuksen generointi -kohtaan linkki IntranetUserJS-wikiin, josta löytyy uusi versio generointirimpsusta.
 5.5.2023 klo 11.25 | Lisätty IntranetUserCSS-kohtaan hoksautus poistaa taustaväri yms. muutokset ennen versionvaihtoa.
+11.5.2023 klo 15:44 | Lisätty tieto AnonymousPatron-järjestelmäasetuksesta.
