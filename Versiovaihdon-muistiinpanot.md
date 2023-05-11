@@ -35,7 +35,7 @@ Tehdään seuraavat muutokset:
 * [päivitetään kaikkien asiakkaiden kieliasetus fi-FI -> default](https://github.com/KohaSuomi/Koha-22x/issues/151)
 * Asetetaan cardnumberiksi userid, jos cardnumber on tyhjä
 
-## Tiputetaan seuraavat taulut (kantojen päivityksen yhteydessä):
+## Tiputetaan seuraavat taulut (kantojen päivityksen yhteydessä)
 
 * okm_statistics
 * okm_statistics_logs
@@ -43,13 +43,13 @@ Tehdään seuraavat muutokset:
 * holdings
 * holdings_metadata
 
-## Tiputetaan seuraavat sarakkeet (kantojen päivityksen yhteydessä):
+## Tiputetaan seuraavat sarakkeet (kantojen päivityksen yhteydessä)
 
 * statistics.usercode
 * biblioitems.datereceived
 * deletedbiblioitems.datereceived 
 
-## Tehdään seuraavat muutokset (kantojen päivityksen yhteydessä):
+## Tehdään seuraavat muutokset (kantojen päivityksen yhteydessä)
 
 * aqorders.replacementprice AFTER aqorders.rrp
 * course_items.holdingbranch_storage AFTER course_items.holdingbranch_enabled
@@ -57,13 +57,13 @@ Tehdään seuraavat muutokset:
 * accountlines ADD KEY manager_id
 * borrowers DROP KEY othernames_3
 
-## Huomioitavaa tietokannoissa:
+## Huomioitavaa tietokannoissa
 
 * Bug 31086: Reserves.branchcode ei voi olla enää NULL. Päivitys ajaa näille varauksille ensimmäisen löytämänsä kirjaston. Tarkistetaan ennen vaihtoa, ettei kimpoista löydy tällaisiä varauksia.
 * Bug 30483: issues.borrowernumber ja issues.itemnumber ei voi olla enää NULL. Jos tällaisiä löytyy, ajo kaatuu. Tarkistetaan/korjataan kimpoista ennen vaihtoa.
 * Bug 30944: Branchtransfers.cancellation_reason muutos. Tässä voi kestää, pyritään pitämään huoli että taulut on siivottu ennen vaihtoa.
 
-## Tietokantapäivityksiin testillä kuluneet ajat:
+## Tietokantapäivityksiin testeillä kuluneet ajat
 
 * helle-test: 8 minuuttia, 14 sekuntia
 * kirkes-test: 9 minuuttia, 10 sekuntia
@@ -71,8 +71,8 @@ Tehdään seuraavat muutokset:
 * lappi-test: 10 minuuttia, 2 sekuntia
 * lumme-test: 5 minuuttia, 8 sekuntia
 * outi-test: 30 minuuttia, 16 sekuntia
-* siili-test: 1 minuuttia, 50 sekuntia
-* tati-test: 0 minuuttia, 50 sekuntia
+* siili-test: 1 minuutti, 50 sekuntia
+* tati-test: 50 sekuntia
 * vaara-test: 28 minuuttia, 9 sekuntia
 
 Vaskin data puuttuu, mutta päivitykseen meni noin 15 minuuttia.
