@@ -74,7 +74,19 @@ Tehdään seuraavat muutokset:
 
 # ElasticSearch
 
-Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
+* Minimiversio 6.8, tällä hetkellä kontainereissa asennettuna 6.8.9
+* Osakohteiden linkitys vaatii indeksimäppäysten resetoinnin tuotannoissa + uuden indeksoinnin
+* Indeksointeihin kuluva aika testillä oli kimpoittain seuraava:
+  * Helle 19:46 - 23:46 ~4h
+  * Kirkes 23:44 - 03:30 ~4h
+  * Kyyti 21:39 - 02:05 ~4.5h
+  * Lappi 17:54 - 23:40 ~5h
+  * Lumme 01:41 - 07:23 ~5.5h
+  * Outi 21:37 - 03:35 ~6h
+  * Siili 01:42 - 02:47 ~1h
+  * Tati 01:44 - 06:44 ~5h
+  * Vaara 23:40 - 05:17 ~5.5h
+  * Vaski 17:54 - 03:26 ~9.5h
 
 # Huomioitavaa
 
