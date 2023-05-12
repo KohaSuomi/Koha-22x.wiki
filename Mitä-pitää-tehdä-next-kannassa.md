@@ -32,6 +32,7 @@ Käy sallimassa kaksivaiheinen kirjautuminen järjestelmäasetuksessa TwoFactorA
 ## Muuta järjestelmäasetuksiin liittyvää
 
 * Huolehdi, että AnonymousPatron -järjestelmäasetuksessa on tuotannosta löytyvä arvo. Jos asetus on tyhjä nextillä, se tyhjenee myös tuotannosta ja asiakkaat eivät saa sen jälkeen poistettua lainahistoriaansa.
+* autoControlNumber-järjestelmäasetus pois päältä, suositus muuttunut.
 
 ## Kuitit ja tulosteet
 
