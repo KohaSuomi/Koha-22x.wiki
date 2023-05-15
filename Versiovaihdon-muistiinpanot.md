@@ -13,6 +13,7 @@
 
 # Vaihtoehtoinen työjärjestys
 * Disabloidaan tuotannon cronit ettei ne yritä pinkoa pysytyn liian aikaisin kontin noston jälkeen
+* Otetaan checksum pois päältä
 * Pysäytetään prod-roolissa olevat kontit
 * Kopioidaan koha-next rootfs uudeksi koha-prod:iksi (koha-prod-next)
 * Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.21x
