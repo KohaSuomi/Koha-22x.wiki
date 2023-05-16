@@ -121,7 +121,7 @@ Vaskin data puuttuu johtuen erilaisesta päivitystavasta (tietokanta päivitetti
 Kopioidaan versionvaihdon aikaan nextiltä tuotantoon seuraavat tiedot:
 * järjestelmäasetukset
 * kuittipohjat
-* asiakasmääreet
+* asiakasmääreet - tätä ei tehtykään vaan skripti hoiti HOLDID-asiakasmääreen luonnin ja tietojen siirron. Vanhat määreet siivotaan kimppakohtaisesti versionvaihdon jälkeen.
 
 # Pääkäyttäjien muistilista
 
