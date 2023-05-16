@@ -374,6 +374,107 @@ if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
 /// LOPPU ///
 ```
 
+```
+/// ALKU  ///
+/* Puhelinnumeron muodon tarkistus ja email/sms-viestitäpät*/
+// Add additional validation to member add/edit form
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    $('#SMSnumber').attr('disabled', 'disabled');
+    $('.sms_number_help').text("Arvo kopioituu Matkapuhelin-kentästä tallennettaessa.");
+    
+   // Replace forms "Save" button 
+   // (otherwise form is sent regardless validation checks made here) 
+   var language = $(".currentlanguage").text();
+   var save_text; 
+   if(language == "Suomi"){
+     save_text = "Tallenna";
+   }else if(language == "Svenska"){
+     save_text = "Spara";
+   }else {
+     save_text = "Save";
+   }
+
+  $('#pat_memberentrygen #saverecord').replaceWith('<button class="btn btn-default" id="modified_saverecord"><i class="fa fa-save"></i> '+save_text+'</button>');
+
+    var isvalid = 1;
+
+    $('#phone').blur(function () {
+      var error_mes = "";
+      var phone = $('#phone').val();
+      var phone_reg = /^[+]?([^-\s][0-9]+)+$/;
+
+      if (phone && !phone_reg.test(phone)) {
+        error_mes = error_mes + "\nPlease enter a valid phone number.\n";
+        $('#phone').after('<label id="phone-error" class="error" for="phone">' + error_mes + '</label>');
+        isvalid = 0;
+      } else {
+        isvalid = 1;
+      }
+    });
+
+    $('#mobile').blur(function () {
+      var error_mes = "";
+      var mobile = $('#mobile').val();
+      var mobile_reg = /^[+]?([^-\s][0-9]+)+$/;
+
+      if (mobile && !mobile_reg.test(mobile)) {
+        error_mes = error_mes + "\nPlease enter a valid mobile number.\n";
+        $('#mobile').after('<label id="mobile-error" class="error" for="mobile">' + error_mes + '</label>');
+        isvalid = 0;
+      } else {
+        isvalid = 1;
+      }
+    });
+
+    $('#modified_saverecord').click(function (e) {
+      var text = "";
+      if (isvalid == 1) {
+        //Vahvista viestitäppien poisto jos sähköposti/matkapuhelin puuttuu popupissa
+
+        if (!$('#email').val()) {
+          if ($('#email1').attr('checked') || $('#email2').attr('checked') || $('#email3').attr('checked') || $('#email4').attr('checked') || $('#email5').attr('checked') || $('#email6').attr('checked') || $('#email10').attr('checked')) {
+            text = "Sähköpostiosoite puuttuu. Sähköposti-viestiasetukset poistetaan.\n";
+            $('#email1').removeAttr('checked');
+            $('#email1').attr('disabled', 'disabled');
+            $('#email2').removeAttr('checked');
+            $('#email2').attr('disabled', 'disabled');
+            $('#email3').removeAttr('checked');
+            $('#email3').attr('disabled', 'disabled');
+            $('#email4').removeAttr('checked');
+            $('#email4').attr('disabled', 'disabled');
+            $('#email5').removeAttr('checked');
+            $('#email5').attr('disabled', 'disabled');
+            $('#email6').removeAttr('checked');
+            $('#email6').attr('disabled', 'disabled');
+            $('#email10').removeAttr('checked');
+            $('#email10').attr('disabled', 'disabled');
+          }
+        }
+        if (!$('#mobile').val()) {
+          if ($('#sms1').attr('checked') || $('#sms4').attr('checked') || $('#sms10').attr('checked')) {
+            text += "Matkapuhelinnumero puuttuu. Tekstiviesti-viestiasetukset poistetaan.";
+            $('#sms1').removeAttr('checked');
+            $('#sms1').attr('disabled', 'disabled');
+            $('#sms4').removeAttr('checked');
+            $('#sms4').attr('disabled', 'disabled');
+            $('#sms10').removeAttr('checked');
+            $('#sms10').attr('disabled', 'disabled');
+          }
+        }
+
+        if (text.charAt(0)){
+          alert(text);
+        }
+        
+        $("#entryform").submit();
+      }
+    }
+    );
+  }
+});
+//LOPPU
+```
 ### Päivitysloki
 
 Aika | Muutos
@@ -383,6 +484,7 @@ Aika | Muutos
 22.3.2023 klo 9.40 | Vaihdettu Niteiden lisäys tarratulostusjonoon -osio korjattuun versioon.
 30.3.2023 klo 9.45 | Vaihdettu Varaustunnuksen generointi -rimpsuun versio, joka generoi asiakasmääreeseen
 21.4.2023 klo 13.40 | Vaihdettu korjattu versio sotu-siilo/syntymäaika -rimpsusta. [Liittyy tikettiin 149](https://github.com/KohaSuomi/Koha-22x/issues/149),
+16.5.2023 klo 14.20 | Puhelinnumeron muodon tarkistus ja sähköpostitäppien poisto, jos sähköpostiosoite puuttuu
 
 ## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
 
