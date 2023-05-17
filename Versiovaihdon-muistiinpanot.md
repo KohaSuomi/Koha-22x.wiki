@@ -84,6 +84,7 @@ Vaskin data puuttuu johtuen erilaisesta päivitystavasta (tietokanta päivitetti
 * pysäytetään viestiliikenne ma-iltana
 * ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi tiistaina -> lähetys sitten kun viestiliikenne taas käynnistetään
 * ajetaan maksut
+* muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
 
 # Triggerit
 
