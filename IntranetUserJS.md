@@ -475,7 +475,6 @@ $(document).ready(function () {
 });
 /// LOPPU  ///
 
-```
 /// ALKU  ///
 /* Puhelinnumeron muodon tarkistus (suomalaiset numerot) ja email/sms-viestitäpät*/
 // Add additional validation to member add/edit form
