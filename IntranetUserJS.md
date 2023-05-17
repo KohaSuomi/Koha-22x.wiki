@@ -472,7 +472,12 @@ $(document).ready(function () {
     }
     );
   }
-});/* Puhelinnumeron muodon tarkistus (suomalaiset numerot) ja email/sms-viestitäpät*/
+});
+/// LOPPU  ///
+
+```
+/// ALKU  ///
+/* Puhelinnumeron muodon tarkistus (suomalaiset numerot) ja email/sms-viestitäpät*/
 // Add additional validation to member add/edit form
 $(document).ready(function () {
   if (window.location.href.indexOf("members/memberentry.pl") > -1) {
