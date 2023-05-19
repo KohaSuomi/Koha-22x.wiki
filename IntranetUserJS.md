@@ -592,7 +592,20 @@ $(document).ready(function () {
 //LOPPU
 
 ```
-
+```
+/// ALKU ///
+//Asiakkaalle lähtevien ilmoitusten oletuskielivalinta suomeksi
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    var $notices_lang_select = document.querySelector('#lang');
+    var selected = $notices_lang_select.value;
+    if (selected == 'default') {
+      $notices_lang_select.value = 'fi-FI';  
+    }
+  }
+});
+/// LOPPU ///
+```
 
 ### Päivitysloki
 
@@ -604,6 +617,7 @@ Aika | Muutos
 30.3.2023 klo 9.45 | Vaihdettu Varaustunnuksen generointi -rimpsuun versio, joka generoi asiakasmääreeseen
 21.4.2023 klo 13.40 | Vaihdettu korjattu versio sotu-siilo/syntymäaika -rimpsusta. [Liittyy tikettiin 149](https://github.com/KohaSuomi/Koha-22x/issues/149),
 16.5.2023 klo 14.20 | Puhelinnumeron muodon tarkistus ja sähköpostitäppien poisto, jos sähköpostiosoite puuttuu
+19.5.2023 klo 14.40 | Lisätty alimmaksi Asiakkaalle lähtevien ilmoitusten oletuskielivalinta suomeksi. [Liittyy tikettiin 154](https://github.com/KohaSuomi/Koha-22x/issues/154).
 
 ## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
 
