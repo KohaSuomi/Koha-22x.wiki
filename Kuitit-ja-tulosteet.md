@@ -344,7 +344,7 @@ Viestityyppi: Tulosta
 
 ## STAFF_PASSWORD_RESET
 
-Tämä viestipohja liittyy toimintoon, jossa henkilökunta voi lähettää asiakkaalle sähköpostiviestin, jonka kautta asiakas voi vaihtaa salasanansa. Tämä vaatii Kohan opacin käytön, joten toimintoa ei voida käyttää. Vaatii toimiakseen myös asetuksen OpacResetPassword. Tutkittava, voiko tuon laittaa pois päältä, jota Finnassa toimii salasanan palautus.
+Tämä viestipohja liittyy toimintoon, jossa henkilökunta voi lähettää asiakkaalle sähköpostiviestin, jonka kautta asiakas voi vaihtaa salasanansa. Tämä vaatii Kohan opacin käytön, joten toimintoa ei voida käyttää. Vaatii toimiakseen myös asetuksen OpacResetPassword, jota ei voi laittaa päälle, koska se vaatii Kohan opacin käytön.
 
 ![kuva](https://user-images.githubusercontent.com/33121325/223687743-63a37599-07f0-465f-9379-e56177c5e960.png)
 
@@ -532,3 +532,4 @@ Pvm | Muutos
 20.3.2023 klo 12.58 | Lisätty ruotsinkielinen viestipohja ACCOUNTS_SUMMARY-kohtaan.
 4.4.2023 klo 11.25 | Korjattu ACCOUNTS_SUMMARY-pohjat kolmisarakkeiseksi ja poistettu Määrä-sarake. Maksettava-sarakkeessa teksti tasattu oikealle.
 25.4.2023 klo 10.50 | Lisätty ISSUESLIP-pohja
+23.5.2023 klo 13.09 | Päivitetty STAFF_PASSWORD_RESET
