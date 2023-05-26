@@ -195,7 +195,7 @@ function addItemsToPrintQueue(e, element) {
 /// LOPPU ///
 
 /// ALKU ///
-/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus. ///
+/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus. Rimpsu myös muodostaa syntymäaika-kenttään tiedon henkilötunnuksen perusteella. ///
 $(document).ready(function() {
     $("#entryform #memberentry_identity ol").before('<ol><li><label>Lisää hetu:</label><input type="text" id="ssnvalue"></input><button onclick="addSSN(event)">Tallenna</button></li></ol><hr/>');
 });
@@ -618,6 +618,7 @@ Aika | Muutos
 21.4.2023 klo 13.40 | Vaihdettu korjattu versio sotu-siilo/syntymäaika -rimpsusta. [Liittyy tikettiin 149](https://github.com/KohaSuomi/Koha-22x/issues/149),
 16.5.2023 klo 14.20 | Puhelinnumeron muodon tarkistus ja sähköpostitäppien poisto, jos sähköpostiosoite puuttuu
 19.5.2023 klo 14.40 | Lisätty alimmaksi Asiakkaalle lähtevien ilmoitusten oletuskielivalinta suomeksi. [Liittyy tikettiin 154](https://github.com/KohaSuomi/Koha-22x/issues/154).
+26.5.2023 klo 11.40 | Sotusiilo/syntymäaika-rimpsu vaihdettu, koska siihen oli syntynyt jonkinlainen copy/paste-vääristymä.
 
 ## Vapaaehtoiset ja vain osalle kimpoista tarpeelliset
 
