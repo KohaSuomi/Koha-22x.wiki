@@ -222,7 +222,7 @@ function addSSN(event) {
             var message = JSON.parse(err.responseText).message;
             if ($.isNumeric(message)) {
                 if (window.confirm('Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.')) {
-                    [window.open](http://window.open/)('/cgi-bin/koha/members/moremember.pl?borrowernumber=' + message, '_blank');
+                    window.open('/cgi-bin/koha/members/moremember.pl?borrowernumber=' + message, '_blank');
                 }
             } else {
                 alert(message);
