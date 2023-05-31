@@ -758,74 +758,6 @@ $("#messages .circ-hlt").each(function( index ){
 /// LOPPU ///
 ```
 
-```
-/// ALKU ///
-/// Lisää tietueen perustiedot-näytölle valikkoriville alkuun Avaa Finnassa -nappula. ///
-/// Nappula venyy hassusti liian korkeaksi, johtuneeko siitä, että tietueen aktivointi-ketju-kuvake menee jostain syystä toiselle riville automaattisesti? ///
-$( document ).ready(function() {
-if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
-        /*var details_elem = document.getElementById("catalogue_detail_biblio");
-        var span_elem = document.createElement("span");
-        span_elem.className = "results_summary";
-        var link_elem = document.createElement("a");
-        link_elem.href = "https://vaara.finna.fi/Record/vaarakirjastot." + biblionumber;
-        var link_text = document.createTextNode("Open in Finna");
-        link_elem.appendChild(link_text);
-        span_elem.appendChild(link_elem);
-        details_elem.appendChild(span_elem);*/
-  		var linktext = 'Avaa Finnassa';
-        if( $( '#changelanguage .currentlanguage' ).text() == 'English' ) {
-        	linktext = 'Open in Finna';
-        } else if ( $( '#changelanguage .currentlanguage' ).text() == 'Svenska' ) {
-        	linktext = 'Öppna i Finna';
-        }
-        var params = new URLSearchParams(window.location.search);
-        var biblionumber = parseInt(params.get("biblionumber"));
-  		$( '#catalog_detail #toolbar' ).prepend( '<a href="https://vaara.finna.fi/Record/vaarakirjastot.' + biblionumber + '" class="btn" style="float: right;" target="_blank"><i class="fa fa-external-link"></i> ' + linktext + '</a>' );
-}
-});
-
-/// LOPPU ///
-
-/// ALKU ///
-/// Lisää tietueen perustiedot-näytölle Avaa Finnassa -linkin kuvailutietojen alapuolelle. Paikka on hieman outo. ///
-
- /* This file is part of Koha.
-  /*
-  /* Koha is free software; you can redistribute it and/or modify it
-  /* under the terms of the GNU General Public License as published by
-  /* the Free Software Foundation; either version 3 of the License, or
-  /* (at your option) any later version.
-  /*
-  /* Koha is distributed in the hope that it will be useful, but
-  /* WITHOUT ANY WARRANTY; without even the implied warranty of
-  /* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-  /* GNU General Public License for more details.
-  /*
-  /* You should have received a copy of the GNU General Public License
-  /* along with Koha; if not, see <http://www.gnu.org/licenses>. */
-
-
-
-$(document).ready(function() {
-	if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
-		var details_elem = document.getElementById("catalogue_detail_biblio");
-		var span_elem = document.createElement("span");
-		span_elem.className = "results_summary";
-		var link_elem = document.createElement("a");
-		var params = new URLSearchParams(window.location.search);
-		var biblionumber = parseInt(params.get("biblionumber"));
-		link_elem.href = "https://vaara.finna.fi/Record/vaarakirjastot." + biblionumber;
-                link_elem.target = "_blank";
-		var link_text = document.createTextNode("Avaa Finnassa");
-		link_elem.appendChild(link_text);
-		span_elem.appendChild(link_elem);
-		details_elem.appendChild(span_elem);
-	}
-});
-
-/// LOPPU ///
-```
 
 ```
 /// ALKU ///
@@ -926,9 +858,19 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
+```
+/* Siirretään nidelistaus sivun loppuun niteen muokkaussivulla. */
+$( document ).ready(function() {
+    $( '#cat_additem #cataloguing_additem_itemlist' ).after( $( '#cat_additem #cataloguing_additem_itemlist #itemst_wrapper' ).parents( 'div' ).html() );
+	$( '#cat_additem #cataloguing_additem_itemlist #itemst_wrapper' ).parent( 'div' ).hide();*/
+	$( '#cat_additem #cataloguing_additem_itemlist' ).prepend( $( '#cat_additem #cataloguing_additem_itemlist>.row' ) );
+});
+```
+
 ### Päivitysloki
 
 Aika | Muutos
 --- | ---
 20.4.2023 | Lisätty sotu-avaimen ja varaustunnisteen siirtoon rimpsut.
 10.5.2023 | Vaihdettu Ceepos-maksu -rimpsu sellaiseksi, jossa nappi on keltainen.
+31.5.2023 | Lisätty nidelistauksen siirto sivun loppuun muokkausivulla
