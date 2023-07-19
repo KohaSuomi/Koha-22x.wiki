@@ -1,3 +1,5 @@
+Nämä rimpsut on viety Koha-Suomen verkkosivuille [IntranetUserJS](https://koha-suomi.fi/dokumentaatio/intranetuserjs/)-kirjastoon.
+
 ## Vahvasti suositeltavat
 
 Näillä JS:llä lisätään joko jokin toiminto tai varmistetaan tallennettavan datan oikeellisuus/eheys. Nämä suositellaan hyvin vahvasti lisättäväksi.
