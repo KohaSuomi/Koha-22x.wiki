@@ -1,3 +1,5 @@
+Nämä rimpsut on viety Koha-Suomen verkkosivuille [IntranetUserCSS](https://koha-suomi.fi/dokumentaatio/intranetusercss/)-kirjastoon.
+
 ## Vahvasti suositeltavat
 
 ```
